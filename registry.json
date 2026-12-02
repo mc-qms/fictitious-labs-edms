@@ -827,6 +827,50 @@
    "version": "2.0"
   },
   {
+   "change_note": "Added Dec 2, 2026: SOP-QC-008 determines the sampling and testing of each raw material from its specification, and FRM-MF-101 runs the FL-101 production culture on a basal medium, but no material specification existed for it. Authored directly against the consistency ledger: endotoxin and bioburden criteria set at the program's working levels for a pre-filtration medium; animal-origin status routed through the SOP-QC-008 declaration and risk-assessment route rather than asserted. Written directly (not Procedure Machine-drafted), under the same disclosed approach as SOP-QA-027.",
+   "effective_date": "2026-12-02",
+   "file": "docs/spec-110-v1.0.md",
+   "number": "SPEC-110",
+   "owner": "Quality Assurance",
+   "status": "Effective",
+   "title": "CHO Basal Culture Medium",
+   "type": "Specification",
+   "version": "1.0"
+  },
+  {
+   "change_note": "Added Dec 2, 2026: FRM-MF-101 fixes the capture step's designation, RES-310, but no specification existed for the resin. Authored directly against the consistency ledger: the capture resin for a monoclonal antibody is a Protein A affinity resin (established in the company profile, Dec 2, 2026); receipt criteria only, with lifecycle control left to SOP-QA-042 where it already lives. Written directly (not Procedure Machine-drafted), under the same disclosed approach as SOP-QA-027.",
+   "effective_date": "2026-12-02",
+   "file": "docs/spec-111-v1.0.md",
+   "number": "SPEC-111",
+   "owner": "Quality Assurance",
+   "status": "Effective",
+   "title": "Protein A Capture Resin RES-310",
+   "type": "Specification",
+   "version": "1.0"
+  },
+  {
+   "change_note": "Added Dec 2, 2026: FRM-MF-101 and SOP-QA-024 fix the sterilizing filtration through FLT-022, a 0.22 um filter, but no specification existed for the filter. Authored directly against the consistency ledger: membrane material established as PVDF in the company profile (Dec 2, 2026); integrity testing deliberately excluded from the receipt criteria because SOP-QA-041 governs it as an in-process control. Written directly (not Procedure Machine-drafted), under the same disclosed approach as SOP-QA-027.",
+   "effective_date": "2026-12-02",
+   "file": "docs/spec-112-v1.0.md",
+   "number": "SPEC-112",
+   "owner": "Quality Assurance",
+   "status": "Effective",
+   "title": "Sterilizing-Grade Filter FLT-022",
+   "type": "Specification",
+   "version": "1.0"
+  },
+  {
+   "change_note": "Added Dec 2, 2026: FRM-MF-101 fills FL-101 drug substance into 500 mL bulk containers for frozen storage, but no specification existed for the container. Authored directly against the consistency ledger: capacity and storage temperature from FRM-MF-101 and SPEC-101; extractables control routed to the supplier data package held under SOP-QA-032. Written directly (not Procedure Machine-drafted), under the same disclosed approach as SOP-QA-027.",
+   "effective_date": "2026-12-02",
+   "file": "docs/spec-113-v1.0.md",
+   "number": "SPEC-113",
+   "owner": "Quality Assurance",
+   "status": "Effective",
+   "title": "Single-Use Bulk Container, 500 mL",
+   "type": "Specification",
+   "version": "1.0"
+  },
+  {
    "change_note": "Adopted Nov 21, 2026: built with the Procedure Machine in established mode (Mode 1) from EU GMP Annex 15 (Principle, General, and sections 1-4), an ICH Q10 excerpt, and the company's own fixing passages (SOP-QA-016 sections 3, 4.2 item 7, and 5; SOP-QA-020 section 4.4 items 1-4; SOP-QA-026 section 4.1 items 1 and 3; the validation family's scope statements); no Genesis topic exists for a validation master plan. Three earlier Mode 1 attempts the same day stopped before drafting: source sets of ~393K, ~181K, and ~108K chars built packets over the app's ~20,000-token cap (~69K, ~27.9K, ~22.6K tokens). This run's minimal source set (~40K chars) built an 8,216-token packet (session demo-55ae363a). Resolved to Fictitious Labs specifics from the company ledger: QA Manager approval, contents per SOP-QA-016 section 4.2 item 7, and the protocol and report formats and stage-applicability criteria defined in the plan itself, as SOP-QA-020 section 4.4 assigns them to it. 11 author-input markers and 1 internal placeholder resolved. Renumbered PLN-001 on Nov 23, 2026: the plan now carries the PLN number the SOP-QA-003 scheme assigns to plans. VMP-001 was retained as a grandfathered exception when the scheme was established on Nov 22, 2026; the exception has been removed.",
    "effective_date": "2026-03-02",
    "file": "docs/pln-001.md",
