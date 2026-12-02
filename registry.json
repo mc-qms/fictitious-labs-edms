@@ -200,13 +200,35 @@
    "version": "1.0"
   },
   {
-   "change_note": "Adopted Nov 20, 2026: Procedure Machine Genesis draft resolved to Fictitious Labs specifics (AI tool register in FL-EDMS, QA approval of each tool for its intended use, no autonomous GMP decisions, reviewer qualified on the underlying task, source traceability for AI-assisted records, annual and trigger-based review). Coverage note: the run's FDA draft AI guidance, NIST AI Risk Management Framework, and Good Machine Learning Practice sources could not be fetched, so the draft rested on ICH Q9(R1) and ICH Q10; no reliance on the unfetched sources is claimed. Discussion Draft appendix removed. Editorial remediation 2026-11-21: steps split to one action per step; role terms clarified (QA/QC).",
+   "change_note": "Adopted Nov 20, 2026: Procedure Machine Genesis draft resolved to Fictitious Labs specifics (AI tool register in FL-EDMS, QA approval of each tool for its intended use, no autonomous GMP decisions, reviewer qualified on the underlying task, source traceability for AI-assisted records, annual and trigger-based review). Coverage note: the run's FDA draft AI guidance, NIST AI Risk Management Framework, and Good Machine Learning Practice sources could not be fetched, so the draft rested on ICH Q9(R1) and ICH Q10; no reliance on the unfetched sources is claimed. Discussion Draft appendix removed. Editorial remediation 2026-11-21: steps split to one action per step; role terms clarified (QA/QC). Superseded Dec 1, 2026 by the jurisdictional split of AI governance: replaced by SOP-QA-019 v2.0 (United States) and SOP-QA-051 v1.0 (European Union), which carry the same core controls under the two regulatory frames.",
    "effective_date": "2026-03-02",
+   "file": "docs/sop-qa-019-v1.0.md",
+   "number": "SOP-QA-019",
+   "owner": "Quality Assurance",
+   "status": "Superseded",
+   "title": "AI Use",
+   "type": "SOP",
+   "version": "1.0"
+  },
+  {
+   "change_note": "Revised Dec 1, 2026 (v2.0, United States): SOP-QA-019 v1.0, AI Use, was split by jurisdiction at Manuel's direction, because the single procedure governed AI tools uniformly while the FDA frame proportions controls to context of use and leaves operational-efficiency uses outside the scope of its AI guidance. Retitled from AI Use to Use of Artificial Intelligence Tools in Regulated Activities (United States). Controls are now tiered by category: Category A (decision-affecting use) keeps the v1.0 machinery — documented risk assessment under SOP-QA-009, QA approval before use, sources retained and linked, annual and trigger-based review — and adds a System Owner use log able to identify every record a given tool version has touched. Category B (workflow assistance, output verified in full by a qualified person before use) is recorded in the register without individual QA approval or a documented risk assessment, and carries no use log or source retention beyond SOP-QA-001. Scope states the precedence rule: where EU requirements also apply to an activity or batch, SOP-QA-051 takes precedence. The no-autonomous-decision and qualified-reviewer requirements of v1.0 section 4.4 step 5 are unchanged. Written directly (not Procedure Machine-drafted), under the same disclosed approach as SOP-QA-027; built as a structural twin of SOP-QA-051 so a future harmonized merger is a diff, not a rewrite.",
+   "effective_date": "2026-12-01",
    "file": "docs/sop-qa-019.md",
    "number": "SOP-QA-019",
    "owner": "Quality Assurance",
    "status": "Effective",
-   "title": "AI Use",
+   "title": "Use of Artificial Intelligence Tools in Regulated Activities (United States)",
+   "type": "SOP",
+   "version": "2.0"
+  },
+  {
+   "change_note": "Added Dec 1, 2026 (v1.0, European Union): the European counterpart created by the jurisdictional split of SOP-QA-019 v1.0, AI Use, at Manuel's direction. Where SOP-QA-019 (United States) tiers its controls by context of use under the FDA frame, this procedure keeps the v1.0 controls uniformly under the EU GMP frame: every in-scope tool is classified by the criticality of its application, recorded in the AI tool register, risk-assessed under SOP-QA-009, and approved by Quality Assurance for its intended use before use; every AI-assisted record identifies the tool and its version and retains its sources linked to the record; review is at least annual and on trigger. A tool whose model behavior changes without change control, including a continuously learning system, is not approved for a use whose output affects product quality or a quality decision. Scope covers activities and batches subject to EU requirements, including product supplied to the EU market, and states the precedence rule: where both AI procedures apply, this procedure takes precedence as the stricter of the two. Written directly (not Procedure Machine-drafted), under the same disclosed approach as SOP-QA-027; built as a structural twin of SOP-QA-019 so a future harmonized merger is a diff, not a rewrite.",
+   "effective_date": "2026-12-01",
+   "file": "docs/sop-qa-051.md",
+   "number": "SOP-QA-051",
+   "owner": "Quality Assurance",
+   "status": "Effective",
+   "title": "Use of Artificial Intelligence Tools in Regulated Activities (European Union)",
    "type": "SOP",
    "version": "1.0"
   },
