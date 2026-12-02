@@ -225,6 +225,25 @@ def render_document(doc):
         unsafe_allow_html=True,
     )
 
+    # --- PDF download ---
+    # Pre-rendered PDFs ship as base64 text (pdfs/<stem>.b64) because
+    # the push route carries UTF-8 files only — the same pattern as
+    # assets/logo.b64. Regenerate with render_edms_pdfs.py whenever
+    # documents change. A document without a PDF simply shows no button.
+    pdf_b64_path = os.path.join(
+        BASE, "pdfs",
+        os.path.splitext(os.path.basename(doc["file"]))[0] + ".b64",
+    )
+    if os.path.exists(pdf_b64_path):
+        with open(pdf_b64_path, encoding="ascii") as f:
+            pdf_data = base64.b64decode(f.read())
+        st.download_button(
+            "⬇ Download PDF",
+            data=pdf_data,
+            file_name=f'{doc["number"]}-v{doc["version"]}.pdf',
+            mime="application/pdf",
+        )
+
     history = sorted(
         [d for d in docs if d["number"] == doc["number"]],
         key=lambda d: (d["effective_date"], d["version"]),
