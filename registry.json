@@ -244,15 +244,15 @@
    "version": "1.3"
   },
   {
-   "change_note": "Revision 2.2, Dec 3, 2026 (library cold-read pass, observation round): QA Manager section 3 entry added (high residual-risk acceptance); use log added to the System Owner entry; SOP-QA-018 cited at section 4.4 step 6 for the register and use log.",
-   "effective_date": "2026-12-03",
+   "change_note": "Adopted Nov 20, 2026: Procedure Machine Genesis draft resolved to Fictitious Labs specifics (AI tool register in FL-EDMS, QA approval of each tool for its intended use, no autonomous GMP decisions, reviewer qualified on the underlying task, source traceability for AI-assisted records, annual and trigger-based review). Coverage note: the run's FDA draft AI guidance, NIST AI Risk Management Framework, and Good Machine Learning Practice sources could not be fetched, so the draft rested on ICH Q9(R1) and ICH Q10; no reliance on the unfetched sources is claimed. Discussion Draft appendix removed. Editorial remediation 2026-11-21: steps split to one action per step; role terms clarified (QA/QC). Superseded Dec 1, 2026 by the jurisdictional split of AI governance: replaced by SOP-QA-019 v2.0 (United States) and SOP-QA-051 v1.0 (European Union), which carry the same core controls under the two regulatory frames.",
+   "effective_date": "2026-03-02",
    "file": "docs/sop-qa-019-v1.0.md",
    "number": "SOP-QA-019",
    "owner": "Quality Assurance",
    "status": "Superseded",
    "title": "AI Use",
    "type": "SOP",
-   "version": "2.2"
+   "version": "1.0"
   },
   {
    "change_note": "Revision 2.2, Dec 3, 2026 (library cold-read pass, observation round): QA Manager section 3 entry added (high residual-risk acceptance); use log added to the System Owner entry; SOP-QA-018 cited at section 4.4 step 6 for the register and use log.",
@@ -827,15 +827,15 @@
    "version": "1.3"
   },
   {
-   "change_note": "Revision 2.2, Dec 3, 2026 (library cold-read pass, observation round): unanchored SOP-QC-003 dropped from References; bioburden timing stated once (section 3).",
-   "effective_date": "2026-12-03",
+   "change_note": "Added Nov 22, 2026: the approved FL-101 drug substance specification was referenced throughout the library (named as the criteria document by SOP-QA-006 and SOP-QA-012) but existed nowhere as a document. Authored directly against the consistency ledger: the concentration criterion is 9.0-11.0 mg/mL as in TM-QC-101 v3.0; the test set matches the review coverage of SOP-QA-006 section 4.3 (identity, purity, concentration, endotoxin, bioburden); storage at -20 C +/- 5 C per SOP-QC-002; the retest period is deliberately not fixed here, being assigned under SOP-QC-002. Superseded by v2.0 on 2026-11-25: the Procedure column now cites TM-QC-102 through TM-QC-107 in place of the validated-procedure references; no acceptance criterion changed.",
+   "effective_date": "2026-03-02",
    "file": "docs/spec-101-v1.0.md",
    "number": "SPEC-101",
    "owner": "Quality Control",
    "status": "Superseded",
    "title": "FL-101 Drug Substance Specification",
    "type": "Specification",
-   "version": "2.2"
+   "version": "1.0"
   },
   {
    "change_note": "Revision 2.2, Dec 3, 2026 (library cold-read pass, observation round): unanchored SOP-QC-003 dropped from References; bioburden timing stated once (section 3).",
@@ -893,15 +893,15 @@
    "version": "1.1"
   },
   {
-   "change_note": "Revision 3.2, Dec 3, 2026 (library cold-read pass, observation round): record name unified to the worksheet (FRM-QC-101) at section 5.7; SOP-QC-003 added to References.",
-   "effective_date": "2026-12-03",
+   "change_note": "Dilution changed from 1:5 to 1:10. Superseded by v3.0 on 2026-09-14. Editorial remediation 2026-11-21: steps split to one action per step; role terms clarified (QA/QC). Renumbered 2.1 \u2192 3.0 on 2026-11-21 under the whole-revision convention (effective revisions are whole numbers; draft revisions are decimals).",
+   "effective_date": "2025-11-03",
    "file": "docs/tm-qc-101-v2.0.md",
    "number": "TM-QC-101",
    "owner": "Quality Control",
    "status": "Superseded",
    "title": "Protein Concentration by UV Absorbance (A280), FL-101 Drug Substance",
    "type": "Test Method",
-   "version": "3.2"
+   "version": "2.0"
   },
   {
    "change_note": "Revision 3.2, Dec 3, 2026 (library cold-read pass, observation round): record name unified to the worksheet (FRM-QC-101) at section 5.7; SOP-QC-003 added to References.",
