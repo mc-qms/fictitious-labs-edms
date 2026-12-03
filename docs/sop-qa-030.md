@@ -1,6 +1,6 @@
 # SOP-QA-030 — Pest Control and Facility Sanitation
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -60,20 +60,23 @@ Does not cover cleaning and disinfection of classified areas. Cleaning and disin
 2. Quality Assurance qualifies the pest-control contractor as a supplier under SOP-QA-015, Supplier Quality.
 3. The pest-control contractor performs service visits monthly.
 4. Quality Assurance holds the site map for monitoring devices and traps in FL-EDMS.
-5. The pest-control contractor places monitoring devices to the site map.
-6. The pest-control contractor places traps to the site map.
-7. The pest-control contractor inspects each monitoring device at each service visit.
-8. The pest-control contractor inspects each trap at each service visit.
-9. The pest-control contractor records the condition of each device inspected.
-10. The pest-control contractor records the condition of each trap inspected.
-11. The pest-control contractor records all findings from the service visit.
-12. The pest-control contractor submits a service report for each visit.
-13. Quality Assurance reviews each service report.
-14. Quality Assurance trends the contractor's findings.
-15. Quality Assurance files each reviewed service report in FL-EDMS.
-16. The pest-control contractor applies no pesticide inside a classified production area.
-17. Quality Assurance reviews proposed changes to device locations against the site map.
-18. Quality Assurance updates the site map in FL-EDMS after an approved change.
+5. The QA Manager approves the site map for monitoring devices and traps.
+6. The pest-control contractor places monitoring devices to the site map.
+7. The pest-control contractor places traps to the site map.
+8. The pest-control contractor inspects each monitoring device at each service visit.
+9. The pest-control contractor inspects each trap at each service visit.
+10. The pest-control contractor records the condition of each device inspected.
+11. The pest-control contractor records the condition of each trap inspected.
+12. The pest-control contractor records all findings from the service visit.
+13. The pest-control contractor submits a service report for each visit.
+14. Quality Assurance reviews each service report.
+15. Quality Assurance trends the contractor's findings.
+16. The QA Manager reviews the trends of contractor findings.
+17. Quality Assurance files each reviewed service report in FL-EDMS.
+18. The pest-control contractor applies no pesticide inside a classified production area.
+19. Quality Assurance reviews proposed changes to device locations against the site map.
+20. The QA Manager approves changes to the pest control program, including changes to device locations.
+21. Quality Assurance updates the site map in FL-EDMS after an approved change.
 
 ### 4.2 Respond to pest evidence
 
@@ -87,13 +90,14 @@ Does not cover cleaning and disinfection of classified areas. Cleaning and disin
 8. The pest-control contractor records the findings of the inspection.
 9. Quality Assurance reviews the contractor's findings.
 10. Quality Assurance determines whether a GMP area is affected.
-11. Quality Assurance handles evidence of infestation affecting a GMP area under SOP-QA-010, Handling of Deviations.
-12. Quality Assurance determines whether corrective and preventive action is required under SOP-QA-011, Corrective and Preventive Action (CAPA).
-13. The supervisor of the affected area restricts access to the area when directed by Quality Assurance.
-14. The pest-control contractor completes the treatment directed by Quality Assurance outside classified production areas.
-15. Quality Assurance verifies completion of the directed treatment.
-16. Quality Assurance includes the findings in the trend of contractor findings.
-17. Quality Assurance closes the log entry after verification is complete.
+11. The QA Manager reviews assessments of pest evidence affecting a GMP area.
+12. Quality Assurance handles evidence of infestation affecting a GMP area under SOP-QA-010, Handling of Deviations.
+13. Quality Assurance determines whether corrective and preventive action is required under SOP-QA-011, Corrective and Preventive Action (CAPA).
+14. The supervisor of the affected area restricts access to the area when directed by Quality Assurance.
+15. The pest-control contractor completes the treatment directed by Quality Assurance outside classified production areas.
+16. Quality Assurance verifies completion of the directed treatment.
+17. Quality Assurance includes the findings in the trend of contractor findings.
+18. Quality Assurance closes the log entry after verification is complete.
 
 ### 4.3 Maintain sanitation of non-classified areas
 

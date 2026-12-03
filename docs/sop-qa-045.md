@@ -1,6 +1,6 @@
 # SOP-QA-045 — User Access Administration, Audit Trail Review, and Backup/Restore Verification
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -110,7 +110,7 @@ Does not cover system validation, criticality categorization, or the policy requ
 
 ## 5. Records
 
-Records created under this procedure include documented access requests and approvals, records of access provisioned and removed, access authorization reviews, standalone audit trail reviews, backup monitoring records, and restore test results. Each record is recorded in FL-EDMS, the company EDMS, at the time the activity is completed. Incomplete or corrected records are handled in FL-EDMS in the manner described in this procedure. All records created under this procedure are retained under the retention requirements of SOP-QA-001, Good Documentation Practices.
+Records created under this procedure include documented access requests and approvals, records of access provisioned and removed, access authorization reviews, standalone audit trail reviews, backup monitoring records, and restore test results. Each record is recorded in FL-EDMS, the company EDMS, at the time the activity is completed. Incomplete or corrected records are handled under SOP-QA-001, Good Documentation Practices. All records created under this procedure are retained under the retention requirements of SOP-QA-001, Good Documentation Practices.
 
 ## 6. References
 

@@ -1,10 +1,10 @@
 # SOP-QC-009 — Pharmaceutical Water and Clean Steam Operations
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Control
 
 ## 1. Purpose
 
-This procedure describes the routine operation, sanitization, sampling, testing, and trending of pharmaceutical water and clean steam systems at Fictitious Labs Inc. It sets the company action limits for those systems and describes the response when a result reaches an alert or action limit.
+This procedure describes the routine operation, sanitization, sampling, testing, and trending of pharmaceutical water and clean steam systems at Fictitious Labs Inc. It sets the company action limits for those systems and describes the response when a result approaches or reaches an action limit. This procedure sets action limits only; an approaching result is one that remains below its action limit but trends toward it, as judged in the trending of section 4.4.
 
 ## 2. Scope
 
@@ -31,6 +31,10 @@ Does not cover qualification of the water and clean steam systems. Qualification
 - Schedule bioburden and endotoxin testing of collected samples.
 - Review bioburden and endotoxin results against the action limits in this procedure.
 - Notify Quality Assurance of any action-limit excursion.
+
+**Microbiologist**
+
+- Perform bioburden and endotoxin testing of collected samples.
 
 **Quality Assurance**
 
@@ -99,7 +103,7 @@ Does not cover qualification of the water and clean steam systems. Qualification
 21. Record each test result in FL-EDMS.
 22. Document each sampling and testing activity under SOP-QA-001, Good Documentation Practices.
 
-### 4.3 Respond to alert and action results
+### 4.3 Respond to approaching and action results
 
 1. Review each result against the applicable action limit.
 2. Notify the Laboratory Supervisor of any result approaching an action limit.

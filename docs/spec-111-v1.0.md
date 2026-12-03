@@ -1,6 +1,6 @@
 # SPEC-111 — Protein A Capture Resin RES-310
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-12-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Assurance
 
 ## 1. Material
 
@@ -13,7 +13,7 @@ Protein A affinity chromatography resin, equipment and material designation RES-
 | Appearance | Visual examination | Uniform slurry, no foreign matter, no discoloration |
 | Identity | Supplier certificate of analysis, verified against this specification | Certificate conforms; ligand is immobilized Protein A; resin designation matches RES-310 |
 | Dynamic binding capacity | Supplier certificate of analysis | ≥ 30 g IgG per L of resin |
-| Particle size | Supplier certificate of analysis | Within the range stated on the certificate for the qualified resin grade |
+| Particle size | Supplier certificate of analysis | Mean particle size within 75 to 95 µm for the qualified resin grade |
 | Bacterial endotoxin | Supplier certificate of analysis | < 0.25 EU/mL of slurry supernatant |
 | Bioburden | Supplier certificate of analysis | ≤ 100 CFU/mL of slurry |
 | Animal-origin status | Supplier declaration, assessed under SOP-QC-008 | Origin of the Protein A ligand declared; TSE/BSE risk assessment approved under SOP-QC-008 where the declaration identifies animal-derived material |
@@ -21,7 +21,7 @@ Protein A affinity chromatography resin, equipment and material designation RES-
 ## 3. Application
 
 1. Sample each lot received under the sampling plan of SOP-QC-008, Raw Material Sampling, Testing, and TSE/BSE Control.
-2. Perform an identity test on each lot received.
+2. Perform an identity verification on each lot received.
 3. Verify the supplier certificate of analysis against every criterion in section 2.
 4. Hold each lot in Quarantine status until Quality Control releases it for use under SOP-QC-008.
 5. On release, enter the lot into the resin lifecycle records maintained under SOP-QA-042, Chromatography Resin and Ultrafiltration Membrane Lifecycle Management.

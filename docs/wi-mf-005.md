@@ -1,6 +1,6 @@
 # WI-MF-005 — Physical Quarantine, Reject Cage, and Status Stickers
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Manufacturing
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Manufacturing
 
 ## 1. Purpose
 
@@ -15,11 +15,11 @@ This instruction describes how to apply and change status stickers, how to use t
 5. Apply a red sticker to an item with the status Rejected.
 6. Check that the colour of the sticker matches the status of the item.
 7. Change the status of a batch only as Quality Assurance.
-8. Change the status of a material only as Quality Assurance or Quality Control.
+8. Change the status of a material only as Quality Assurance.
 9. Do not change the status of a batch as Warehouse.
 10. Do not change the status of a material as Warehouse.
-11. Release a material for use only as Quality Control.
-12. Replace the sticker on an item when its status is changed by Quality Assurance or Quality Control.
+11. Release a material for use only as Quality Assurance.
+12. Replace the sticker on an item when its status is changed by Quality Assurance.
 13. Apply the sticker for the new status when a status is changed.
 14. Remove the sticker for the previous status when a status is changed.
 15. Check the status of an item in FL-EDMS before replacing a missing sticker.
@@ -35,7 +35,7 @@ This instruction describes how to apply and change status stickers, how to use t
 2. Place rejected product in the reject cage.
 3. Place recalled materials and product in the designated segregated area.
 4. Place returned materials and product in the designated segregated area.
-5. Hold rejected materials and product in the designated segregated area.
+5. Hold rejected materials and product in the reject cage, which is the designated segregated area for rejected items.
 6. Hold recalled materials and product in the designated segregated area, under SOP-QA-014, Product Recall.
 7. Hold returned materials and product in the designated segregated area.
 8. Keep the reject cage locked.

@@ -1,6 +1,6 @@
 # SOP-QA-031 — Biosafety, Biohazard Waste, and Spill Response
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -97,21 +97,21 @@ Does not cover chemical safety, general occupational safety programs, or facilit
 1. Stop work in the affected area.
 2. Alert personnel in the immediate area.
 3. Assess whether the spill can be managed safely.
-4. Retrieve the spill kit from the Quality Control laboratory or the production suite.
-5. Wear personal protective equipment from the spill kit.
-6. Contain the spill with absorbent material from the spill kit.
-7. Clean a spill inside containment as trained personnel of the area.
-8. Collect the used absorbent material.
-9. Place the collected material in a designated biohazard waste container.
-10. Disinfect the affected surface.
-11. Remove personal protective equipment.
-12. Place used personal protective equipment in a designated biohazard waste container.
-13. Wash hands after completing the cleanup.
-14. Report the completed cleanup to the area supervisor.
-15. Escalate a spill outside containment to the area supervisor the same business day.
-16. Escalate a spill outside containment to Quality Assurance the same business day.
-17. Escalate any spill that cannot be managed safely to the area supervisor the same business day.
-18. Escalate any spill that cannot be managed safely to Quality Assurance the same business day.
+4. Escalate a spill outside containment to the area supervisor the same business day.
+5. Escalate a spill outside containment to Quality Assurance the same business day.
+6. Escalate any spill that cannot be managed safely to the area supervisor the same business day.
+7. Escalate any spill that cannot be managed safely to Quality Assurance the same business day.
+8. Retrieve the spill kit from the Quality Control laboratory or the production suite.
+9. Wear personal protective equipment from the spill kit.
+10. Contain the spill with absorbent material from the spill kit.
+11. Clean a spill inside containment as trained personnel of the area.
+12. Collect the used absorbent material.
+13. Place the collected material in a designated biohazard waste container.
+14. Disinfect the affected surface.
+15. Remove personal protective equipment.
+16. Place used personal protective equipment in a designated biohazard waste container.
+17. Wash hands after completing the cleanup.
+18. Report the completed cleanup to the area supervisor.
 19. Handle an escalated spill under SOP-QA-010, Handling of Deviations where product or personnel impact is possible.
 20. Clean the affected area under SOP-QA-034, Routine Facility Cleaning, Sanitization, and Sporicidal Rotation after the spill cleanup is complete.
 

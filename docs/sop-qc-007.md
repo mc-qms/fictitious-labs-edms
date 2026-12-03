@@ -1,6 +1,6 @@
 # SOP-QC-007 — Analytical Method Transfer and Compendial Verification
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -102,27 +102,29 @@ Verification does not apply to procedures validated under SOP-QC-003, Analytical
 3. Compare the verification results with the conditions of use stated in the protocol for a compendial verification.
 4. Compare each result with the acceptance criteria recorded in the protocol.
 5. Identify each result that does not meet the acceptance criteria.
-6. Refer each discrepancy or failure against protocol criteria for handling under SOP-QA-010, Handling of Deviations.
-7. Refer each out-of-specification result for handling under SOP-QA-012, Out-of-Specification (OOS) Investigation.
-8. Determine whether corrective and preventive action is required under SOP-QA-011, Corrective and Preventive Action (CAPA).
-9. Summarize the test results in the transfer or verification report.
-10. State the conclusion of the transfer or verification in the report.
-11. State each unresolved discrepancy in the report.
-12. Prepare the transfer or verification report.
-13. Submit the report to Quality Assurance for approval.
+6. Escalate each discrepancy that affects the conclusion of the transfer or verification to the QA Manager.
+7. Refer each discrepancy or failure against protocol criteria for handling under SOP-QA-010, Handling of Deviations.
+8. Refer each out-of-specification result for handling under SOP-QA-012, Out-of-Specification (OOS) Investigation.
+9. Determine whether corrective and preventive action is required under SOP-QA-011, Corrective and Preventive Action (CAPA).
+10. Summarize the test results in the transfer or verification report.
+11. State the conclusion of the transfer or verification in the report.
+12. State each unresolved discrepancy in the report.
+13. Prepare the transfer or verification report.
+14. Submit the report to Quality Assurance for approval.
 
 ### 4.4 Approve the procedure for use at the receiving laboratory
 
 1. Review the transfer or verification report against the approved protocol.
 2. Approve the report when the acceptance criteria recorded in the protocol are met.
-3. Record the Quality Assurance approval of the report in FL-EDMS.
-4. Confirm that the report approval is recorded in FL-EDMS.
-5. Notify the receiving laboratory of the report approval.
-6. Authorize the receiving laboratory to use the procedure for GMP testing only after the report approval is recorded.
-7. File the approved protocol in FL-EDMS.
-8. File the approved report in FL-EDMS.
-9. Refer any proposed change to the transferred or verified procedure for handling under SOP-QA-004, Change Control.
-10. Refer any proposed change to a related specification for handling under SOP-QA-028, Specification Management.
+3. Refer the report to the QA Manager for final Quality Assurance disposition when the acceptance criteria recorded in the protocol are not met.
+4. Record the Quality Assurance approval of the report in FL-EDMS.
+5. Confirm that the report approval is recorded in FL-EDMS.
+6. Notify the receiving laboratory of the report approval.
+7. Authorize the receiving laboratory to use the procedure for GMP testing only after the report approval is recorded.
+8. File the approved protocol in FL-EDMS.
+9. File the approved report in FL-EDMS.
+10. Refer any proposed change to the transferred or verified procedure for handling under SOP-QA-004, Change Control.
+11. Refer any proposed change to a related specification for handling under SOP-QA-028, Specification Management.
 
 ## 5. Records
 

@@ -1,6 +1,6 @@
 # SOP-QC-010 — Compressed Gases and Clean Utilities Monitoring
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -74,7 +74,7 @@ Water and clean steam are governed by SOP-QC-009, Pharmaceutical Water and Clean
 5. Test each compressed air sample for oil content.
 6. Record each test result against the point of use sampled.
 7. Compare each result with the level table held in FL-EDMS.
-8. Compare bioburden results for product-contact gas delivered to Grade A/B points with the company-set action limit of 1 CFU/m³.
+8. Compare bioburden results for product-contact gas delivered to Grade A/B points with the action limit in the level table held in FL-EDMS.
 9. Flag any result that reaches an action limit.
 10. Pass all results to the Microbiology Supervisor for first review.
 11. Review each result against the level table during first review.
@@ -117,7 +117,7 @@ Water and clean steam are governed by SOP-QC-009, Pharmaceutical Water and Clean
 
 1. Receive each bulk or cylinder gas delivery against its certificate.
 2. Pass the certificate to Quality Control for review.
-3. Review the certificate under SOP-QC-008, Raw Material Sampling, Testing, and TSE/BSE Control.
+3. Review the certificate against the delivery documentation, confirming the identity and quantity delivered and that each certified result meets its applicable limit.
 4. Review the supplier information under SOP-QA-015, Supplier Quality.
 5. Record the certificate review in FL-EDMS.
 6. Release accepted gas for use in production and the QC laboratory.

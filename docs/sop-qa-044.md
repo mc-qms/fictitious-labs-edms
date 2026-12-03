@@ -1,6 +1,6 @@
 # SOP-QA-044 — GMP Spare Parts Control and Post-Maintenance Return-to-Service
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Engineering and Maintenance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Engineering and Maintenance
 
 ## 1. Purpose
 
@@ -55,10 +55,9 @@ This procedure covers spare parts control and the return of equipment to service
 6. Return an unused spare part to its labeled storage location.
 7. Remove a damaged spare part from GMP storage.
 8. Tag defective equipment out of service in accordance with WI-MF-003, Clean/Dirty Hold Time and Equipment Status Tagging.
-9. Tag defective equipment out of service in accordance with SOP-QA-020, Calibration and Preventive Maintenance.
-10. Keep segregated storage in place for product-contact spare parts.
-11. Keep the equipment label with the stored product-contact spare part.
-12. Check stored product-contact spare parts for cleanliness before use.
+9. Keep segregated storage in place for product-contact spare parts.
+10. Keep the equipment label with the stored product-contact spare part.
+11. Check stored product-contact spare parts for cleanliness before use.
 
 ### 4.2 Replace a part
 

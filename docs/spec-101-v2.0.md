@@ -1,10 +1,10 @@
 # SPEC-101 — FL-101 Drug Substance Specification
 
-**Fictitious Labs Inc.** · Version 2.0 · Effective 2026-11-25 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 2.1 · Effective 2026-12-02 · Owner: Quality Assurance
 
 ## 1. Product
 
-FL-101, a monoclonal antibody drug substance derived from the approved CHO cell line, manufactured at Fictitious Labs Inc. and stored frozen at −20 °C ± 5 °C. This specification is established and maintained under SOP-QA-028, Specification Management. The retest period is assigned under SOP-QC-002, Stability Testing, and is not fixed by this specification.
+FL-101, a monoclonal antibody drug substance derived from the approved CHO cell line, manufactured at Fictitious Labs Inc. and stored frozen at −20 °C ± 5 °C. This specification is established and maintained under SOP-QA-028, Specification Management. The retest period is assigned under SOP-QC-016, Stability Program, and is not fixed by this specification.
 
 ## 2. Release specification
 
@@ -34,7 +34,7 @@ FL-101, a monoclonal antibody drug substance derived from the approved CHO cell 
 - SOP-QA-012, Out-of-Specification (OOS) Investigation.
 - SOP-QA-024, Aseptic Processing and Media Fills.
 - SOP-QA-028, Specification Management.
-- SOP-QC-002, Stability Testing.
+- SOP-QC-016, Stability Program.
 - SOP-QC-003, Analytical Procedure Validation.
 - TM-QC-101, Protein Concentration by UV Absorbance (A280), FL-101 Drug Substance.
 - TM-QC-102, Identity by Peptide Mapping, FL-101 Drug Substance.

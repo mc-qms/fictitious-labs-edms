@@ -1,10 +1,10 @@
 # SOP-QC-014 — Bench Instrument Operation and Daily Checks
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Control
 
 ## 1. Purpose
 
-State the routine checks for balances, pH meters, pipettes, and biological safety cabinets, and identify the UV spectrophotometer as instrument UV-02, for use under SOP-QA-020, Calibration and Preventive Maintenance, and SOP-QC-006, Reference Standards and Laboratory Controls.
+State the routine checks for balances, pH meters, pipettes, and biological safety cabinets, for use under SOP-QA-020, Calibration and Preventive Maintenance, and SOP-QC-006, Reference Standards and Laboratory Controls.
 
 ## 2. Balances
 
@@ -77,4 +77,3 @@ State the routine checks for balances, pH meters, pipettes, and biological safet
 - SOP-QA-020, Calibration and Preventive Maintenance.
 - SOP-QA-034, Routine Facility Cleaning, Sanitization, and Sporicidal Rotation.
 - SOP-QC-006, Reference Standards and Laboratory Controls.
-- TM-QC-101, Protein Concentration by UV Absorbance (A280), FL-101 Drug Substance.

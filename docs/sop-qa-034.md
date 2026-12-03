@@ -1,6 +1,6 @@
 # SOP-QA-034 — Routine Facility Cleaning, Sanitization, and Sporicidal Rotation
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -93,7 +93,7 @@ Clean each surface before disinfection, because residues and soil are removed be
 
 ### 4.3 Apply the sporicidal rotation
 
-Apply a sporicidal agent at the frequency stated in the cleaning and disinfection program for the grade of the area.
+Apply a sporicidal agent at the frequency stated in the cleaning and disinfection program for the grade of the area, and in no case less often than the minimum frequencies stated in steps 6 to 8 of this section.
 
 1. Review the sporicidal rotation in the cleaning and disinfection program.
 2. Identify the sporicidal agent specified in the program for the scheduled rotation.

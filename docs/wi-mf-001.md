@@ -1,6 +1,6 @@
 # WI-MF-001 — Packaging and Labeling Instructions, FL-101 Drug Substance
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Manufacturing
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Manufacturing
 
 ## 1. Purpose
 
@@ -23,7 +23,7 @@ Print or overprint each container label with the following, taken from the batch
 | Protein concentration (actual result) | Batch record, tested under TM-QC-101 |
 | Container volume | Batch record |
 | Storage statement: "Store at −20 °C ± 5 °C" | This instruction |
-| Retest date | Batch record, as assigned under SOP-QC-002 |
+| Retest date | Batch record, as assigned under SOP-QC-016 |
 | Statement: "For further manufacturing use only" | This instruction |
 | Manufacturer: Fictitious Labs Inc. | This instruction |
 
@@ -47,5 +47,5 @@ Print or overprint each container label with the following, taken from the batch
 - SOP-QA-006, Batch Record Review and Product Release.
 - SOP-QA-022, Labeling and Packaging Control.
 - SOP-QA-027, Batch Record Content and Control.
-- SOP-QC-002, Stability Testing.
+- SOP-QC-016, Stability Program.
 - TM-QC-101, Protein Concentration by UV Absorbance (A280), FL-101 Drug Substance.

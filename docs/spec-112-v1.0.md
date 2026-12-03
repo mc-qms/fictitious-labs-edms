@@ -1,6 +1,6 @@
 # SPEC-112 — Sterilizing-Grade Filter FLT-022
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-12-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Assurance
 
 ## 1. Material
 
@@ -13,7 +13,7 @@ Sterilizing-grade filter, equipment and material designation FLT-022: 0.22 µm P
 | Identity | Part number, pore size, and membrane material verified against the qualified designation | 0.22 µm pore size; PVDF membrane; part number matches FLT-022 |
 | Packaging integrity | Visual examination | Sterile barrier intact; no damage to packaging or device |
 | Sterility assurance | Supplier certificate of conformance | Sterilization process and sterility assurance level stated on the certificate |
-| Bacterial retention | Supplier validation data, on file | Retention of ≥ 10⁷ CFU/cm² of *Brevadimonas diminuta* demonstrated in the supplier's validation under ASTM F838 |
+| Bacterial retention | Supplier validation data, on file | Retention of ≥ 10⁷ CFU/cm² of *Brevundimonas diminuta* demonstrated in the supplier's validation under ASTM F838 |
 | Extractables | Supplier data package, on file under SOP-QA-032 | Extractables profile for the qualified membrane on file |
 
 ## 3. Application

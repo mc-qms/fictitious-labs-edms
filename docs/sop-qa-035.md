@@ -1,6 +1,6 @@
 # SOP-QA-035 — Cold Chain Management and Temperature Excursion Evaluation
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -94,10 +94,11 @@ This procedure covers transport and distribution only.
 7. Decide whether the product remains acceptable when the time out of condition is within the stability budget.
 8. Document the evaluation in the distribution record.
 9. Raise a deviation under SOP-QA-010, Handling of Deviations, when the time out of condition exceeds the stability budget.
-10. Notify the consignee before the product is used when the time out of condition exceeds the stability budget.
-11. Record the consignee notification in the distribution record.
-12. Obtain QA Manager approval of the disposition for an excursion beyond the stability budget.
-13. Record the disposition in the distribution record.
+10. Quality Assurance decides the disposition of the product for an excursion beyond the stability budget.
+11. Obtain QA Manager approval of the disposition for an excursion beyond the stability budget.
+12. Notify the consignee of the disposition before the product is used when the time out of condition exceeds the stability budget.
+13. Record the consignee notification in the distribution record.
+14. Record the disposition in the distribution record.
 
 ### 4.4 Close the shipment
 

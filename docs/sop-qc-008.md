@@ -1,6 +1,6 @@
 # SOP-QC-008 — Raw Material Sampling, Testing, and TSE/BSE Control
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -35,7 +35,7 @@ Does not cover the creation or approval of specifications, which follows SOP-QA-
 - **Quality Assurance**
   - Approve each written justification for reduced testing.
   - Approve each TSE/BSE risk assessment.
-  - Decide the disposition of a material that fails its specification under SOP-QA-015, Supplier Quality.
+  - Decide the disposition of a material that fails its specification under SOP-QA-010, Handling of Deviations.
 
 - **QA Manager**
   - Approve a TSE/BSE risk assessment where Quality Assurance escalates the assessment for management approval.
@@ -86,7 +86,7 @@ Does not cover the creation or approval of specifications, which follows SOP-QA-
 13. Handle a material that fails its specification under SOP-QA-010, Handling of Deviations.
 14. Reject a material that fails its specification.
 15. Change the rejected lot to Rejected status under SOP-QA-023, Warehouse and Distribution Control.
-16. Route the rejected lot for disposition under SOP-QA-015, Supplier Quality.
+16. Route the rejected lot for disposition under SOP-QA-010, Handling of Deviations.
 
 ### 4.3 Apply reduced testing where justified
 
@@ -144,4 +144,7 @@ Sampling records, test records, material release records, written justifications
 - SOP-QC-003, Analytical Procedure Validation.
 - SOP-QC-006, Reference Standards and Laboratory Controls.
 - SOP-QC-007, Analytical Method Transfer and Compendial Verification.
-- SPEC-101, FL-101 Drug Substance Specification.
+- SPEC-110, CHO Basal Culture Medium.
+- SPEC-111, Protein A Capture Resin RES-310.
+- SPEC-112, Sterilizing-Grade Filter FLT-022.
+- SPEC-113, Single-Use Bulk Container, 500 mL.

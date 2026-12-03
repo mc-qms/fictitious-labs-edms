@@ -1,6 +1,6 @@
 # SOP-QA-039 — Batch and Lot Numbering and Expiration Dating
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -30,7 +30,7 @@ Does not cover batch number assignment or batch record issuance. Batch number as
 **Quality Control**
 
 - Assign raw-material retest dates.
-- Assign the FL-101 retest date under SOP-QC-002, Stability Testing.
+- Assign the FL-101 retest date under SOP-QC-016, Stability Program.
 - Assign QC sample IDs.
 - Retest material that is past its retest date under SOP-QC-008, Raw Material Sampling, Testing, and TSE/BSE Control.
 
@@ -86,7 +86,7 @@ Does not cover batch number assignment or batch record issuance. Batch number as
 1. Record the date of manufacture for FL-101 drug substance.
 2. Use the date the drug substance is filled into its final containers after sterile filtration as the date of manufacture.
 3. Assign a retest date to FL-101.
-4. Assign the retest date under SOP-QC-002, Stability Testing.
+4. Assign the retest date under SOP-QC-016, Stability Program.
 5. Base the retest date on stability data.
 6. Do not take a fixed retest period from SPEC-101, FL-101 Drug Substance Specification.
 7. Note that the specification deliberately does not fix the retest period.
@@ -104,8 +104,8 @@ Does not cover batch number assignment or batch record issuance. Batch number as
 ### 4.4 Control raw-material dating
 
 1. Confirm material lot identity on receipt.
-2. Follow SOP-QA-023, Warehouse and Distribution Control for material lot identity on receipt.
-3. Follow SOP-QC-008, Raw Material Sampling, Testing, and TSE/BSE Control for material lot identity on receipt.
+2. Follow SOP-QA-023, Warehouse and Distribution Control for the receipt and warehouse handling of the material lot.
+3. Follow SOP-QC-008, Raw Material Sampling, Testing, and TSE/BSE Control for the sampling and identity verification of the material lot.
 4. Record the supplier lot number in the receipt record.
 5. Assign a QC sample ID to each sample taken.
 6. Use the format QC-<YYYY>-<NNNN> for each QC sample ID.
@@ -139,7 +139,7 @@ Lot number assignments, sub-lot and pooled lot records, retest date assignments,
 - SOP-QA-010, Handling of Deviations.
 - SOP-QA-023, Warehouse and Distribution Control.
 - SOP-QA-027, Batch Record Content and Control.
-- SOP-QC-002, Stability Testing.
+- SOP-QC-016, Stability Program.
 - SOP-QC-008, Raw Material Sampling, Testing, and TSE/BSE Control.
 - SPEC-101, FL-101 Drug Substance Specification.
 - FRM-MF-101, Master Batch Record, FL-101 Drug Substance.

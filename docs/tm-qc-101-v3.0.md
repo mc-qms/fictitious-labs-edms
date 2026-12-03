@@ -1,6 +1,6 @@
 # TM-QC-101 — Protein Concentration by UV Absorbance (A280), FL-101 Drug Substance
 
-**Fictitious Labs Inc.** · Version 3.0 · Effective 2026-09-14 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 3.1 · Effective 2026-12-02 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -25,9 +25,13 @@ extinction coefficient.
 | Extinction coefficient (E 1%) | 1.42 |
 | Reporting precision | One decimal place (mg/mL), per SOP-QA-002 |
 
-## 4. Acceptance criterion
+## 4. System suitability
 
-**9.0 – 11.0 mg/mL.**
+1. The relative standard deviation of the three absorbance readings
+   of the diluted sample is ≤ 2.0%.
+
+A run that does not meet the criterion in this section yields no
+reportable result.
 
 ## 5. Procedure (summary)
 
@@ -41,14 +45,32 @@ extinction coefficient.
 5.8 Report the result per SOP-QA-002 (average of replicates, rounded once,
 one decimal place).
 
-## 6. References
+## 6. Result and reporting
+
+Concentration of the diluted sample (mg/mL) = mean absorbance × 10 ÷
+1.42, using the method extinction coefficient (E 1% = 1.42) at a 1 cm
+path length. Concentration of the sample (mg/mL) = concentration of
+the diluted sample × 10, the dilution factor. The mean absorbance is
+the mean of the three readings taken under section 5. The reported
+result is the calculated concentration, reported to one decimal place
+per SOP-QA-002. Record per SOP-QA-001.
+
+Acceptance of the reported result is per SPEC-101, FL-101 Drug
+Substance Specification. This method states no acceptance criterion
+for the product.
+
+## 7. References
 
 - SOP-QA-001, Good Documentation Practices
 - SOP-QA-002, Reporting Numerical Values
 - FRM-QC-101, A280 Assay Worksheet
+- SPEC-101, FL-101 Drug Substance Specification
 
-## 7. Revision history
+## 8. Revision history
 
+- v3.1 (2026-12-02): Section 4 restated as system suitability;
+  calculation added at section 6; the product acceptance criterion is
+  removed from this method — acceptance is per SPEC-101.
 - v3.0 (2026-09-14): Acceptance criterion tightened from 8.5–11.5 mg/mL to
   9.0–11.0 mg/mL following the FL-101 process capability review.
 - v2.0 (2025-11-03): Dilution changed from 1:5 to 1:10.

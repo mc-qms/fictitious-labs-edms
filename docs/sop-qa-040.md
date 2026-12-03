@@ -1,6 +1,6 @@
 # SOP-QA-040 — Process and Product Technology Transfer and Comparability
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -42,7 +42,7 @@ Does not cover analytical procedure transfer. Analytical procedure transfer is g
 
 **Regulatory Affairs**
 
-- Assess filing impact under SOP-QA-004, Change Control, §4.3.
+- Provide Regulatory Affairs input to the filing impact assessment, which Quality Assurance performs under SOP-QA-004, Change Control, §4.3.
 - Determine, with Quality Assurance, whether process, nonclinical, or clinical bridging is also required.
 - Record the filing impact assessment in the comparability documentation.
 
@@ -63,11 +63,11 @@ Does not cover analytical procedure transfer. Analytical procedure transfer is g
 5. Prepare a transfer protocol for the transfer.
 6. Include the transfer activities in the transfer protocol.
 7. Include the responsibilities for the transfer activities in the transfer protocol.
-8. Submit the transfer protocol to Quality Assurance for approval.
-9. Obtain Quality Assurance approval of the transfer protocol.
-10. Begin transfer work only after Quality Assurance has approved the transfer protocol.
-11. Assess risk for the transfer following SOP-QA-009, Quality Risk Management.
-12. Record the risk assessment with the transfer documentation.
+8. Assess risk for the transfer following SOP-QA-009, Quality Risk Management.
+9. Record the risk assessment with the transfer documentation.
+10. Submit the transfer protocol to Quality Assurance for approval.
+11. Obtain Quality Assurance approval of the transfer protocol.
+12. Begin transfer work only after Quality Assurance has approved the transfer protocol.
 13. Make any underlying change through SOP-QA-004, Change Control.
 14. Plan validation at the receiving unit following SOP-QA-016, Process Validation.
 
@@ -83,10 +83,11 @@ Does not cover analytical procedure transfer. Analytical procedure transfer is g
 8. Include the transfer results in the transfer report.
 9. Include the validation results in the transfer report.
 10. Submit the transfer report to Quality Assurance for approval.
-11. Obtain Quality Assurance approval of the transfer report.
-12. Manufacture for release at the receiving unit only after Quality Assurance has approved the transfer report.
-13. Retain the approved transfer protocol with the transfer documentation.
-14. Retain the approved transfer report with the transfer documentation.
+11. The QA Manager reviews the transfer report for approval.
+12. Obtain Quality Assurance approval of the transfer report.
+13. Manufacture for release at the receiving unit only after Quality Assurance has approved the transfer report.
+14. Retain the approved transfer protocol with the transfer documentation.
+15. Retain the approved transfer report with the transfer documentation.
 
 ### 4.3 Assess comparability after a change
 
@@ -109,7 +110,7 @@ Does not cover analytical procedure transfer. Analytical procedure transfer is g
 17. Have Quality Assurance, with Regulatory Affairs, determine whether nonclinical bridging is also required.
 18. Have Quality Assurance, with Regulatory Affairs, determine whether clinical bridging is also required.
 19. Record each bridging determination in the comparability documentation.
-20. Have Regulatory Affairs assess filing impact under SOP-QA-004, Change Control, §4.3.
+20. Have Quality Assurance assess filing impact under SOP-QA-004, Change Control, §4.3, with Regulatory Affairs input.
 21. Record the filing impact assessment in the comparability documentation.
 
 ### 4.4 Decide and document the outcome
@@ -121,12 +122,13 @@ Does not cover analytical procedure transfer. Analytical procedure transfer is g
 5. Use the changed process for released product only when the comparability conclusion has not failed.
 6. Stop use of the changed process for released product when the comparability conclusion has failed.
 7. Submit a failed comparability outcome to Quality Assurance for disposition.
-8. Obtain the Quality Assurance disposition of the failed comparability outcome.
-9. Record the Quality Assurance disposition in the comparability documentation.
-10. Use the changed process for released product after a failed conclusion only as dispositioned by Quality Assurance.
-11. Provide the comparability outcome for the annual product quality review under SOP-QA-021, Annual Product Quality Review.
-12. Retain the approved comparability protocol with the comparability documentation.
-13. Retain the comparability conclusion with the comparability documentation.
+8. The QA Manager reviews the comparability outcome for disposition.
+9. Obtain the Quality Assurance disposition of the failed comparability outcome.
+10. Record the Quality Assurance disposition in the comparability documentation.
+11. Use the changed process for released product after a failed conclusion only as dispositioned by Quality Assurance.
+12. Provide the comparability outcome for the annual product quality review under SOP-QA-021, Annual Product Quality Review.
+13. Retain the approved comparability protocol with the comparability documentation.
+14. Retain the comparability conclusion with the comparability documentation.
 
 ## 5. Records
 

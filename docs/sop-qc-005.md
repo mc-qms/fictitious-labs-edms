@@ -1,6 +1,6 @@
 # SOP-QC-005 — Retention (Reserve) Samples
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -66,7 +66,7 @@ Does not cover stability samples, which follow SOP-QC-002, Stability Testing, or
 
 ### 4.5 Retain and destroy
 
-1. Retain each retention sample for at least one year after the lot's expiration date or, where the lot carries a retest date assigned under SOP-QC-002, Stability Testing, one year after that date.
+1. Retain each retention sample for at least one year after the lot's expiration date or, where the lot carries a retest date assigned under SOP-QC-016, Stability Program, one year after that date.
 2. Destroy a retention sample only after its retention period has ended.
 3. Obtain Quality Assurance approval before each destruction.
 4. Record each destruction in the retention sample inventory.
@@ -84,4 +84,5 @@ The retention sample inventory in FL-EDMS; annual examination records; removal a
 - SOP-QA-013, Complaint Handling.
 - SOP-QA-014, Product Recall.
 - SOP-QC-002, Stability Testing.
+- SOP-QC-016, Stability Program.
 - SPEC-101, FL-101 Drug Substance Specification.

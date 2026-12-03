@@ -1,6 +1,6 @@
 # SPEC-110 — CHO Basal Culture Medium
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-12-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Assurance
 
 ## 1. Material
 
@@ -21,7 +21,7 @@ Powdered basal culture medium used to prepare the culture medium for the seed an
 ## 3. Application
 
 1. Sample each lot received under the sampling plan of SOP-QC-008, Raw Material Sampling, Testing, and TSE/BSE Control.
-2. Perform an identity test on each lot received.
+2. Perform an identity verification on each lot received.
 3. Verify the supplier certificate of analysis against every criterion in section 2 that is certified rather than tested in-house.
 4. Hold each lot in Quarantine status until Quality Control releases it for use under SOP-QC-008.
 5. Report each result under SOP-QA-002, Reporting Numerical Values.

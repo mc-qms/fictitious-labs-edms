@@ -1,6 +1,6 @@
 # SOP-QA-042 — Chromatography Resin and Ultrafiltration Membrane Lifecycle Management
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Manufacturing
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Manufacturing
 
 ## 1. Purpose
 
@@ -35,7 +35,6 @@ Does not cover the manufacture of FL-101 itself, which is recorded in FRM-MF-101
 - Approve the maximum reuse cycles stated in each lifecycle record.
 - Assess batches made since the last acceptable performance result under SOP-QA-010, Handling of Deviations, when a performance failure occurs.
 - Approve any lifecycle extension through SOP-QA-004, Change Control.
-- Approve removal from service where Section 4.4 requires it.
 
 **Quality Control**
 

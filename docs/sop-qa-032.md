@@ -1,6 +1,6 @@
 # SOP-QA-032 — Single-Use Systems and Extractables/Leachables
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -18,6 +18,7 @@ Does not cover sterilizing-grade filters themselves, which are governed by SOP-Q
 
 - Approves each extractables/leachables risk assessment before first use of an assembly.
 - Approves the qualification of a single-use assembly for use.
+- Releases single-use component lots for use after a conforming certificate review.
 - Approves changes to single-use components through change control.
 - Dispositions deviations associated with single-use systems.
 
@@ -52,11 +53,9 @@ Does not cover sterilizing-grade filters themselves, which are governed by SOP-Q
 1. Identify each single-use component in the proposed assembly.
 2. Confirm that each component is in product contact for FL-101 manufacture.
 3. Verify that each component supplier appears on the Approved Supplier List under SOP-QA-015, Supplier Quality.
-4. Request the supplier's extractables data for each component.
-5. Prepare an extractables/leachables risk assessment for the assembly under SOP-QA-009, Quality Risk Management.
-6. Submit the risk assessment to Quality Assurance for approval.
-7. Record the approved qualification in the assembly qualification record.
-8. Release the assembly for first use only after Quality Assurance approval.
+4. Complete the extractables/leachables assessment of the assembly under section 4.3.
+5. Record the approved qualification in the assembly qualification record.
+6. Release the assembly for first use only after Quality Assurance approval.
 
 ### 4.2 Receive and release single-use components
 
@@ -68,7 +67,7 @@ Does not cover sterilizing-grade filters themselves, which are governed by SOP-Q
 6. Review the certificate of endotoxin conformity for the lot, as applicable.
 7. Review the certificate of particulate conformity for the lot, as applicable.
 8. Record the certificate review outcome.
-9. Release the lot for use after a conforming certificate review.
+9. Quality Assurance releases the lot for use after a conforming certificate review.
 10. Quarantine a lot with a nonconforming certificate.
 11. Notify Quality Assurance of a nonconforming certificate.
 12. Handle a nonconforming lot under SOP-QA-010, Handling of Deviations, where Quality Assurance directs it.

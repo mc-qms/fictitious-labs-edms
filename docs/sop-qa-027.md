@@ -1,6 +1,6 @@
 # SOP-QA-027 — Batch Record Content and Control
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -60,8 +60,8 @@ Does not cover the review of completed batch records or the release, rejection, 
 ### 4.2 Approve the master batch record
 
 1. Review the draft master batch record against the approved process description and the approved FL-101 specification.
-2. Approve the master batch record in FL-EDMS.
-3. Obtain QA Manager approval for the initial issue of a master batch record for a new product or a new manufacturing process.
+2. Obtain QA Manager approval for the initial issue of a master batch record for a new product or a new manufacturing process.
+3. Approve the master batch record in FL-EDMS.
 4. Make the approved master batch record effective in FL-EDMS under SOP-QA-003, Document Control.
 5. Withdraw superseded versions of the master batch record from use under SOP-QA-003, Document Control.
 

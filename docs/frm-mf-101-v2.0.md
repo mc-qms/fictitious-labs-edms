@@ -1,6 +1,6 @@
 # FRM-MF-101 — Master Batch Record, FL-101 Drug Substance
 
-**Fictitious Labs Inc.** · Version 2.0 · Effective 2026-08-17 · Owner: Manufacturing
+**Fictitious Labs Inc.** · Version 2.1 · Effective 2026-12-02 · Owner: Manufacturing
 
 This is the master batch record for FL-101 drug substance, approved and issued under SOP-QA-027, Batch Record Content and Control. Quality Assurance reproduces this master exactly to create the executed batch record for each batch; the executed record carries the batch number and page numbers (page X of Y) printed on every page.
 
@@ -49,7 +49,7 @@ Filter the pool through a sterilizing filter (FLT-022) and fill into 500 mL bulk
 
 ## Batch summary
 
-Complete the batch summary at the close of manufacture: batch number; final protein concentration; total filled volume; actual yield and percentage of theoretical yield; and the retest date assigned under SOP-QC-002, Stability Testing.
+Complete the batch summary at the close of manufacture: batch number; final protein concentration; total filled volume; actual yield and percentage of theoretical yield; and the retest date assigned under SOP-QC-016, Stability Program.
 
 ## Label specimen
 

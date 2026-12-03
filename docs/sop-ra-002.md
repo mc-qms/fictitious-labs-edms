@@ -1,6 +1,6 @@
 # SOP-RA-002 — Biological Product Deviation Reporting
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Regulatory Affairs
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Regulatory Affairs
 
 ## 1. Purpose
 
@@ -35,10 +35,9 @@ FL-101 is regulated by CBER.
 - Refers recall events from assessment under SOP-QA-014, Product Recall.
 - Provides the source record for a referred event to Regulatory Affairs.
 
-**QA Manager**
+**QA Manager** (interface)
 
-- Makes the final reportability determination under SOP-RA-001, Adverse Event Intake and Reporting.
-- Provides the final reportability determination to Regulatory Affairs.
+- The QA Manager's final reportability determination is made under SOP-RA-001, Adverse Event Intake and Reporting (and SOP-QA-014, Product Recall, for recall events), not under this procedure; the determination is an input to this procedure and is provided to Regulatory Affairs under those procedures.
 
 ## 4. Procedure
 
@@ -52,7 +51,7 @@ The safety function sits in Regulatory Affairs.
 
 1. Receive the referred event record from the referring function.
 2. Confirm the record identifies the source process.
-3. Confirm the QA Manager has made the final reportability determination under SOP-RA-001, Adverse Event Intake and Reporting.
+3. Confirm the QA Manager has made the final reportability determination under SOP-RA-001, Adverse Event Intake and Reporting (or, for a recall event, under SOP-QA-014, Product Recall).
 4. Confirm the determination states the event is reportable.
 5. Stop the intake check if the determination is not present.
 6. Return the record to the referring function if the determination is not present.
