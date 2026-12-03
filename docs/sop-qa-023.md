@@ -1,6 +1,6 @@
 # SOP-QA-023 — Warehouse and Distribution Control
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Manufacturing
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Manufacturing
 
 ## 1. Purpose
 
@@ -29,7 +29,7 @@ Does not cover transport qualification of specific shipping lanes, which is asse
 - **Quality Assurance**
   - Provide quality oversight of warehouse and distribution controls.
   - Review quality concerns.
-  - Make decisions on product status and disposition together with Quality Control.
+  - Make decisions on product status and disposition.
   - Release materials for use.
 
 ## 4. Procedure

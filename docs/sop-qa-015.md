@@ -1,6 +1,6 @@
 # SOP-QA-015 — Supplier Quality
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -8,7 +8,7 @@ Establish how suppliers of materials, components, and services are selected, qua
 
 ## 2. Scope
 
-Applies to the qualification, auditing, and monitoring of suppliers and contractors whose materials or services affect product quality at Fictitious Labs Inc., a US-based biologics organization manufacturing monoclonal antibody drug substance in the United States, in the following functions: Quality Assurance, Warehouse and distribution, and the purchasing activity of any function.
+Applies to the qualification, auditing, and monitoring of suppliers and contractors whose materials or services affect product quality at Fictitious Labs Inc., a US-based biologics organization manufacturing monoclonal antibody drug substance in the United States, in the following functions: Quality Assurance, Quality Control, Warehouse and distribution, and the purchasing activity of any function.
 
 Does not cover purchasing of indirect goods and services that cannot affect product quality.
 
@@ -23,6 +23,12 @@ Does not cover purchasing of indirect goods and services that cannot affect prod
   - Evaluate suppliers and contract manufacturers, including laboratories, for GMP compliance at the sites and for the operations being contracted.
   - Quality Assurance assigns auditors, who are trained and independent of the supplier relationship.
   - Quality Assurance approves audit plans and reports.
+
+- **Warehouse**
+  - Receive materials under SOP-QA-023, Warehouse and Distribution Control: examine containers on receipt, keep materials quarantined pending release, and record and report receipt problems the same day.
+
+- **Quality Control**
+  - Determine the sampling and testing for each material from its approved specification.
 
 - **Quality Assurance**
   - Quality Assurance is the designated Quality Unit function for supplier approval and oversight.

@@ -1,6 +1,6 @@
 # SOP-QA-022 — Labeling and Packaging Control
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Manufacturing
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Manufacturing
 
 ## 1. Purpose
 
@@ -8,7 +8,7 @@ Establish how labeling and packaging materials are controlled, issued, reconcile
 
 ## 2. Scope
 
-Applies to the receipt, storage, issuance, application, and reconciliation of labels and packaging materials at Fictitious Labs Inc., a US-based biologics organization manufacturing monoclonal antibody drug substance in the United States, in the following functions: Packaging and labeling, Quality Assurance, Manufacturing.
+Applies to the receipt, storage, issuance, application, and reconciliation of labels and packaging materials at Fictitious Labs Inc., a US-based biologics organization manufacturing monoclonal antibody drug substance in the United States, in the following functions: Packaging and labeling, Quality Assurance, Quality Control, Warehouse, Manufacturing.
 
 Does not cover artwork design and regulatory approval of label content, which follows the regulatory labeling procedures.
 
@@ -29,6 +29,12 @@ Does not cover artwork design and regulatory approval of label content, which fo
   - Check the labeling and associated batch records assigned for review: the identity and content of labeling issued for the batch against the Packaging Instructions and batch production record at issuance, the correctness of overprinting during packaging, and the labeling entries in the batch packaging record at completion.
   - Record the results of each check in the batch packaging record.
 
+- **Quality Control**
+  - Sample and examine or test labeling and packaging materials against their specifications, under SOP-QA-015, Supplier Quality.
+
+- **Warehouse**
+  - Store labeling and packaging materials; review stock with Quality Assurance for obsolete or outdated materials; issue materials through authorized warehouse or packaging personnel.
+
 - **Quality Assurance**
   - Review production records for errors.
   - Ensure errors are investigated.
@@ -48,14 +54,13 @@ Does not cover artwork design and regulatory approval of label content, which fo
 5. Investigate damage or any other problem that could affect material quality before accepting or releasing the material.
 6. Record damage or any other problem that could affect material quality before accepting or releasing the material.
 7. Report damage or any other problem that could affect material quality to Quality Assurance before accepting or releasing the material.
-8. Sample and examine or test labeling and packaging materials before use against the applicable written specifications.
-9. Quality Control samples and examines or tests each material against its specification, under SOP-QA-015, Supplier Quality.
-10. Quality Assurance releases each material for use, under SOP-QA-015, Supplier Quality.
-11. Keep materials quarantined until the required examination or testing is complete and Quality Assurance releases them for use.
-12. Identify each lot and its status.
-13. Identify and control rejected materials to prevent their use. Rejected material carries Rejected status in FL-EDMS and is physically segregated in the quarantine area.
-14. Only Quality Assurance dispositions rejected material, by destruction or return to the supplier.
-15. Record receipt, examination or testing, and acceptance or rejection for each shipment of each labeling and packaging material in the material receipt record in FL-EDMS.
+8. Quality Control samples and examines or tests each material against its specification, under SOP-QA-015, Supplier Quality.
+9. Quality Assurance releases each material for use, under SOP-QA-015, Supplier Quality.
+10. Keep materials quarantined until the required examination or testing is complete and Quality Assurance releases them for use.
+11. Identify each lot and its status.
+12. Identify and control rejected materials to prevent their use. Rejected material carries Rejected status in FL-EDMS and is physically segregated in the quarantine area.
+13. Only Quality Assurance dispositions rejected material, by destruction or return to the supplier.
+14. Record receipt, examination or testing, and acceptance or rejection for each shipment of each labeling and packaging material in the material receipt record in FL-EDMS.
 
 ### 4.2 Store and control materials
 
@@ -128,15 +133,16 @@ Does not cover artwork design and regulatory approval of label content, which fo
 3. Document the reconciliation results for every batch.
 4. Stop the line if any discrepancy is found in the labeling count.
 5. Do not restart until the discrepancy has been investigated and the authorized restart decision has been recorded. Restart after a labeling-count discrepancy requires Quality Assurance authorization; the investigation and its documentation are completed under SOP-QA-010 before restart.
-6. Keep returned labeling identified and stored to prevent mix-ups while completing the batch reconciliation.
-7. At completion, destroy all excess labeling bearing batch or control numbers.
-8. At completion, record the destruction of all excess labeling bearing batch or control numbers.
-9. Uncoded printed materials may be returned to stock under this procedure: identity and count are verified by Packaging with Quality Assurance before return.
-10. The return of uncoded printed materials is recorded in FL-EDMS.
-11. Reconcile bulk product and printed packaging materials against the number of units produced.
-12. Investigate and satisfactorily account for significant or unusual discrepancies before product release. Printed labeling must be 100 percent accounted for; any unexplained count discrepancy is significant. Bulk and packaging material yields are reconciled against the limits in the Packaging Instructions.
-13. Quality Assurance decides whether a discrepancy is satisfactorily accounted for before release.
-14. Reconciliation results, discrepancies, investigations, and destruction records are recorded in the batch packaging record in FL-EDMS; no additional site-specific reconciliation requirements apply.
+6. Restart after a corrected non-count discrepancy — an incorrect label, printing error, or failed line monitor under section 4.5 — requires the Packaging Supervisor's authorization, recorded in the batch packaging record.
+7. Keep returned labeling identified and stored to prevent mix-ups while completing the batch reconciliation.
+8. At completion, destroy all excess labeling bearing batch or control numbers.
+9. At completion, record the destruction of all excess labeling bearing batch or control numbers.
+10. Uncoded printed materials may be returned to stock under this procedure: identity and count are verified by Packaging with Quality Assurance before return.
+11. The return of uncoded printed materials is recorded in FL-EDMS.
+12. Reconcile bulk product and printed packaging materials against the number of units produced.
+13. Investigate and satisfactorily account for significant or unusual discrepancies before product release. Printed labeling must be 100 percent accounted for; any unexplained count discrepancy is significant. Bulk and packaging material yields are reconciled against the limits in the Packaging Instructions.
+14. Quality Assurance decides whether a discrepancy is satisfactorily accounted for before release.
+15. Reconciliation results, discrepancies, investigations, and destruction records are recorded in the batch packaging record in FL-EDMS; no additional site-specific reconciliation requirements apply.
 
 ### 4.7 Complete and review the batch record
 

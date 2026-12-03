@@ -1,6 +1,6 @@
 # SOP-QA-021 — Annual Product Quality Review
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -45,7 +45,7 @@ Does not cover management review of the quality system as a whole, which follows
 3. The review period is the calendar year.
 4. The Report Author prepares the report (number format APQR-<year> for the product, e.g., APQR-2026 for FL-101).
 5. Quality Assurance reviews the report.
-6. The QA Manager approves the report. Each report is completed by March 31 of the following year.
+6. Each report is completed by March 31 of the following year.
 7. Quality Assurance tracks completion in FL-EDMS.
 8. A review may cover more than one product only when the grouping is scientifically justified.
 9. Quality Assurance determines whether products may be grouped.

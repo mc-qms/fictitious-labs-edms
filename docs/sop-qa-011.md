@@ -1,6 +1,6 @@
 # SOP-QA-011 — Corrective and Preventive Action (CAPA)
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -51,7 +51,7 @@ Does not cover the investigations that feed it, which follow SOP-QA-010, Handlin
    - Fixing the instance of the problem is neither a corrective action nor a preventive action.
 5. Define actions that address the identified cause. Consider whether the actions could introduce new risks or increase existing risks. Set the level of effort and documentation in proportion to the risk, uncertainty, importance, and complexity of the issue.
 6. Define the effectiveness check in the action plan before implementing the actions. Specify the evidence, the criteria for determining whether the check is effective, and how and when the evidence will be assessed. Every CAPA must close with the effectiveness check defined when the action is planned; do not define or change the check only after the actions are complete. The CAPA record states, for the effectiveness check: the evidence to be reviewed, the objective pass criteria, the check date (a defined period after implementation), and who performs the check.
-7. The action plan states each action, its owner, its due date, and the effectiveness check. The CAPA Owner, together with Quality Assurance, completes the investigation, root-cause determination — using a documented root-cause method — and the action plan within 30 calendar days of CAPA initiation. The plan is reviewed by the owner of each affected function and approved by Quality Assurance; the approval, recorded by electronic signature in FL-EDMS, authorizes implementation. Extensions to plan or action due dates require QA Manager approval.
+7. The action plan states each action, its owner, its due date, and the effectiveness check. The CAPA Owner, together with Quality Assurance, completes the root-cause determination for the CAPA — using a documented root-cause method, on the conclusions of the source investigation — and the action plan within 30 calendar days of CAPA initiation. The plan is reviewed by the owner of each affected function and approved by Quality Assurance; the approval, recorded by electronic signature in FL-EDMS, authorizes implementation. Extensions to plan or action due dates require QA Manager approval.
 
 ### 4.3 Implement and document actions
 

@@ -1,6 +1,6 @@
 # SOP-QA-013 — Complaint Handling
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -43,7 +43,7 @@ Does not cover adverse-event intake and reporting for pharmacovigilance, which f
 - Quality Assurance (Complaint Intake) enters the complaint in FL-EDMS within 1 business day of receipt.
 - Quality Assurance (Complaint Intake) assigns the complaint number (format COMP-<year>-<number>, e.g., COMP-2026-001).
 - Quality Assurance reviews each complaint within 5 business days of receipt.
-- A reply is sent to the complainant within 30 calendar days of receipt, at closure of the complaint where an investigation is performed.
+- A reply is sent to the complainant within 30 calendar days of receipt where no investigation is performed. Where an investigation is performed, an interim reply is sent within 30 calendar days of receipt and the final reply is sent at closure of the complaint.
 
 ### 4.2 Review and assess the complaint
 

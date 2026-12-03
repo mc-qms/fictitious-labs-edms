@@ -1,6 +1,6 @@
 # SOP-QA-012 — Out-of-Specification (OOS) Investigation
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-11-25 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-11-25 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -66,7 +66,7 @@ Does not cover out-of-specification results on stability studies' alert limits b
 ### 4.4 Conclude and act on the investigation
 
 1. Document whether the original result remains valid or is invalidated. If it is invalidated, document the scientifically sound laboratory cause supporting that conclusion.
-2. For a valid out-of-specification result showing that a drug product fails established standards or specifications, reject the product. Reprocessing may be performed; before acceptance and use, reprocessed material must meet applicable standards, specifications, and other relevant criteria. Quality Assurance makes these decisions as part of the Quality Unit; rejection of a lot, and any disposition of distributed product, requires QA Manager approval.
+2. For a valid out-of-specification result showing that a drug substance fails established standards or specifications, reject the lot. Reprocessing may be performed; before acceptance and use, reprocessed material must meet applicable standards, specifications, and other relevant criteria. Quality Assurance makes these decisions as part of the Quality Unit; rejection of a lot, and any disposition of distributed product, requires QA Manager approval.
 3. For a valid out-of-trend result, the lot is not rejected on that basis alone: Quality Assurance documents the evaluation and its impact assessment, and determines the follow-up, which may include enhanced trending, an investigation under SOP-QA-010, Handling of Deviations, or a CAPA determination under SOP-QA-011.
 4. Document investigation conclusions and follow-up.
 5. The Laboratory Supervisor reviews the laboratory phase.

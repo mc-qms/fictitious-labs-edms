@@ -1,6 +1,6 @@
 # SOP-QA-025 — Viral Clearance
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -76,7 +76,7 @@ Viral safety relies on three complementary elements: controlled starting materia
 
 1. Calculate each step's reduction factor from the ratio of pre-step and post-step virus loads, using titres and volumes: the reduction factor is the total virus load (titre × volume) before the step divided by the total virus load after it, expressed in log10.
 2. Calculate the overall reduction factor as the sum of the individual step reduction factors expressed as log values.
-3. Use an individual reduction factor in the overall reduction only when the factor itself is greater than 1; calculate the overall reduction factor as the sum of the logarithms of the individual step reduction factors. Do not sum reductions that are not significant. Disregard reductions below 1 log10 unless justified. Reductions of 1 to 3 log10 may contribute to overall reduction. An effective step generally provides reproducible reduction in the order of 4 log10 or more in at least two independent studies.
+3. Use an individual reduction factor in the overall reduction only when the reduction is at least 1 log10; calculate the overall reduction factor as the sum of the logarithms of the individual step reduction factors. Do not sum reductions that are not significant. Disregard reductions below 1 log10 unless justified. Reductions of 1 to 3 log10 may contribute to overall reduction. An effective step generally provides reproducible reduction in the order of 4 log10 or more in at least two independent studies.
 4. For relevant and specific model viruses, calculate 95% confidence limits for observed reduction factors wherever possible. Within-assay 95% confidence limits normally should be on the order of ±0.5 log10 of the mean. For between-assay variation, include a reference preparation; its potency estimate should be within approximately 0.5 log10 of the laboratory mean for the assay to be acceptable.
 5. Document justification for lower-precision assays. Confidence limits, reference-preparation potency, and justifications are recorded in the study report.
 6. Quality Assurance, with the Study Director, decides how to handle results that do not meet this guidance.

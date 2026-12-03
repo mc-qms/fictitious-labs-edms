@@ -1,6 +1,6 @@
 # SOP-QA-018 — Computer System Validation and Data Integrity
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -33,6 +33,10 @@ Does not cover business systems with no regulated records, or the validation of 
   - Approve each system's criticality category, risk assessment, user requirements, supplier assessment, validation plan and report, and periodic evaluation.
   - Authorize release of a system for regulated use before use; release of a GMP-critical system also requires QA Manager approval.
 
+- **Document Control**
+  - Maintain the system inventory in FL-EDMS under SOP-QA-003, Document Control.
+  - Share responsibility for archiving retired-system records with the System Owner.
+
 - Personnel assigned duties involving computerized systems must have appropriate qualifications, access, and defined responsibilities. Qualifications and training follow SOP-QA-005, Training and Qualification; responsibility assignments are recorded in the system inventory.
 
 ## 4. Procedure
@@ -42,7 +46,7 @@ Does not cover business systems with no regulated records, or the validation of 
 1. Identify computerized systems that create, process, or store regulated records.
 2. Record their regulated functions in an inventory.
 3. Keep the inventory current. The system of record is the system inventory in FL-EDMS, maintained by Document Control.
-4. When adding or updating an entry, users complete the system name and ID, System Owner, System Administrator, regulated functions, criticality category, Part 11 applicability and closed/open determination, validation status, and periodic evaluation due date.
+4. When adding or updating an entry, users complete the system name and ID, System Owner, System Administrator, regulated functions, criticality category, Part 11 applicability and closed/open determination, validation status, periodic evaluation due date, audit-trail review frequency, and backup frequency.
 5. Assess each system's risks throughout its lifecycle, considering patient safety, data integrity, and product quality.
 6. Document the basis for the extent of validation and data-integrity controls.
 7. Scale validation effort to the system's impact on product quality and data integrity, based on its intended use, not its size.

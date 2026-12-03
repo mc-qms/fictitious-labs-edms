@@ -1,6 +1,6 @@
 # SOP-QA-024 — Aseptic Processing and Media Fills
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Manufacturing
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Manufacturing
 
 ## 1. Purpose
 
@@ -27,11 +27,13 @@ Does not cover terminal sterilization processes, which are validated under SOP-Q
 
 - **Microbiologist**
   - Support contamination-control design, environmental monitoring, aseptic process simulation planning and evaluation, and microbiological investigations.
+  - Assess and record the potential sterility impact of unplanned maintenance on equipment critical to product sterility.
 
 - **Quality Assurance**
   - Oversee the contamination control strategy and monitoring program.
   - Review relevant excursions and investigations.
   - Assess whether changes may affect contamination control.
+  - Approve equipment return to use after unplanned maintenance, on the Microbiologist's sterility-impact assessment.
 
 ## 4. Procedure
 
@@ -71,9 +73,9 @@ Does not cover terminal sterilization processes, which are validated under SOP-Q
 22. Do not open airlock entry and exit doors at the same time.
 23. Maintain equipment, air handling, and water systems under qualification, monitoring, and planned maintenance.
 24. Sterilize direct and indirect product-contact parts used in aseptic processes.
-25. Assess the potential sterility impact of unplanned maintenance on equipment critical to product sterility.
-26. Record the potential sterility impact of unplanned maintenance on equipment critical to product sterility.
-27. Approve equipment return to use after maintenance.
+25. The Microbiologist assesses the potential sterility impact of unplanned maintenance on equipment critical to product sterility.
+26. The Microbiologist records the potential sterility impact of unplanned maintenance on equipment critical to product sterility.
+27. Quality Assurance approves equipment return to use after maintenance, on the assessment recorded under steps 25 and 26.
 
 ### 4.3 Personnel and aseptic practices
 

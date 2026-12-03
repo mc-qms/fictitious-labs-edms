@@ -1,6 +1,6 @@
 # SOP-QC-003 — Analytical Procedure Validation
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -148,7 +148,7 @@ For a biological potency procedure, assess characteristics across the intended r
 13. In routine use, monitor the appropriateness of each measurement using outlier diagnostics.
 14. Periodically and when specified events occur, compare predictions with known reference-sample values or reference-procedure results.
 15. Reassess the model if confirmatory testing or outlier diagnostics fail predefined criteria, or if trending indicates potential unacceptable model, process, or material performance.
-16. QC laboratory management, with Quality Assurance, decides whether the model and affected results may continue to be used; affected results are held from reporting until that decision is recorded in FL-EDMS.
+16. The Study Director, with Quality Assurance, decides whether the model and affected results may continue to be used; affected results are held from reporting until that decision is recorded in FL-EDMS.
 
 ### 4.10 Review and report validation results
 

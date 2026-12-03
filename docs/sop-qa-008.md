@@ -1,6 +1,6 @@
 # SOP-QA-008 — Management Review
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -21,10 +21,10 @@ Does not cover product-specific quality reviews, which follow SOP-QA-021, Annual
   - Direct appropriate improvements, resource allocation or reallocation, personnel training, and revisions to quality policy or objectives.
 
 - **QA Manager (Management Representative)**
-  - Act as management representative for the review: convene it, prepare the input package, record minutes and actions, track actions to closure, and escalate issues requiring senior management decision.
+  - Act as management representative for the review: convene it, close actions when the completion evidence is recorded, and escalate issues requiring senior management decision.
 
 - **Quality Assurance**
-  - Prepare, coordinate, document, and follow up the management review: compile the inputs from FL-EDMS, maintain the review's indicator set and template, and monitor action completion.
+  - Prepare, coordinate, document, and follow up the management review: compile the inputs from FL-EDMS and prepare the input package, maintain the review's indicator set and template, record and issue the minutes, and track actions to closure.
 
 - **Process Owners**
   - Provide the review inputs for their areas.

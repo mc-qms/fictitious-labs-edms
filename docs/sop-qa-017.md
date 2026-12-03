@@ -1,6 +1,6 @@
 # SOP-QA-017 — Cleaning Validation
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -43,7 +43,7 @@ Does not cover routine cleaning operations themselves, which follow equipment-sp
 2. Document the reasoning and results.
 3. Reassess risks when new information or changes could affect the assessment.
 4. Define the validation scope, equipment covered, cleaning process, study design, responsibilities, and acceptance criteria in a protocol before execution. Include the critical process attributes and parameters and specify how results will be evaluated.
-5. The Validation Engineer and the Process Owner approve the protocol.
+5. Quality Assurance approves the protocol.
 6. Quality Assurance authorizes the protocol; do not execute the protocol before it is approved and authorized.
 7. Identify process factors that may affect cleaning effectiveness, including operator-dependent steps, the level of procedural detail, rinsing times, cleaning-process automation, utility and equipment operating ranges, and the time between manufacture and cleaning and between cleaning and use.
 8. Use identified worst-case conditions as the basis for the study.

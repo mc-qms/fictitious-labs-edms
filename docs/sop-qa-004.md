@@ -1,6 +1,6 @@
 # SOP-QA-004 — Change Control
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -20,12 +20,12 @@ Does not cover emergency changes made to protect patients or product during an o
 
 - **Change Owner**
   - Coordinate the assessment and ensure the change's scope and implications are evaluated.
-  - Coordinate required studies, implementation, and post-implementation verification. The Change Owner is assigned by Quality Assurance from the function that owns the affected process, system, or document. The Change Owner coordinates the change but does not approve it.
+  - Coordinate required studies, implementation, and post-implementation verification. The Change Owner is assigned by Quality Assurance from the function that owns the affected process, system, or document. The Change Owner coordinates the change and is the first approver in the approval sequence of section 4.3.
 
 - **Quality Assurance**
   - Review the change assessment and confirm that product-quality, patient-safety, and validated-state impacts have been evaluated before approval.
   - Approve or reject changes within the Quality Unit's authority.
-  - Quality Assurance classifies every change as Major or Minor under Section 4.3, and that classification is final. Minor changes are approved by the Change Owner and Quality Assurance; Major changes also require the concurrence of the QA Manager.
+  - Quality Assurance classifies every change as Major or Minor under Section 4.3, and that classification is final. Changes are approved under the approval sequence of section 4.3.
 
 - **Approvers**
   - Review the change and its assessment, then approve or reject it within their assigned authority. Do not approve a change for implementation until applicable regulatory requirements for the change have been met. Approvers are the owners of the functions the change affects, together with Quality Assurance; Quality Assurance assigns the approvers when the change is classified.
@@ -50,7 +50,7 @@ Does not cover emergency changes made to protect patients or product during an o
 6. Determine what existing or new data, tests, or studies are needed to support the change.
 7. Where studies are needed, define their methods and acceptance criteria before execution. The site's risk-assessment method is the Major/Minor classification of Section 4.3, supported by the documented science- and risk-based rationale of this section; a change is acceptable only when Quality Assurance determines that the residual risk to product quality is acceptable with the planned controls in place.
 8. If the change affects a specification, standard, sampling plan, test procedure, or other laboratory control, the organizational unit responsible for that laboratory control drafts the change — for laboratory controls, the Quality Control laboratory.
-9. Quality Assurance shall review and approve the change.
+9. Quality Assurance shall review the assessment. Approval of the change follows classification, under section 4.3.
 
 ### 4.3 Determine the approval and regulatory route
 

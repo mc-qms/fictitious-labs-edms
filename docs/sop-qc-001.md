@@ -1,6 +1,6 @@
 # SOP-QC-001 — Environmental Monitoring
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -15,6 +15,9 @@ Covered areas are the classified production suites used for FL-101 drug substanc
 Does not cover monitoring of utilities such as water and compressed gases, which follow their own procedures, or occupational exposure monitoring.
 
 ## 3. Responsibilities
+
+- **Operator**
+  - Manufacturing personnel performing the critical processing being monitored. Decide, with the Microbiology Supervisor, whether critical processing pauses or stops on a Grade A alarm.
 
 - **QC Microbiology (Microbiologist)**
   - Perform the monitoring, support design of the environmental monitoring program, and investigate microbiologically linked events, using appropriate microbiology and process knowledge.

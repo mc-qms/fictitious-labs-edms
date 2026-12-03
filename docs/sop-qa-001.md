@@ -1,6 +1,6 @@
 # SOP-QA-001 — Good Documentation Practices
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -89,13 +89,7 @@ The analyst completes the record; the QC reviewer performs second-person verific
 
 ### 4.6 Records handling obligations
 
-Make records attributable, legible, contemporaneous, original, and accurate. Keep records complete, consistent, enduring, and available throughout their retention life.
-
-Correct a record error with a single line-through that leaves the original entry legible. The person making the correction must initial and date it, and record the reason where it is not obvious. Do not use correction fluid, overwrite entries, or remove pages or entries.
-
-Make records at the time the activity is performed. Do not reconstruct them afterwards.
-
-Define the meaning of each signature or initial as performed, checked, or approved. The person signing or initialling is accountable for that meaning.
+The records handling obligations are the rules of sections 4.1 through 4.5 — record integrity, creation and completion, correction, electronic records, and review — and are not restated here. Where this section and sections 4.1 through 4.5 could be read differently, sections 4.1 through 4.5 govern.
 
 ## 5. Records
 

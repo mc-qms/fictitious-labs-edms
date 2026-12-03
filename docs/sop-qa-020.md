@@ -1,6 +1,6 @@
 # SOP-QA-020 — Calibration and Preventive Maintenance
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Engineering and Maintenance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Engineering and Maintenance
 
 ## 1. Purpose
 
@@ -25,7 +25,10 @@ Does not cover corrective repair work orders, which follow the maintenance work-
   - Identify defects found during maintenance.
 
 - **Equipment Owner**
-  - The head of the function that owns the equipment. Accountable for the equipment's status, scheduling of calibration and maintenance, impact assessments for out-of-tolerance results, and return-to-use requests.
+  - The head of the function that owns the equipment. Accountable for the equipment's status, scheduling of calibration and maintenance, impact assessments for out-of-tolerance results, and return-to-use authorization under section 4.1.
+
+- **Validation Engineer**
+  - As defined in SOP-QA-016, Process Validation, section 3. Under this procedure, determine qualification needs, frequencies, and criteria with the Equipment Owner, approve qualification protocols with the Equipment Owner, and perform qualification assessments.
 
 - **Quality Assurance**
   - Provide quality oversight over this procedure.
@@ -75,7 +78,7 @@ Personnel performing qualification activities must be suitably trained and follo
 4. Before planning qualification, identify and use the applicable Validation Master Plan (PLN-001). Do not proceed with qualification planning until it is available.
 5. Use it to identify the qualification system, roles and responsibilities, equipment and qualification status, change and deviation management, acceptance-criteria guidance, applicable documents, and qualification strategy, including requalification where applicable.
 6. Prepare protocols that identify critical systems, attributes, and parameters, with associated acceptance criteria, using the protocol and report formats in PLN-001.
-7. Approve and authorize qualification documents as in SOP-QA-016, Process Validation: the Validation Engineer and the Equipment Owner approve the protocol, and Quality Assurance authorizes it.
+7. Approve and authorize qualification documents: the Validation Engineer and the Equipment Owner approve the protocol, and Quality Assurance authorizes it.
 8. Use the qualification stages determined for the equipment and its qualification plan.
 9. Which stages apply is determined by the Validation Engineer with the Equipment Owner against the criteria in PLN-001, and the determination is documented in the qualification plan.
 

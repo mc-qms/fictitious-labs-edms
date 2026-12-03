@@ -1,6 +1,6 @@
 # SOP-QC-004 — Cell Bank Management
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -37,7 +37,7 @@ Does not cover cell line development and clone selection research before banking
 
 1. Prepare the MCB from the selected clone or another justified cell source under defined conditions. The FL-101 MCB is prepared from the selected production clone under the conditions of the approved banking protocol.
 2. Combine cells from all culture vessels into one pooled suspension before filling the bank containers.
-3. Define.
+3. Define the bank size, container and closure, culture medium, cryoprotectant, preservation method, and storage conditions in the approved banking protocol.
 4. Record the bank size, container and closure, culture medium, cryoprotectant, preservation method, and storage conditions. These parameters are those of the approved banking protocol.
 5. Use sealed, sterilized containers and storage conditions that maintain consistent viability adequate for production after recovery. Banks are held in sealed cryovials in vapor-phase liquid nitrogen at ≤ −130 °C; the post-thaw viability acceptance criterion is set in the banking protocol.
 6. Label each container so its identity and contents remain traceable through preservation, storage, and recovery.
@@ -66,9 +66,9 @@ Does not cover cell line development and clone selection research before banking
 6. Establish a virus-testing strategy based on assessment of cell-line origin and history, materials used to generate, bank, and culture the cells, and relevant virus risks. Include broad and specific assays as warranted by that assessment. Consider assay sensitivity, specificity, and possible matrix interference.
 7. The risk assessment, selected assays, and acceptance criteria are documented in the qualification protocol by Quality Control.
 8. Approved by Quality Assurance.
-9. Test the MCB for endogenous and adventitious viruses.
+9. Test the MCB for endogenous and adventitious viruses. Virus testing is performed on the MCB; the alternative of completing testing on the WCB instead of the MCB is not used.
 10. Test WCBs for adventitious viruses.
-11. Test production cells at the limit of in vitro cell age (LIVCA) for viruses. Virus testing is performed on the MCB; the alternative of completing testing on the WCB instead of the MCB is not used.
+11. Test production cells at the limit of in vitro cell age (LIVCA) for viruses.
 12. Expand LIVCA cells from the MCB or WCB using a representative production-cell model, at small scale and/or at pilot-plant or commercial scale, to the proposed age or beyond.
 13. Test these cells once for viruses that may not have been detected in the banks. The LIVCA study design and representative production-cell model are defined in the qualification protocol.
 14. Characterize cell lines for retroviruses using testing appropriate to the line and its risk assessment. Testing may include infectivity, reverse-transcriptase activity, and transmission electron microscopy. For lines with unknown retrovirus-producing status, assess cells and clarified supernatant.
@@ -90,7 +90,7 @@ Does not cover cell line development and clone selection research before banking
 2. Maintain traceability for each container through storage and recovery.
 3. Establish a bank-stability monitoring proposal.
 4. If production does not occur for an extended period, test viability at the interval specified for the product. If viability is not significantly decreased, further MCB or WCB testing is generally not necessary. The extended period is 24 months without production; viability is then tested at 24-month intervals against the criterion in the banking protocol.
-5. Record.
+5. Record the viability and monitoring results in FL-EDMS.
 6. Assess storage or monitoring results that could affect a bank's suitability for production.
 7. An adverse result is escalated to the Laboratory Supervisor and Quality Assurance the same business day.
 8. Quality Assurance decides the bank's suitability, and any product impact is handled under SOP-QA-010, Handling of Deviations.
@@ -102,7 +102,7 @@ Does not cover cell line development and clone selection research before banking
 3. Record the bank and container issued, its traceability information, and its intended production use. The issue record is held in FL-EDMS.
 4. Start production cell-age tracking at thaw of the MCB container or containers, and track age through harvest of the production vessel using the defined measurement method.
 5. Cell age is recorded in the batch record.
-6. Verified by the QC reviewer against the applicable cell-age limit.
+6. The Laboratory Supervisor verifies the cell-age record against the applicable cell-age limit.
 
 ## 5. Records
 

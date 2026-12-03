@@ -1,6 +1,6 @@
 # SOP-QA-016 — Process Validation
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -61,7 +61,7 @@ Does not cover cleaning validation, analytical procedure validation, or computer
 
 1. Before execution, prepare a protocol or equivalent that defines the validation approach and how results will be evaluated.
 2. Quality Assurance approves the protocol.
-3. Quality Assurance authorizes its execution.
+3. Authorization to execute the protocol is obtained under step 11 of this section.
 4. Include the following elements in every protocol; the batch-release element is included whenever validation batches may be released for distribution, as decided by Quality Assurance at protocol approval:
    - A process description and reference to the applicable Master Batch Record.
    - Responsibilities for protocol execution and review.
@@ -93,8 +93,7 @@ Does not cover cleaning validation, analytical procedure validation, or computer
 8. Justify sampling frequency for qualification tests.
 9. Cover the intended operating range unless development evidence supports a narrower range.
 10. Document and execute the applicable qualification pathway under SOP-QA-026, Equipment, Facilities, Utilities, and Systems Qualification.
-11. Define requirements and acceptance criteria before execution.
-12. Document the results of the qualification stages and their evaluation.
+11. Document the results of the qualification stages and their evaluation.
 
 ### 4.5 Qualify the manufacturing process
 
@@ -148,7 +147,7 @@ Does not cover cleaning validation, analytical procedure validation, or computer
 1. Assess proposed changes that may affect product quality or process reproducibility for their potential impact on validation and continued verification. Use quality risk management to determine whether additional validation, verification, or requalification is needed.
 2. Review supporting data before final change approval.
 3. After implementation, evaluate whether the change achieved its objective and whether it affected product quality.
-4. Route proposed changes through SOP-QA-004, Change Control, for documented assessment and approval, including the risk-based assessment of section 4.8.1, review of supporting data before final approval, and post-implementation evaluation.
+4. Route proposed changes through SOP-QA-004, Change Control, for documented assessment and approval, including the risk-based assessment of section 4.8, step 1, review of supporting data before final approval, and post-implementation evaluation.
 5. Evaluate equipment, facilities, utilities, and systems at an appropriate frequency to confirm they remain in a state of control.
 6. When periodic requalification is used, justify the interval.
 7. When periodic requalification is used, define the evaluation criteria.

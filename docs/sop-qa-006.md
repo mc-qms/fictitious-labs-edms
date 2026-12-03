@@ -1,6 +1,6 @@
 # SOP-QA-006 — Batch Record Review and Product Release
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -17,7 +17,6 @@ Does not cover release of starting materials and components for use in productio
 - **Batch Record Reviewer**
   - Review batch production and control records and associated laboratory data for completeness, compliance with applicable written procedures, and documented results.
   - Identify missing or incomplete entries, unexplained discrepancies, and results that do not meet specifications.
-  - Quality Assurance is responsible for reviewing and approving production and control records before release.
 
 - **Manufacturing Supervisor**
   - Resolve discrepancies in the batch record that originate in Manufacturing, by documented correction under SOP-QA-001, Good Documentation Practices, or by initiating a deviation under SOP-QA-010, Handling of Deviations.
@@ -74,9 +73,8 @@ Does not cover release of starting materials and components for use in productio
 8. Review changes affecting the batch under SOP-QA-004, Change Control.
 9. Confirm that the assessments, checks, and tests the change record requires are complete before release, and that every change affecting the batch is approved and implemented, or carries an approved interim disposition, before release.
 10. Before release, close or explicitly disposition all unresolved deviations, investigations, and changes affecting the batch, considering the batch as a whole. An explicit disposition must be supported by an investigation that is sufficiently complete.
-11. For an unexpected deviation in a biologic medicinal product, assess the deviation's potential impact on quality, safety, and efficacy through a quality risk management process.
-12. Conclude that the impact is negligible.
-13. Consider whether the deviation may have an unexpected impact on safety or efficacy.
+11. For an unexpected deviation in a biologic medicinal product, assess the deviation's potential impact on quality, safety, and efficacy through a quality risk management process under SOP-QA-009, Quality Risk Management.
+12. Consider whether the deviation may have an unexpected impact on safety or efficacy.
 
 ### 4.5 Make and record the batch decision
 
@@ -99,5 +97,6 @@ Batch production and control records for each lot, including the assembled revie
 - 21 CFR Part 211, Current Good Manufacturing Practice for Finished Pharmaceuticals, including §§ 211.22, 211.142, 211.188, and 211.192.
 - SOP-QA-001, Good Documentation Practices.
 - SOP-QA-004, Change Control.
+- SOP-QA-009, Quality Risk Management.
 - SOP-QA-010, Handling of Deviations.
 - SOP-QA-012, Out-of-Specification (OOS) Investigation.
