@@ -1,6 +1,6 @@
 # SOP-QC-006 — Reference Standards and Laboratory Controls
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -35,7 +35,8 @@ Does not cover the validation of analytical procedures, which follows SOP-QC-003
    - Its storage conditions.
    - An expiry or retest date.
 5. Submit the qualification report to Quality Assurance for approval.
-6. Record each approved standard in the reference standard register in FL-EDMS.
+6. Submit each working standard's qualification report to Quality Assurance for approval.
+7. Record each approved standard in the reference standard register in FL-EDMS.
 
 ### 4.2 Store and use reference standards
 

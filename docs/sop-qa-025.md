@@ -1,6 +1,6 @@
 # SOP-QA-025 — Viral Clearance
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -10,7 +10,7 @@ Establish how the capacity of the manufacturing process to remove and inactivate
 
 Applies to viral clearance studies and their maintenance for products manufactured at Fictitious Labs Inc., a US-based biologics organization manufacturing monoclonal antibody drug substance in the United States, in the following functions: Quality Control laboratory, Quality Assurance, Manufacturing.
 
-Does not cover adventitious-agent testing of banks and harvests itself, which follows SOP-QC-004, Cell Bank Management, or raw material viral safety qualification, which follows SOP-QA-015, Supplier Quality.
+Does not cover adventitious-agent testing of banks and harvests itself, which follows SOP-QC-004, Cell Bank Management, or raw material viral safety qualification, which follows SOP-QA-015, Supplier Quality. Does not cover continuous manufacturing, which Fictitious Labs does not operate.
 
 ## 3. Responsibilities
 
@@ -81,7 +81,7 @@ Viral safety relies on three complementary elements: controlled starting materia
 
 1. Calculate each step's reduction factor from the ratio of pre-step and post-step virus loads, using titres and volumes: the reduction factor is the total virus load (titre × volume) before the step divided by the total virus load after it, expressed in log10.
 2. Calculate the overall reduction factor as the sum of the individual step reduction factors expressed as log values.
-3. Use an individual reduction factor in the overall reduction only when the reduction is at least 1 log10; calculate the overall reduction factor as the sum of the logarithms of the individual step reduction factors. Do not sum reductions that are not significant. Disregard reductions below 1 log10 unless justified. Reductions of 1 to 3 log10 may contribute to overall reduction. An effective step generally provides reproducible reduction in the order of 4 log10 or more in at least two independent studies.
+3. Use an individual reduction factor in the overall reduction only when the reduction is at least 1 log10. Do not sum reductions that are not significant. Disregard reductions below 1 log10 unless justified. Reductions of 1 to 3 log10 may contribute to overall reduction. An effective step generally provides reproducible reduction in the order of 4 log10 or more in at least two independent studies.
 4. For relevant and specific model viruses, calculate 95% confidence limits for observed reduction factors wherever possible.
 5. Within-assay 95% confidence limits normally should be on the order of ±0.5 log10 of the mean.
 6. For between-assay variation, include a reference preparation; its potency estimate should be within approximately 0.5 log10 of the laboratory mean for the assay to be acceptable.
@@ -100,10 +100,9 @@ Viral safety relies on three complementary elements: controlled starting materia
 5. Re-evaluate clearance when needed, using SOP-QA-004, Change Control.
 6. The Study Director initiates and completes the review.
 7. Quality Assurance determines the applicable change-control route.
-8. Review the viral clearance assessment when planned or unplanned events could affect its conclusions, including manufacturing changes or study findings.
+8. Review the viral clearance assessment when planned or unplanned events could affect its conclusions, including manufacturing changes or study findings, and on a schedule of at least every 3 years; the decisions are recorded in FL-EDMS.
 9. The Study Director, with Quality Assurance, determines whether an event could affect the conclusions.
-10. The assessment is reviewed on trigger and on a schedule of at least every 3 years, and the decisions are recorded in FL-EDMS.
-11. Fictitious Labs does not operate continuous manufacturing, and the continuous-manufacturing provisions for unit-operation risk assessment, disturbance monitoring, and dynamic inactivation control are not applicable. If a continuous process is proposed, those provisions are assessed and this procedure is revised through SOP-QA-004 before the process is used.
+10. If a continuous process is proposed, the continuous-manufacturing provisions for unit-operation risk assessment, disturbance monitoring, and dynamic inactivation control are assessed and this procedure is revised through SOP-QA-004 before the process is used.
 
 ## 5. Records
 

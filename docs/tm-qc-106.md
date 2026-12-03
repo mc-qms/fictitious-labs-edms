@@ -1,6 +1,6 @@
 # TM-QC-106 — Bioburden Test, FL-101 Drug Substance
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -27,7 +27,7 @@ of bulk.
 | Media | Soybean-casein digest agar; Sabouraud dextrose agar |
 | Incubation | Soybean-casein digest agar at 30–35 °C for 5 days; Sabouraud dextrose agar at 20–25 °C for 7 days |
 | Negative control | Sterile diluent, filtered and incubated in parallel |
-| Media quality | Growth promotion tested under SOP-QC-011 |
+| Media quality | Growth promotion — see section 4 |
 | Reporting | Total count as CFU per 100 mL, whole number, per SOP-QA-002 |
 
 ## 4. System suitability

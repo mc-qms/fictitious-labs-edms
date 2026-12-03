@@ -1,6 +1,6 @@
 # SOP-QA-023 — Warehouse and Distribution Control
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Manufacturing
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Manufacturing
 
 ## 1. Purpose
 
@@ -16,6 +16,7 @@ Does not cover transport qualification of specific shipping lanes, which is asse
 
 - **Warehouse Operator**
   - Receive, store, pick, and dispatch materials and finished products in accordance with this procedure.
+  - Verify another operator's product dispatch picks as the second person.
   - Record each activity in FL-EDMS when performed.
   - Keep items separated by status.
   - Report discrepancies or storage-condition concerns to the Warehouse Supervisor the same business day.
@@ -52,7 +53,7 @@ Does not cover transport qualification of specific shipping lanes, which is asse
 1. Store materials and products in an orderly way that keeps different categories and statuses distinguishable.
 2. Provide enough storage capacity and arrange it to reduce the risk of confusion.
 3. When physical separation is used to maintain quarantine, clearly mark the quarantine area.
-4. When physical separation is used to maintain quarantine, restrict access to authorised personnel. A non-physical quarantine system must provide equivalent security.
+4. When physical separation is used to maintain quarantine, restrict access to authorized personnel. A non-physical quarantine system must provide equivalent security.
 5. Provide segregated storage for rejected, recalled, and returned materials or products.
 6. Returned product is held in the segregated area and is dispositioned by Quality Assurance only.
 7. Status categories are Quarantine, Hold, Released, Rejected, Returned, and Recalled.
@@ -74,7 +75,7 @@ Does not cover transport qualification of specific shipping lanes, which is asse
 8. Arrange materials and products to support orderly storage and reduce the risk of mix-ups or cross-contamination.
 9. Store highly active materials and products in safe and secure areas.
 10. Store printed packaging materials securely, in the access-controlled labeling storage area under SOP-QA-022, Labeling and Packaging Control.
-11. Prevent unauthorised entry to storage areas. Access is restricted to the authorized personnel list maintained by the Warehouse Supervisor, and storage areas are not used as passageways.
+11. Prevent unauthorized entry to storage areas. Access is restricted to the authorized personnel list maintained by the Warehouse Supervisor, and storage areas are not used as passageways.
 12. Keep storage-area lighting, temperature, humidity, and ventilation appropriate so they do not adversely affect products or equipment.
 13. Maintain storage premises so repair and maintenance work does not create a hazard to product quality.
 14. Area cleaning follows the facility cleaning schedule maintained by Warehouse.
@@ -85,7 +86,7 @@ Does not cover transport qualification of specific shipping lanes, which is asse
 
 1. Pick oldest approved stock first.
 2. Before completing a pick, verify the item's identity, Released status, and quantity against the pick request in FL-EDMS, together with any applicable storage or handling conditions.
-3. Product dispatch picks receive a second-person verification.
+3. A second Warehouse Operator verifies each product dispatch pick before it is completed.
 4. Document each pick in FL-EDMS.
 5. A shortage, mismatch, or other discrepancy stops the pick.
 6. Notify the Warehouse Supervisor of a shortage, mismatch, or other discrepancy.

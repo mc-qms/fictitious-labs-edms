@@ -1,6 +1,6 @@
 # SOP-QC-013 — Freezer Alarm and Power Outage Response
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Engineering and Maintenance
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Engineering and Maintenance
 
 ## 1. Purpose
 
@@ -38,15 +38,16 @@ Storage locations: cell banks are stored in vapor-phase liquid nitrogen in the L
 9. Check the temperature of the alarmed unit.
 10. For an LN2 freezer, check the temperature against ≤ −130 °C.
 11. For a −20 °C storage unit, check the temperature against −20 °C ± 5 °C.
-12. Determine whether the temperature can be restored within the unit's qualified holdover.
-13. Notify Quality Assurance the same business day when an excursion has occurred.
-14. Assess the excursion under SOP-QA-035, Cold Chain Management and Temperature Excursion Evaluation.
-15. Follow SOP-QC-004, Cell Bank Management, for a cell bank freezer failure.
-16. Follow SOP-QC-002, Stability Testing, for stability storage.
-17. Follow SOP-QC-005, Retention (Reserve) Samples, for retention samples.
-18. Follow SOP-QA-023, Warehouse and Distribution Control, for warehouse product storage.
-19. Record the alarm response in FL-EDMS.
-20. Record the response in accordance with SOP-QA-001, Good Documentation Practices.
+12. For a stability chamber, check the temperature against the chamber's limits under SOP-QC-002, Stability Testing.
+13. Determine whether the temperature can be restored within the unit's qualified holdover.
+14. Notify Quality Assurance the same business day when an excursion has occurred.
+15. Assess the excursion under SOP-QA-035, Cold Chain Management and Temperature Excursion Evaluation.
+16. Follow SOP-QC-004, Cell Bank Management, for a cell bank freezer failure.
+17. Follow SOP-QC-002, Stability Testing, for stability storage.
+18. Follow SOP-QC-005, Retention (Reserve) Samples, for retention samples.
+19. Follow SOP-QA-023, Warehouse and Distribution Control, for warehouse product storage.
+20. Record the alarm response in FL-EDMS.
+21. Record the response in accordance with SOP-QA-001, Good Documentation Practices.
 
 ## 4. Move contents to a backup unit
 

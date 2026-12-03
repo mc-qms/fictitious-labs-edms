@@ -1,6 +1,6 @@
 # SOP-QC-009 — Pharmaceutical Water and Clean Steam Operations
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -77,6 +77,7 @@ Does not cover qualification of the water and clean steam systems. Qualification
 11. Record each PW loop sanitization in FL-EDMS.
 12. Maintain instruments used for system monitoring under SOP-QA-020, Calibration and Preventive Maintenance.
 13. Process any change to system operation under SOP-QA-004, Change Control.
+14. The Equipment Owner notifies Quality Assurance of any system fault.
 
 ### 4.2 Sample and test
 
@@ -100,6 +101,7 @@ Does not cover qualification of the water and clean steam systems. Qualification
 18. Assess the conductivity result against USP <645> Stage 1 limits.
 19. Record each test result in FL-EDMS.
 20. Document each sampling and testing activity under SOP-QA-001, Good Documentation Practices.
+21. The Equipment Owner notifies Quality Control of any system shutdown that affects scheduled sampling.
 
 ### 4.3 Respond to approaching and action results
 
@@ -108,13 +110,14 @@ Does not cover qualification of the water and clean steam systems. Qualification
 3. Notify the Microbiology Supervisor of any bioburden result approaching an action limit.
 4. Notify Quality Assurance of any result that reaches an action limit.
 5. Identify the affected point of use in the notification to Quality Assurance.
-6. Assess the action-limit excursion as directed by Quality Assurance.
+6. Quality Assurance assesses the action-limit excursion.
 7. Handle each confirmed action-limit excursion under SOP-QA-010, Handling of Deviations.
 8. Sanitize the PW loop after a PW action-limit excursion.
 9. Resample the affected point of use after sanitization.
 10. Retest the resampled point of use for the parameter that exceeded its limit.
 11. Raise a corrective or preventive action under SOP-QA-011, Corrective and Preventive Action (CAPA) when Quality Assurance requires one.
 12. Record the excursion response in FL-EDMS.
+13. The QA Manager reviews excursion assessments prepared by Quality Assurance.
 
 ### 4.4 Trend the results
 

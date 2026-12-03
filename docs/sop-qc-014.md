@@ -1,12 +1,21 @@
 # SOP-QC-014 — Bench Instrument Operation and Daily Checks
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
 State the routine checks for balances, pH meters, pipettes, and biological safety cabinets, for use under SOP-QA-020, Calibration and Preventive Maintenance, and SOP-QC-006, Reference Standards and Laboratory Controls.
 
-## 2. Balances
+## 2. Responsibilities
+
+- **Analyst**
+  - Perform the daily checks in this procedure and record the results.
+
+- **Laboratory Supervisor**
+  - Review the check records.
+
+
+## 3. Balances
 
 1. Identify the balance to be used.
 2. Check whether the daily check has been performed for the balance.
@@ -21,7 +30,7 @@ State the routine checks for balances, pH meters, pipettes, and biological safet
 11. Record the failed check in the instrument record in FL-EDMS.
 12. Record the out-of-service status in the instrument record in FL-EDMS.
 
-## 3. pH meters
+## 4. pH meters
 
 1. Identify the pH meter to be used.
 2. Check whether the daily calibration has been performed for the pH meter.
@@ -36,11 +45,11 @@ State the routine checks for balances, pH meters, pipettes, and biological safet
 11. Return the probe to storage solution after use.
 12. Record the check in the instrument record in FL-EDMS.
 
-## 4. Pipettes
+## 5. Pipettes
 
 1. Identify the pipette to be checked.
 2. Identify the pipette in FL-EDMS.
-3. Read the performance check interval recorded for the pipette in FL-EDMS.
+3. Read the performance check interval recorded for the pipette in FL-EDMS, as set under SOP-QA-020, Calibration and Preventive Maintenance.
 4. Check whether a performance check is due at the recorded interval.
 5. Perform the pipette performance check at the interval recorded for the pipette in FL-EDMS.
 6. Perform the performance check under SOP-QA-020, Calibration and Preventive Maintenance.
@@ -49,7 +58,7 @@ State the routine checks for balances, pH meters, pipettes, and biological safet
 9. Record the pipette checked in the instrument record in FL-EDMS.
 10. Record the interval applied in the instrument record in FL-EDMS.
 
-## 5. Biological safety cabinets
+## 6. Biological safety cabinets
 
 1. Identify the biological safety cabinet to be used.
 2. Start the biological safety cabinet.
@@ -62,12 +71,12 @@ State the routine checks for balances, pH meters, pipettes, and biological safet
 9. Record the disinfection in accordance with SOP-QA-001, Good Documentation Practices.
 10. Record the agent used in the instrument record in FL-EDMS.
 
-## 6. Control of this procedure
+## 7. Control of this procedure
 
 1. Quality Assurance and the Quality Control Supervisor approve this procedure and each revision of it.
 2. Make each revision through SOP-QA-004, Change Control.
 
-## References
+## 8. References
 
 - SOP-QA-001, Good Documentation Practices.
 - SOP-QA-004, Change Control.

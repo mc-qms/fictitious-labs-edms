@@ -1,6 +1,6 @@
 # SOP-QC-011 — Microbiological Media Preparation, Growth Promotion Testing, and Laboratory Autoclaves
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -54,7 +54,6 @@ Does not cover the requirements that invoke growth promotion testing in other pr
 12. Store the media as stated in the media record.
 13. Use the media only within the expiry or holding period stated in the media record.
 14. Record the storage location in the media record.
-15. Do not use media past the expiry or holding period stated in the media record.
 
 ### 4.2 Perform growth promotion testing
 
@@ -71,8 +70,7 @@ Does not cover the requirements that invoke growth promotion testing in other pr
 11. Omit receipt growth promotion testing only for a lot covered by that approved reliance.
 12. Record the basis for receipt testing or approved reliance in the media record.
 Note: APS media acceptance (growth promotion with the designated panel) is required by SOP-QA-024, Aseptic Processing and Media Fills.
-13. Hold media from use until its growth promotion testing is complete.
-14. Report any growth promotion failure as described in Section 4.4.
+13. Report any growth promotion failure as described in Section 4.4.
 
 ### 4.3 Operate laboratory autoclaves
 

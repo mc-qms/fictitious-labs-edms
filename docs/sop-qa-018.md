@@ -1,6 +1,6 @@
 # SOP-QA-018 — Computer System Validation and Data Integrity
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -29,7 +29,7 @@ Does not cover business systems with no regulated records, or the validation of 
   - Administer system access and settings. Keep system-administration rights separate from responsibility for record content.
   - Document authorized access privileges and changes to access authorizations.
   - Process access requests approved by the System Owner.
-  - Review access authorizations with the System Owner at least annually.
+  - Review access authorizations with the System Owner, as section 4.4 provides.
   - Operate the system's backup, recovery, and configuration controls.
 
 - **Quality Assurance**
@@ -42,7 +42,7 @@ Does not cover business systems with no regulated records, or the validation of 
   - Maintain the system inventory in FL-EDMS under SOP-QA-003, Document Control.
   - Share responsibility for archiving retired-system records with the System Owner.
 
-- Personnel assigned duties involving computerized systems must have appropriate qualifications, access, and defined responsibilities. Qualifications and training follow SOP-QA-005, Training and Qualification; responsibility assignments are recorded in the system inventory.
+Note: Personnel assigned duties involving computerized systems must have appropriate qualifications, access, and defined responsibilities. Qualifications and training follow SOP-QA-005, Training and Qualification; responsibility assignments are recorded in the system inventory.
 
 ## 4. Procedure
 
@@ -74,21 +74,20 @@ Does not cover business systems with no regulated records, or the validation of 
 1. Plan validation across the relevant lifecycle stages.
 2. Document the standards, protocols, acceptance criteria, procedures, and records.
 3. Justify them based on risk.
-4. For bespoke or customized systems, formally assess quality and performance measures across the lifecycle stages.
-5. For bespoke or customized systems, formally report quality and performance measures across the lifecycle stages.
-6. Demonstrate appropriate test methods and scenarios.
-7. Include system and process parameter limits, data limits, and error handling where relevant.
-8. The System Owner, with Quality Assurance, determines in the validation plan when these limits and error-handling scenarios are relevant.
-9. The decision is documented in the protocol.
-10. Assess the adequacy of automated testing tools and test environments.
-11. Document the assessment.
-12. Record validation deviations and applicable change-control records in the validation documentation.
-13. For data migration or transfer to another format or system, verify that data values and meaning are not altered.
-14. For systems within the scope of 21 CFR Part 11, validate the system to ensure accuracy, reliability, consistent intended performance, and the ability to discern invalid or altered records.
-15. Before regulated use, complete the required validation deliverables. The required deliverables are the validation plan, user requirements specification, risk assessment, test protocols and results, traceability record, and validation report.
-16. Assess results against the acceptance criteria. Validation deviations are dispositioned under SOP-QA-010, Handling of Deviations.
-17. Quality Assurance approves the validation report.
-18. Quality Assurance authorizes release for regulated use; release of a GMP-critical system also requires QA Manager approval. No system is used for regulated work before that authorization.
+4. For bespoke or customized systems, formally assess and report quality and performance measures across the lifecycle stages.
+5. Demonstrate appropriate test methods and scenarios.
+6. Include system and process parameter limits, data limits, and error handling where relevant.
+7. The System Owner, with Quality Assurance, determines in the validation plan when these limits and error-handling scenarios are relevant.
+8. The decision is documented in the protocol.
+9. Assess the adequacy of automated testing tools and test environments.
+10. Document the assessment.
+11. Record validation deviations and applicable change-control records in the validation documentation.
+12. For data migration or transfer to another format or system, verify that data values and meaning are not altered.
+13. For systems within the scope of 21 CFR Part 11, validate the system to ensure accuracy, reliability, consistent intended performance, and the ability to discern invalid or altered records.
+14. Before regulated use, complete the required validation deliverables. The required deliverables are the validation plan, user requirements specification, risk assessment, test protocols and results, traceability record, and validation report.
+15. Assess results against the acceptance criteria. Validation deviations are dispositioned under SOP-QA-010, Handling of Deviations.
+16. Quality Assurance approves the validation report.
+17. Quality Assurance authorizes release for regulated use; release of a GMP-critical system also requires QA Manager approval. No system is used for regulated work before that authorization.
 
 ### 4.4 Operation and data integrity
 
@@ -150,16 +149,15 @@ Does not cover business systems with no regulated records, or the validation of 
 ### 4.6 Changes, incidents, and periodic evaluation
 
 1. Do not make a system or configuration change unless it follows SOP-QA-004, Change Control, which is the governing procedure for computerized-system changes as for all other controlled changes.
-2. Report every incident, including system failures and data errors, as a deviation under SOP-QA-010, Handling of Deviations; there is no separate system-incident route.
-3. Assess every incident, including system failures and data errors, as a deviation under SOP-QA-010, Handling of Deviations.
-4. Where the assessment requires corrective or preventive action, it is handled under SOP-QA-011, Corrective and Preventive Action (CAPA).
-5. The assessment and follow-up are documented in the deviation and CAPA records.
-6. For critical incidents, identify the root cause.
-7. For critical incidents, use the root cause as the basis for corrective and preventive actions.
-8. Evaluate systems periodically to confirm that they remain in a valid state and comply with applicable GMP requirements. As appropriate, include current functionality, deviations, incidents, problems, upgrade history, performance, reliability, security, and validation status.
-9. The System Owner performs the periodic evaluation at least every 2 years for GMP-critical systems and every 3 years for GMP-supporting systems, and on trigger (a major change or an incident trend).
-10. Quality Assurance approves the evaluation.
-11. The evaluation record is held in FL-EDMS.
+2. Report every incident, including system failures and data errors, as a deviation under SOP-QA-010, Handling of Deviations, and assess it under that procedure; there is no separate system-incident route.
+3. Where the assessment requires corrective or preventive action, it is handled under SOP-QA-011, Corrective and Preventive Action (CAPA).
+4. The assessment and follow-up are documented in the deviation and CAPA records.
+5. For critical incidents, identify the root cause.
+6. For critical incidents, use the root cause as the basis for corrective and preventive actions.
+7. Evaluate systems periodically to confirm that they remain in a valid state and comply with applicable GMP requirements. As appropriate, include current functionality, deviations, incidents, problems, upgrade history, performance, reliability, security, and validation status.
+8. The System Owner performs the periodic evaluation at least every 2 years for GMP-critical systems and every 3 years for GMP-supporting systems, and on trigger (a major change or an incident trend).
+9. Quality Assurance approves the evaluation.
+10. The evaluation record is held in FL-EDMS.
 
 ### 4.7 Archiving and retirement
 

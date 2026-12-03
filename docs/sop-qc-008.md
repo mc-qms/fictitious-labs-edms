@@ -1,6 +1,6 @@
 # SOP-QC-008 — Raw Material Sampling, Testing, and TSE/BSE Control
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -84,8 +84,8 @@ Does not cover the creation or approval of specifications, which follows SOP-QA-
 11. Release the material for use in FL-EDMS where each result meets the specification.
 12. Notify Warehouse of each release for use.
 13. Handle a material that fails its specification under SOP-QA-010, Handling of Deviations.
-14. Reject a material that fails its specification.
-15. Change the rejected lot to Rejected status under SOP-QA-023, Warehouse and Distribution Control.
+14. Quality Assurance directs rejection of a material that fails its specification.
+15. The Warehouse Supervisor changes the rejected lot to Rejected status in FL-EDMS under SOP-QA-023, Warehouse and Distribution Control.
 16. Route the rejected lot for disposition under SOP-QA-010, Handling of Deviations.
 
 ### 4.3 Apply reduced testing where justified

@@ -1,6 +1,6 @@
 # SOP-QA-032 — Single-Use Systems and Extractables/Leachables
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -26,7 +26,6 @@ Does not cover sterilizing-grade filters themselves, which are governed by SOP-Q
 
 - Reviews qualification documentation for completeness.
 - Reviews extractables/leachables impact assessments for changes.
-- Escalates unresolved supplier or assessment issues to Quality Assurance.
 
 **Quality Control**
 
@@ -43,7 +42,7 @@ Does not cover sterilizing-grade filters themselves, which are governed by SOP-Q
 **Manufacturing Supervisor**
 
 - Confirms that only released lots are used in FL-101 manufacture.
-- Identifies each single-use assembly used in a batch.
+- Identifies each single-use assembly used in a batch, in the batch record.
 - Reports damage to a single-use component to Quality Assurance.
 
 ## 4. Procedure
@@ -94,7 +93,7 @@ Does not cover sterilizing-grade filters themselves, which are governed by SOP-Q
 3. Initiate the change through SOP-QA-004, Change Control.
 4. Prepare an extractables/leachables impact assessment for the change.
 5. Verify that a new supplier appears on the Approved Supplier List under SOP-QA-015, Supplier Quality.
-6. Submit the impact assessment to Quality Assurance for review.
+6. Submit the impact assessment to the QA Manager for review.
 7. Obtain Quality Assurance approval before implementing the change.
 8. Update the assembly qualification record after approval.
 9. Update the extractables/leachables risk assessment after approval.

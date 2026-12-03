@@ -1,6 +1,6 @@
 # SOP-QA-043 — HVAC, HEPA Integrity, and Differential Pressure Excursion Response
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Engineering and Maintenance
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Engineering and Maintenance
 
 ## 1. Purpose
 
@@ -95,12 +95,13 @@ Does not cover facility and HVAC qualification itself, which is governed by SOP-
 
 1. Confirm the pressure excursion has been assessed by Quality Assurance.
 2. Confirm product impact has been assessed together with data under SOP-QC-001, Environmental Monitoring.
-3. Obtain Quality Assurance authorization before resuming production.
-4. Resume production in the affected area only after Quality Assurance authorization.
+3. Where Quality Assurance escalates the return-to-service decision, the QA Manager approves the return to service.
+4. Obtain Quality Assurance authorization before resuming production.
+5. Resume production in the affected area only after Quality Assurance authorization.
 
 ## 5. Records
 
-Records generated under this procedure include HEPA integrity test results and Quality Assurance approvals, differential pressure monitoring and alarm records from the building monitoring system, airflow visualization study records, pressure excursion records and product impact assessments, deviation records raised under SOP-QA-010, Handling of Deviations, and authorizations to resume production and return an area or filter to service. Records are completed and retained under the retention requirements of SOP-QA-001, Good Documentation Practices.
+Records generated under this procedure include HEPA integrity test results and Quality Assurance approvals, differential pressure monitoring and alarm records from the building monitoring system, airflow visualization study records (generated and held under SOP-QA-026, Equipment, Facilities, Utilities, and Systems Qualification), pressure excursion records and product impact assessments, deviation records raised under SOP-QA-010, Handling of Deviations, and authorizations to resume production and return an area or filter to service. Records are completed and retained under the retention requirements of SOP-QA-001, Good Documentation Practices.
 
 ## 6. References
 

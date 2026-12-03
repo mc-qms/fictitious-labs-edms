@@ -1,6 +1,6 @@
 # SOP-QC-004 — Cell Bank Management
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -86,14 +86,15 @@ Does not cover cell line development and clone selection research before banking
 
 ### 4.5 Store and monitor banks
 
-1. Store each bank under conditions that maintain viability adequate for production after recovery.
+1. Store each bank under the storage conditions of section 4.2.
 2. Maintain traceability for each container through storage and recovery.
 3. Establish a bank-stability monitoring proposal.
-4. If production does not occur for an extended period, test viability at the interval specified for the product. If viability is not significantly decreased, further MCB or WCB testing is generally not necessary. The extended period is 24 months without production; viability is then tested at 24-month intervals against the criterion in the banking protocol.
-5. Record the viability and monitoring results in FL-EDMS.
-6. Assess storage or monitoring results that could affect a bank's suitability for production.
-7. An adverse result is escalated to the Laboratory Supervisor and Quality Assurance the same business day.
-8. Quality Assurance decides the bank's suitability, and any product impact is handled under SOP-QA-010, Handling of Deviations.
+4. If production does not occur for an extended period, test viability at the interval specified for the product. If viability is not significantly decreased, further MCB or WCB testing is generally not necessary.
+5. The extended period is 24 months without production; test viability at 24-month intervals against the criterion in the banking protocol.
+6. Record the viability and monitoring results in FL-EDMS.
+7. Assess storage or monitoring results that could affect a bank's suitability for production.
+8. An adverse result is escalated to the Laboratory Supervisor and Quality Assurance the same business day.
+9. Quality Assurance decides the bank's suitability, and any product impact is handled under SOP-QA-010, Handling of Deviations.
 
 ### 4.6 Issue banks for production
 
@@ -114,4 +115,3 @@ Cell bank records, including banking and qualification protocols, bank inventory
 - SOP-QA-001, Good Documentation Practices.
 - SOP-QA-010, Handling of Deviations.
 - SOP-QA-024, Aseptic Processing and Media Fills.
-- SOP-QA-025, Viral Clearance.

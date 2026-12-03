@@ -1,6 +1,6 @@
 # SOP-QA-013 — Complaint Handling
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -16,7 +16,7 @@ Does not cover adverse-event intake and reporting for pharmacovigilance, which f
 
 - **Complaint Intake** (Quality Assurance)
   - Receive complaints.
-  - Document oral complaints when received.
+  - Record in FL-EDMS the oral complaints documented by the person who received them.
   - Create or update the complaint record.
 
 - **Investigator**
@@ -27,6 +27,12 @@ Does not cover adverse-event intake and reporting for pharmacovigilance, which f
   - Review complaints that may involve a product specification failure.
   - Determine whether investigation is needed.
   - Oversee complaint assessment and records.
+
+- **QA Manager**
+  - Make the regulatory reporting determination under 21 CFR 600.80, with Regulatory Affairs.
+  - Decide whether a recall assessment proceeds.
+  - Review and approve replies to complaints involving a confirmed quality defect or a possible adverse experience.
+  - Approve closure when a quality defect is confirmed.
 
 - **Regulatory Affairs**
   - Assess potential regulatory reporting and recall escalation with Quality Assurance.
@@ -47,7 +53,7 @@ Does not cover adverse-event intake and reporting for pharmacovigilance, which f
 
 ### 4.2 Review and assess the complaint
 
-- Have Quality Assurance review complaints that may involve a product failing to meet a specification.
+- Quality Assurance reviews complaints that may involve a product failing to meet a specification.
 - Quality Assurance determines whether an investigation is needed. An investigation is required when the complaint may involve a product failing to meet a specification, a product quality defect, or a mix-up or labeling error affecting distributed product.
 - Quality Assurance documents the determination and its basis in the complaint record.
 - For a possible specification failure, determine whether an investigation under 21 CFR § 211.192 is needed.
@@ -66,7 +72,7 @@ Does not cover adverse-event intake and reporting for pharmacovigilance, which f
 - The Investigator documents the findings and follow-up.
 - Quality Assurance assigns the Investigator — from the function that owns the activity the complaint concerns.
 - Quality Assurance records the assignment in the complaint record.
-- The investigation examines the complaint information, the batch and distribution records for the lot concerned, retained samples or returned product where available and appropriate, and related complaints, deviations, and out-of-specification results. The investigation is completed within 30 calendar days of assignment.
+- The investigation examines the complaint information, the batch and distribution records for the lot concerned, retained samples or returned product where available and appropriate, and related complaints, deviations (under SOP-QA-010, Handling of Deviations), and out-of-specification results (under SOP-QA-012, Out-of-Specification (OOS) Investigation). The investigation is completed within 30 calendar days of assignment.
 - Quality Assurance reviews the investigation record before the complaint is closed.
 - Quality Assurance approves the investigation record before the complaint is closed.
 - Include the investigation record, or a copy, in the complaint record.
@@ -86,9 +92,7 @@ Does not cover adverse-event intake and reporting for pharmacovigilance, which f
 
 ### 4.5 Review complaint information
 
-- Review complaint information as part of product quality evaluation.
-- Include review of complaints and investigations in the product quality evaluation.
-- Include complaint-process performance in pharmaceutical quality system review. Complaint-process performance indicators may be considered as part of that review.
+- Review complaint information, including complaints and investigations, as part of product quality evaluation and of pharmaceutical quality system review.
 - Quality Assurance reviews complaint information quarterly: complaint counts by type and lot, repeat complaints, investigation timeliness, and any adverse trends.
 - The review is recorded in FL-EDMS and is an input to management review.
 - Adverse trends are escalated to the QA Manager.

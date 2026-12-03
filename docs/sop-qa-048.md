@@ -1,12 +1,12 @@
 # SOP-QA-048 — Second-Person Verification Rules
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
 This procedure defines how second-person verification is performed and recorded.
 
-It sits under SOP-QA-001, Good Documentation Practices.
+It sits under SOP-QA-001, Good Documentation Practices. The verifier is a second person, trained for the record type, who did not make the entry being checked.
 
 ## 2. Perform an independent check
 
@@ -40,7 +40,7 @@ It sits under SOP-QA-001, Good Documentation Practices.
 
 2. Have the QC reviewer perform second-person verification second.
 
-3. Route the record to Quality Assurance for review and approval before batch release, per SOP-QA-001, Good Documentation Practices, and SOP-QA-006, Batch Record Review and Product Release.
+3. Route the record to Quality Assurance for review and approval before batch release, per SOP-QA-006, Batch Record Review and Product Release.
 
 ## 5. Respond when a check disagrees
 

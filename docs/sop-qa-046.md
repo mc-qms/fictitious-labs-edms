@@ -1,6 +1,6 @@
 # SOP-QA-046 — Compendial Surveillance
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -40,7 +40,7 @@ Does not cover the determination of whether a change affects a regulatory filing
 
 - Supports method impact assessments where assigned.
 - Assesses the impact of an adopted compendial change on analytical procedures in use.
-- Supports verification activities for a revised compendial procedure, per SOP-QC-003, Analytical Procedure Validation, and SOP-QC-007, Analytical Method Transfer and Compendial Verification, conventions.
+- Supports verification activities for a revised compendial procedure, in accordance with SOP-QC-003, Analytical Procedure Validation, and SOP-QC-007, Analytical Method Transfer and Compendial Verification.
 - Records the outcome of the method impact assessment for Quality Assurance review.
 
 ## 4. Procedure
@@ -53,12 +53,10 @@ Does not cover the determination of whether a change affects a regulatory filing
 4. Regulatory Affairs reviews interim revision announcements monthly.
 5. Regulatory Affairs reviews FDA publications monthly.
 6. Regulatory Affairs reviews ICH publications monthly.
-7. Regulatory Affairs identifies items that are relevant to Fictitious Labs Inc. methods, specifications, or procedures.
-8. Regulatory Affairs identifies items that are relevant to SPEC-101, FL-101 Drug Substance Specification.
-9. Regulatory Affairs retains the public proposal and notice documents for each relevant item.
-10. Regulatory Affairs cites USP chapter numbers and titles only where a citation is needed.
-11. Regulatory Affairs does not reproduce USP text in any Fictitious Labs document or assessment.
-12. Regulatory Affairs bases each assessment on the public proposal and notice documents.
+7. Regulatory Affairs identifies items that are relevant to Fictitious Labs Inc. methods, specifications, or procedures, in particular SPEC-101, FL-101 Drug Substance Specification.
+8. Regulatory Affairs retains the public proposal and notice documents for each relevant item.
+9. Regulatory Affairs cites USP chapter numbers and titles only where a citation is needed.
+10. Regulatory Affairs does not reproduce USP text in any Fictitious Labs document or assessment.
 
 ### 4.2 Log and triage identified changes
 
@@ -80,22 +78,23 @@ Does not cover the determination of whether a change affects a regulatory filing
 
 1. Quality Assurance assigns the impact assessment to the owning function.
 2. Quality Assurance sets the due date for the impact assessment within 30 calendar days of identification of the adopted change.
-3. The owning function assesses the impact of the adopted change on methods in use.
-4. The owning function assesses the impact of the adopted change on specifications in use.
-5. The owning function assesses the impact of the adopted change on procedures in use.
-6. The Study Director assesses the impact on an analytical procedure where assigned.
-7. The owning function records the impact assessment in FL-EDMS.
-8. Quality Assurance reviews the completed impact assessment.
-9. Quality Assurance confirms the implementation actions required for the adopted change.
-10. The owning function implements the adopted change through SOP-QA-004, Change Control.
-11. The owning function completes implementation before the official date of the adopted change.
-12. The owning function follows SOP-QC-007, Analytical Method Transfer and Compendial Verification, for verification where an adopted change alters a compendial procedure in use.
-13. Quality Assurance verifies that implementation is complete.
-14. Quality Assurance updates the compendial surveillance log with the implementation outcome.
-15. Quality Assurance escalates the change to the QA Manager where the site cannot meet the official date.
-16. Quality Assurance ensures the gap is handled under SOP-QA-010, Handling of Deviations, until the change is implemented.
-17. The QA Manager reviews the escalated gap.
-18. Quality Assurance closes the log entry after the change is implemented.
+3. The owning function bases each assessment on the public proposal and notice documents provided by Regulatory Affairs.
+4. The owning function assesses the impact of the adopted change on methods in use.
+5. The owning function assesses the impact of the adopted change on specifications in use.
+6. The owning function assesses the impact of the adopted change on procedures in use.
+7. The Study Director assesses the impact on an analytical procedure where assigned.
+8. The owning function records the impact assessment in FL-EDMS.
+9. Quality Assurance reviews the completed impact assessment.
+10. Quality Assurance confirms the implementation actions required for the adopted change.
+11. The owning function implements the adopted change through SOP-QA-004, Change Control.
+12. The owning function completes implementation before the official date of the adopted change.
+13. The owning function follows SOP-QC-007, Analytical Method Transfer and Compendial Verification, for verification where an adopted change alters a compendial procedure in use.
+14. Quality Assurance verifies that implementation is complete.
+15. Quality Assurance updates the compendial surveillance log with the implementation outcome.
+16. Quality Assurance escalates the change to the QA Manager where the site cannot meet the official date.
+17. Quality Assurance ensures the gap is handled under SOP-QA-010, Handling of Deviations, until the change is implemented.
+18. The QA Manager reviews the escalated gap.
+19. Quality Assurance closes the log entry after the change is implemented.
 
 ## 5. Records
 

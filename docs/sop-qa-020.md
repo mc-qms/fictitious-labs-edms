@@ -1,6 +1,6 @@
 # SOP-QA-020 — Calibration and Preventive Maintenance
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Engineering and Maintenance
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Engineering and Maintenance
 
 ## 1. Purpose
 
@@ -86,10 +86,9 @@ Personnel performing qualification activities must be suitably trained and follo
 
 10. Before proceeding to the next qualification stage, obtain formal authorization from Quality Assurance. Conditional authorization may be given when some acceptance criteria or deviations remain unresolved only if a documented assessment — by the Validation Engineer, accepted by Quality Assurance — finds no significant impact on the next activity.
 11. The assessment and authorization are documented in the qualification report.
-12. Record results that fail predefined acceptance criteria as deviations under SOP-QA-010, Handling of Deviations, following the qualification pathway of SOP-QA-026, Equipment, Facilities, Utilities, and Systems Qualification.
-13. Investigate results that fail predefined acceptance criteria fully under SOP-QA-010, Handling of Deviations, following the qualification pathway of SOP-QA-026, Equipment, Facilities, Utilities, and Systems Qualification. Discuss any implications for qualification in the report.
-14. Summarize results against acceptance criteria, and document the review and conclusions.
-15. Make a final recommendation on the qualification outcome.
+12. Record results that fail predefined acceptance criteria as deviations under SOP-QA-010, Handling of Deviations, following the qualification pathway of SOP-QA-026, Equipment, Facilities, Utilities, and Systems Qualification, and investigate them fully under SOP-QA-010. Discuss any implications for qualification in the report.
+13. Summarize results against acceptance criteria, and document the review and conclusions.
+14. Make a final recommendation on the qualification outcome.
 
 #### 4.4.1 User requirements and design qualification
 

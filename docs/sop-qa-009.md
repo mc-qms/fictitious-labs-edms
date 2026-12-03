@@ -1,6 +1,6 @@
 # SOP-QA-009 — Quality Risk Management
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -29,7 +29,7 @@ Does not cover occupational safety risk assessments or business and financial ri
   - The head of the function accountable for the risk.
   - Select controls for the risks they own.
   - Implement controls for the risks they own.
-  - Accept the review schedule for the assessment.
+  - Accept the review cadence of section 4.5 for the assessment.
   - Keep the assessment current.
 
 - **Quality Assurance**
@@ -54,7 +54,7 @@ Does not cover occupational safety risk assessments or business and financial ri
 
 1. Evaluate each risk using relevant scientific knowledge, available data, and experience with the process. Link the evaluation to patient protection.
 2. Make the effort, formality, and documentation proportionate to the level of risk. Do not apply one assessment template or level of detail to every question.
-3. Apply the method set in the assessment template maintained in FL-EDMS: risk ranking and filtering for simple questions; failure mode and effects analysis for process risks.
+3. Apply the method set in the assessment template maintained by Quality Assurance in FL-EDMS: risk ranking and filtering for simple questions; failure mode and effects analysis for process risks.
 4. Score severity and occurrence — and detectability, where the method uses it — on the template's 1–5 scales.
 5. Rate the risk against the template's acceptance criteria.
 
@@ -78,7 +78,7 @@ Does not cover occupational safety risk assessments or business and financial ri
 1. The Risk Owner reviews the assessment when a trigger occurs — a relevant change, a deviation or complaint trend, an incident, or new scientific or process knowledge.
 2. For product risks, the Risk Owner also reviews the assessment at least at the annual product quality review under SOP-QA-021.
 3. Updates are versioned in FL-EDMS and re-approved by Quality Assurance; the review outcome is documented in the assessment record.
-4. When an investigation leads to corrective or preventive actions, the CAPA Owner, with Quality Assurance, assesses their effectiveness using quality risk management principles; the assessment is documented in the CAPA record under SOP-QA-011.
+4. When an investigation leads to corrective or preventive actions, their effectiveness is assessed under SOP-QA-011, Corrective and Preventive Action (CAPA), using the quality risk management principles of this procedure; the assessment is documented in the CAPA record under SOP-QA-011.
 
 ## 5. Records
 

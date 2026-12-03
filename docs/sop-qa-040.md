@@ -1,6 +1,6 @@
 # SOP-QA-040 — Process and Product Technology Transfer and Comparability
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -59,17 +59,16 @@ Does not cover analytical procedure transfer. Analytical procedure transfer is g
 1. Identify the transfer as a transfer of the FL-101 process between units, sites, or scales.
 2. Assign the Sending Unit Lead for the transfer.
 3. Assign the Receiving Unit Lead for the transfer.
-4. Confirm that the Sending Unit Lead and the Receiving Unit Lead lead the transfer jointly.
-5. Prepare a transfer protocol for the transfer.
-6. Include the transfer activities in the transfer protocol.
-7. Include the responsibilities for the transfer activities in the transfer protocol.
-8. Assess risk for the transfer following SOP-QA-009, Quality Risk Management.
-9. Record the risk assessment with the transfer documentation.
-10. Submit the transfer protocol to Quality Assurance for approval.
-11. Obtain Quality Assurance approval of the transfer protocol.
-12. Begin transfer work only after Quality Assurance has approved the transfer protocol.
-13. Make any underlying change through SOP-QA-004, Change Control.
-14. Plan validation at the receiving unit following SOP-QA-016, Process Validation.
+4. Prepare a transfer protocol for the transfer.
+5. Include the transfer activities in the transfer protocol.
+6. Include the responsibilities for the transfer activities in the transfer protocol.
+7. Assess risk for the transfer following SOP-QA-009, Quality Risk Management.
+8. Record the risk assessment with the transfer documentation.
+9. Submit the transfer protocol to Quality Assurance for approval.
+10. Obtain Quality Assurance approval of the transfer protocol.
+11. Begin transfer work only after Quality Assurance has approved the transfer protocol.
+12. Make any underlying change through SOP-QA-004, Change Control.
+13. Plan validation at the receiving unit following SOP-QA-016, Process Validation.
 
 ### 4.2 Execute the transfer and report
 
@@ -119,7 +118,7 @@ Does not cover analytical procedure transfer. Analytical procedure transfer is g
 2. State the comparability conclusion in the comparability documentation.
 3. Submit the comparability conclusion to Quality Assurance.
 4. Record the Quality Assurance review of the comparability conclusion.
-5. Use the changed process for released product only when the comparability conclusion has not failed.
+5. Use the changed process for released product only when a comparability conclusion of comparable has been reached and recorded.
 6. Stop use of the changed process for released product when the comparability conclusion has failed.
 7. Submit a failed comparability outcome to Quality Assurance for disposition.
 8. The QA Manager reviews the comparability outcome for disposition.

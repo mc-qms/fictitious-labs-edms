@@ -1,6 +1,6 @@
 # SOP-QC-003 — Analytical Procedure Validation
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -18,7 +18,7 @@ Does not cover analytical procedure development, method transfer between laborat
   - Execute the validation studies assigned in the protocol, record data and results completely and contemporaneously, and draft the data summaries for the validation report.
 
 - **Study Director (Protocol Owner)**
-  - One role: the QC scientist who owns the validation. Define the procedure's intended use, select the performance characteristics and acceptance criteria, prepare the validation protocol, and prepare the validation report.
+  - The QC scientist who owns the validation. Define the procedure's intended use, select the performance characteristics and acceptance criteria, prepare the validation protocol, and prepare the validation report.
 
 - **Quality Assurance**
   - Review and approve the validation protocol before validation studies begin and the validation report before the method is approved for use. Both approvals are recorded in FL-EDMS.
@@ -80,7 +80,7 @@ These are examples; select and justify the procedure-specific range in the proto
 4. For assay or potency procedures, assess interference from impurities and excipients. This may include spiking or stressing the product and showing that the assay result is unaffected.
 5. For purity or impurity procedures, spike or stress the product and show that interference does not affect the result.
 6. Confirm specificity for process-related impurities against the product.
-7. For stability-indicating quantitative procedures, assess specificity using relevant degradation products. This may include spiked analytes and known interferences, physically or chemically stressed samples, and aged or stressed-stored product.
+7. For stability-indicating quantitative procedures, assess specificity using relevant degradation products. This may include spiked analytes and known interferences, physically or chemically stressed samples, and aged or stressed-stored product. (Stability samples are generated under SOP-QC-002, Stability Testing.)
 8. If impurities cannot be prepared or isolated, compare samples containing typical impurities or degradation products using an orthogonal procedure and justify the approach.
 9. If a procedure lacks sufficient discrimination on its own, use supporting procedures unless the combined approach is justified.
 

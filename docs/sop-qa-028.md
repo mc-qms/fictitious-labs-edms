@@ -1,6 +1,6 @@
 # SOP-QA-028 — Specification Management
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -39,13 +39,14 @@ Does not cover the validation of the analytical procedures that execute specific
    - The test method number, where a numbered test method exists.
    - The validated procedure approved under SOP-QC-003, Analytical Procedure Validation, where no numbered test method exists.
 3. Propose an acceptance criterion for each test.
-4. Justify each proposed criterion in a rationale record, using the applicable data, including:
+4. Justify each proposed criterion in a rationale record, using the applicable data provided by the Process Owner, including:
    - Process capability data from validation and routine manufacture.
    - Stability data generated under SOP-QC-002, Stability Testing.
    - The capability and variability of the analytical procedure.
    - Any limit set by regulation or compendial requirement.
 5. State the stage at which each test applies, as release, stability, in-process, or receipt.
-6. Submit the draft specification and its rationale record to Quality Assurance for approval.
+6. The Process Owner confirms that each proposed criterion is achievable by the process as validated.
+7. Submit the draft specification and its rationale record to Quality Assurance for approval.
 
 ### 4.2 Approve a specification
 

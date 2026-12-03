@@ -1,6 +1,6 @@
 # TM-QC-101 — Protein Concentration by UV Absorbance (A280), FL-101 Drug Substance
 
-**Fictitious Labs Inc.** · Version 3.1 · Effective 2026-12-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 3.2 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -41,7 +41,7 @@ reportable result.
 5.4 Record the dilution on the worksheet (FRM-QC-101).
 5.5 Blank the spectrophotometer with formulation buffer.
 5.6 Read the diluted sample in triplicate.
-5.7 Record all three readings on the raw data sheet.
+5.7 Record all three readings on the worksheet (FRM-QC-101).
 5.8 Report the result per SOP-QA-002 (average of replicates, rounded once,
 one decimal place).
 
@@ -64,6 +64,7 @@ for the product.
 - SOP-QA-001, Good Documentation Practices
 - SOP-QA-002, Reporting Numerical Values
 - FRM-QC-101, A280 Assay Worksheet
+- SOP-QC-003, Analytical Procedure Validation
 - SPEC-101, FL-101 Drug Substance Specification
 
 ## 8. Revision history

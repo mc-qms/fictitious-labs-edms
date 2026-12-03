@@ -1,6 +1,6 @@
 # SOP-QA-049 — Visitor/Contractor Escort and Clock Change Adjustment
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -20,9 +20,9 @@ It sits under SOP-QA-005, Training and Qualification, SOP-QA-018, Computer Syste
 
 5. Do not leave a visitor or contractor unescorted in a GMP area.
 
-6. Escort an unescorted visitor found in a GMP area out of the area.
+6. Escort an unescorted visitor or contractor found in a GMP area out of the area.
 
-7. Report an unescorted visitor event to Quality Assurance on the same business day.
+7. Report an unescorted visitor or contractor event to Quality Assurance on the same business day.
 
 Note: a visitor or contractor does not connect a personal storage device, such as a USB drive, to a GMP workstation.
 

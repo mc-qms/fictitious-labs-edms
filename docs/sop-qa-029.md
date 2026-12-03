@@ -1,6 +1,6 @@
 # SOP-QA-029 — Contamination Control Strategy
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Manufacturing
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Manufacturing
 
 ## 1. Purpose
 
@@ -27,12 +27,12 @@ Manufacturing maintains this strategy, with input from QC Microbiology; Quality 
 
 ### 3.3 Cleaning and disinfection
 
-- Cleaning and disinfection of graded areas follow the validated program referenced in SOP-QA-024, with disinfectant effectiveness established under SOP-QA-017, Cleaning Validation.
+- Cleaning and disinfection of graded areas follow SOP-QA-034, Routine Facility Cleaning, Sanitization, and Sporicidal Rotation, with disinfectant effectiveness established under SOP-QA-017, Cleaning Validation.
 - Cleaning status and hold times are recorded in the batch record.
 
 ### 3.4 Sterilizing filtration
 
-- FL-101 bulk is sterilized by filtration through a 0.2 µm sterilizing-grade filter under SOP-QA-024, with filter integrity testing before and after filtration.
+- FL-101 bulk is sterilized by filtration through a 0.2 µm sterilizing-grade filter under SOP-QA-024, with filter integrity testing after filtration, and before use after sterilization where this strategy requires it.
 - Bioburden is controlled to the limit in SPEC-101 before filtration.
 
 ### 3.5 Environmental and process monitoring

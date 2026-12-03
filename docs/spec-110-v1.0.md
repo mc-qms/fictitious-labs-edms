@@ -1,6 +1,6 @@
 # SPEC-110 — CHO Basal Culture Medium
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Material
 
@@ -13,7 +13,7 @@ Powdered basal culture medium used to prepare the culture medium for the seed an
 | Appearance | Visual examination | Uniform free-flowing powder, no foreign matter, no discoloration |
 | Identity | Supplier certificate of analysis, verified against this specification | Certificate conforms; medium designation and grade match the qualified designation |
 | pH | TM-QC-107, pH Measurement, on medium prepared per the supplier's instructions | 7.0 – 7.4 |
-| Osmolality | Osmometry, per the supplier's instructions for preparation | 280 – 320 mOsm/kg |
+| Osmolality | Osmometry, per the supplier's instructions for preparation (no controlled osmometry method; the reliance on supplier instructions is deliberate) | 280 – 320 mOsm/kg |
 | Bacterial endotoxin | TM-QC-105, Bacterial Endotoxins Test, on prepared medium | < 0.25 EU/mL |
 | Bioburden | TM-QC-106, Bioburden Test, on prepared medium before sterile filtration | ≤ 10 CFU/100 mL |
 | Animal-origin status | Supplier declaration, assessed under SOP-QC-008 | Declaration of animal-component-free status on file, or a TSE/BSE risk assessment approved under SOP-QC-008 |

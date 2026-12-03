@@ -1,6 +1,6 @@
 # SOP-QC-001 — Environmental Monitoring
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -25,7 +25,7 @@ Does not cover monitoring of utilities such as water and compressed gases, which
   - Investigate microbiologically linked events, using appropriate microbiology and process knowledge.
 
 - **Microbiology Supervisor**
-  - Own monitoring execution, first review of results, and escalation. Decide, with the operator, whether critical processing pauses or stops on a Grade A alarm, and set the approach where process contaminants could damage particle counters.
+  - Own monitoring execution, first review of results, and escalation. Decide, with the operator, whether critical processing pauses or stops on a Grade A alarm, and set the approach, with Quality Assurance, where process contaminants could damage particle counters.
 
 - **Quality Assurance**
   - Quality Assurance performs the Quality Unit responsibilities for this procedure:
@@ -63,10 +63,9 @@ Does not cover monitoring of utilities such as water and compressed gases, which
 4. On a Grade A particle alarm, the operator and the Microbiology Supervisor decide whether critical processing pauses or stops; additional viable monitoring is considered.
 5. Quality Assurance assesses product impact, including batches made since the last acceptable result.
 6. Consider a similar continuous system for Grade B. If sampling frequency is reduced, ensure it can detect increases in contamination and deterioration of the monitoring system.
-7. Set alarms at alert levels.
-8. If process contaminants could damage particle counters or create hazards, QC Microbiology identifies the condition.
-9. The Microbiology Supervisor, with Quality Assurance, determines the applicable approach, which assures classification before and after exposure, considers increased viable monitoring, and sets simulated-operation monitoring intervals in the program risk assessment.
-10. Use the following maximum total-particle limits (particles/m³). Grade D in-operation limits are not predetermined; establish them by risk assessment and routine data where applicable.
+7. If process contaminants could damage particle counters or create hazards, QC Microbiology identifies the condition.
+8. The Microbiology Supervisor, with Quality Assurance, determines the applicable approach, which assures classification before and after exposure, considers increased viable monitoring, and sets simulated-operation monitoring intervals in the program risk assessment.
+9. Use the following maximum total-particle limits (particles/m³). Grade D in-operation limits are not predetermined; establish them by risk assessment and routine data where applicable.
 
 | Grade | ≥0.5 µm at rest | ≥0.5 µm in operation | ≥5 µm at rest | ≥5 µm in operation |
 |---|---:|---:|---:|---:|
@@ -75,9 +74,9 @@ Does not cover monitoring of utilities such as water and compressed gases, which
 | C | 352,000 | 3,520,000 | 2,930 | 29,300 |
 | D | 3,520,000 | Not predetermined | 29,300 | Not predetermined |
 
-11. For at-rest measurements, achieve the limits after the clean-up period established during qualification, with the area unmanned and after operations. The guidance value for the clean-up period is less than 20 minutes; use the qualified, documented period for the area. The qualification-determined clean-up period for each area is documented in the area's qualification record and followed.
-12. Investigate consecutive or regular low Grade A counts at ≥5 µm.
-13. For areas and operations not covered by the Grade A and Grade B requirements above — Grade C and D areas and controlled but unclassified areas — particle-monitoring methods, locations, and frequencies are those set by the program risk assessment and recorded in the program's monitoring tables in FL-EDMS.
+10. For at-rest measurements, achieve the limits after the clean-up period established during qualification, with the area unmanned and after operations. The guidance value for the clean-up period is less than 20 minutes; use the qualified, documented period for the area. The qualification-determined clean-up period for each area is documented in the area's qualification record and followed.
+11. Investigate consecutive or regular low Grade A counts at ≥5 µm.
+12. For areas and operations not covered by the Grade A and Grade B requirements above — Grade C and D areas and controlled but unclassified areas — particle-monitoring methods, locations, and frequencies are those set by the program risk assessment and recorded in the program's monitoring tables in FL-EDMS.
 
 ### 4.3 Monitor viable contamination and personnel
 
@@ -117,13 +116,13 @@ Does not cover monitoring of utilities such as water and compressed gases, which
 8. Investigate alert and action excursions for what they indicate about the state of control, including when the product-impact assessment finds no product impact.
 9. Record the assessment, investigation, and follow-up.
 10. QC Microbiology reviews monitoring and trend data for a batch's manufacturing period as part of product batch certification or release under SOP-QA-006, Batch Record Review and Product Release, and during periodic process review.
-11. When data for the time of manufacture are unavailable, review the most recent available data, consider rapid or alternative methods.
+11. When data for the time of manufacture are unavailable, QC Microbiology reviews the most recent available data and considers whether rapid or alternative methods are needed to complete the assessment.
 12. Document the assessment with Quality Assurance approval.
 13. Document and follow up investigations and corrective and preventive actions under SOP-QA-010, Handling of Deviations, and SOP-QA-011, Corrective and Preventive Action (CAPA).
 
 ### 4.5 Maintain the monitoring program
 
-1. QC Microbiology reviews the program and its trend data annually.
+1. QC Microbiology reviews the program and its trend data annually (see also the annual risk-assessment review in section 4.1).
 2. Reassess it when results indicate deterioration or when relevant changes affect the monitored area, process, equipment, or monitoring method; changes are assessed and made through SOP-QA-004, Change Control.
 3. Test environmental monitoring media for growth promotion before use, using a scientifically justified designated group of reference microorganisms that includes suitable representative local isolates.
 4. Perform media quality control testing as the end user unless reliance on supplier or outsourced testing is justified, including consideration of transport and shipping conditions.

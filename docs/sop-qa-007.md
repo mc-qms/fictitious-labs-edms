@@ -1,6 +1,6 @@
 # SOP-QA-007 — Internal Audit
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -74,7 +74,7 @@ Finding classifications:
 ### 4.4 Obtain and assess responses
 
 1. Quality Assurance decides whether a finding requires investigation or a corrective and preventive action, applying the criteria of SOP-QA-011, Corrective and Preventive Action (CAPA): a structured investigation aimed at root cause, with effort, formality, and documentation in proportion to the level of risk.
-2. The Auditee responds within 15 business days of the report. The response records, for each finding, the investigation performed or planned, the corrective and preventive actions proposed, and a completion date for each action.
+2. The Auditee responds within 15 business days of the report. The response records, for each finding, the investigation performed or planned, the corrective and preventive actions proposed, a completion date for each action, and the effectiveness check defined for each action.
 3. Quality Assurance accepts the Auditee's response.
 4. Responses or actions overdue by 5 business days are escalated by Quality Assurance to the QA Manager; items that remain overdue are carried into management review under section 4.6.
 

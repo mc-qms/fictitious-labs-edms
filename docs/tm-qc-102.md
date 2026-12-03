@@ -1,6 +1,6 @@
 # TM-QC-102 — Identity by Peptide Mapping, FL-101 Drug Substance
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -57,7 +57,7 @@ steps.
 
 5.8 Identify the designated peaks in the reference map.
 
-5.9 Compare the sample map with the reference map peak by peak.
+5.9 Compare the sample map with the reference map peak by peak, applying the peak match window of section 3.
 
 5.10 Record each designated peak as present or absent and each new
 peak at or above the reporting threshold.
@@ -69,6 +69,8 @@ map, reported as conforms or does not conform, with the peak-by-peak
 comparison recorded in the test record. Cite the reference standard
 identifier in the test record per SOP-QC-006. Record and report per
 SOP-QA-001 and SOP-QA-002.
+
+The blank digest (section 5.4) is run for the record; no acceptance criterion applies to it.
 
 Acceptance of the reported result is per SPEC-101, FL-101 Drug
 Substance Specification. This method states no acceptance criterion

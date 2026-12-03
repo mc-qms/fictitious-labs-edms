@@ -1,6 +1,6 @@
 # SOP-QA-033 — Regulatory Inspection Management
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -51,6 +51,8 @@ Does not cover internal audits or supplier audits. Internal audits follow SOP-QA
 - Speak only to their own areas of responsibility and expertise.
 - Answer inspector questions within their own areas.
 - Refer questions outside their own areas to the QA Manager.
+
+Front room and back room personnel are personnel the QA Manager assigns for an inspection (section 4.1); they are assignments, not standing roles.
 
 ## 4. Procedure
 
@@ -105,7 +107,7 @@ Does not cover internal audits or supplier audits. Internal audits follow SOP-QA
 ### 4.3 Respond to observations
 
 1. The QA Manager records the close date of the inspection in the inspection record.
-2. The QA Manager records all observations in the inspection record.
+2. The QA Manager makes the formal record of all observations in the inspection record, from the observations logged under section 4.2.
 3. The QA Manager records any Form FDA 483 items in the inspection record.
 4. Quality Assurance assigns an owner for the response to each observation.
 5. Each response owner drafts a response to the assigned observation.
@@ -127,18 +129,19 @@ Does not cover internal audits or supplier audits. Internal audits follow SOP-QA
 2. Quality Assurance confirms that the document log in FL-EDMS is complete.
 3. Quality Assurance confirms that every document requested is recorded in the document log.
 4. Quality Assurance confirms that every document provided is recorded in the document log.
-5. The QA Manager reviews the inspection record for completeness.
-6. Quality Assurance closes the inspection record in FL-EDMS when all required entries are complete.
-7. Quality Assurance monitors each commitment tracked in the inspection record to completion.
-8. Quality Assurance monitors each commitment tracked under a CAPA to completion.
-9. The QA Manager records completion of each commitment in the inspection record.
-10. Quality Assurance provides inspection outcomes as a standing input to management review under SOP-QA-008, Management Review.
-11. The QA Manager reports open commitments at management review under SOP-QA-008, Management Review.
-12. Quality Assurance retains the completed inspection record in FL-EDMS.
+5. Document Control returns controlled documents to their controlled location after use.
+6. The QA Manager reviews the inspection record for completeness.
+7. Quality Assurance closes the inspection record in FL-EDMS when all required entries are complete.
+8. Quality Assurance monitors each commitment tracked in the inspection record to completion.
+9. Quality Assurance monitors each commitment tracked under a CAPA to completion.
+10. The QA Manager records completion of each commitment in the inspection record.
+11. Quality Assurance provides inspection outcomes as a standing input to management review under SOP-QA-008, Management Review.
+12. The QA Manager reports open commitments at management review under SOP-QA-008, Management Review.
+13. Quality Assurance retains the completed inspection record in FL-EDMS.
 
 ## 5. Records
 
-Inspection records are numbered INS-<YYYY>-<NNN>, assigned by Quality Assurance, and held in FL-EDMS. Each inspection record includes the document log of every document requested and provided, inspection notes, any Form FDA 483 items, the approved written response, and the record of commitments and their completion. Inspection records are retained under the retention requirements of SOP-QA-001, Good Documentation Practices.
+Inspection records are numbered INS-<YYYY>-<NNN>, assigned by the QA Manager, and held in FL-EDMS. Each inspection record includes the document log of every document requested and provided, inspection notes, any Form FDA 483 items, the approved written response, and the record of commitments and their completion. Inspection records are retained under the retention requirements of SOP-QA-001, Good Documentation Practices.
 
 ## 6. References
 

@@ -1,6 +1,6 @@
 # SOP-QA-026 — Equipment, Facilities, Utilities, and Systems Qualification
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -89,7 +89,7 @@ Personnel performing qualification work follow approved procedures and are suita
 7. Quality Assurance approves it with the protocol.
 8. Summarize the results against the acceptance criteria, document the review and conclusions.
 9. Make a recommendation on the qualification outcome.
-10. Before proceeding to the next qualification stage, obtain formal Quality Assurance authorization. Conditional authorization may be given only when unresolved criteria or deviations have a documented assessment, prepared by the Validation Engineer and accepted by Quality Assurance, showing no significant impact on the next activity.
+10. Before the item is released to use, obtain formal Quality Assurance authorization. Conditional authorization may be given only when unresolved criteria or deviations have a documented assessment, prepared by the Validation Engineer and accepted by Quality Assurance, showing no significant impact on use.
 11. Document the assessment and authorization in the qualification report.
 
 ### 4.7 Requalification and changes

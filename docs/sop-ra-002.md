@@ -1,6 +1,6 @@
 # SOP-RA-002 — Biological Product Deviation Reporting
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Regulatory Affairs
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Regulatory Affairs
 
 ## 1. Purpose
 
@@ -24,7 +24,7 @@ FL-101 is regulated by CBER.
 - Receives events after the reportability assessment under SOP-RA-001, Adverse Event Intake and Reporting.
 - Prepares Form FDA 3486.
 - Submits Form FDA 3486 to CBER.
-- Maintains each report entry in the reporting calendar in FL-EDMS.
+- Maintains each report entry in the reporting calendar in FL-EDMS (the calendar itself is maintained under SOP-RA-001, Adverse Event Intake and Reporting).
 - Submits follow-up information under the same case reference.
 - Retains the submission confirmation in FL-EDMS.
 
@@ -42,10 +42,6 @@ FL-101 is regulated by CBER.
 ## 4. Procedure
 
 Events reach this procedure from deviation handling under SOP-QA-010, Handling of Deviations, complaint handling under SOP-QA-013, Complaint Handling, and recall assessment under SOP-QA-014, Product Recall, in each case after the reportability assessment under SOP-RA-001, Adverse Event Intake and Reporting.
-
-There is no separate drug safety department at Fictitious Labs Inc.
-
-The safety function sits in Regulatory Affairs.
 
 ### 4.1 Start the reporting clock
 

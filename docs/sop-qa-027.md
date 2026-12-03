@@ -1,6 +1,6 @@
 # SOP-QA-027 — Batch Record Content and Control
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -16,7 +16,7 @@ Does not cover the review of completed batch records or the release, rejection, 
 
 - **Manufacturing Supervisor**
   - Prepare the draft master batch record from the approved process description.
-  - Confirm that the executed batch record issued for a batch is complete and legible before submitting it for review.
+  - Confirm that the completed batch record is complete and legible before submitting it for review.
   - Resolve discrepancies that originate in Manufacturing under SOP-QA-001, Good Documentation Practices, or SOP-QA-010, Handling of Deviations.
 
 - **Manufacturing Operator**
@@ -38,7 +38,7 @@ Does not cover the review of completed batch records or the release, rejection, 
 1. Draft the master batch record from the approved process description for FL-101 drug substance.
 2. State the identity of the product in the master batch record, including:
    - Product name and internal product code (FL-101).
-   - Dosage form and strength description applicable to the drug substance, including the target protein concentration.
+   - The presentation of the bulk drug substance, including the target protein concentration.
 3. List every component to be used in manufacture, including:
    - The name and identifying code of each component.
    - The quantity of each component per batch, including any justified overage.
@@ -97,8 +97,8 @@ The executed batch record issued under this section is a controlled issuance and
 
 ### 4.5 Close and file the completed batch record
 
-1. Confirm that every record named in the batch record list is present in the completed batch record.
-2. Confirm that no page of the executed batch record is missing and no required entry is blank.
+1. The Manufacturing Supervisor confirms that every record named in the batch record list is present in the completed batch record.
+2. The Manufacturing Supervisor confirms that no page of the executed batch record is missing and no required entry is blank.
 3. Submit the completed batch record to Quality Assurance for review under SOP-QA-006, Batch Record Review and Product Release.
 4. File the completed batch record in FL-EDMS under the batch number.
 

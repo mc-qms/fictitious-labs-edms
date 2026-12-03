@@ -1,6 +1,6 @@
 # SOP-QA-039 — Batch and Lot Numbering and Expiration Dating
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -56,12 +56,13 @@ Does not cover batch number assignment or batch record issuance. Batch number as
 4. Enter FL101 as the product code.
 5. Enter <YYMM> as the year and month of the start of manufacture.
 6. Obtain <NNN> as the sequence assigned by Document Control.
-7. Check the completed number against the example format FL101-2611-004.
-8. Record the lot number in FL-EDMS.
-9. Record the lot number in the batch record executed from FRM-MF-101, Master Batch Record, FL-101 Drug Substance.
-10. Verify that the lot number on the record matches the lot number in FL-EDMS.
-11. Report any mismatch to Quality Assurance.
-12. Handle a numbering error discovered on a record or label under SOP-QA-010, Handling of Deviations.
+7. Document Control confirms that the lot number has not been used before it is issued.
+8. Check the completed number against the example format FL101-2611-004.
+9. Record the lot number in FL-EDMS.
+10. Record the lot number in the batch record executed from FRM-MF-101, Master Batch Record, FL-101 Drug Substance.
+11. Verify that the lot number on the record matches the lot number in FL-EDMS.
+12. Report any mismatch to Quality Assurance.
+13. Handle a numbering error discovered on a record or label under SOP-QA-010, Handling of Deviations.
 
 ### 4.2 Number sub-lots and pooled lots
 
@@ -120,8 +121,9 @@ Note: SPEC-101, FL-101 Drug Substance Specification, deliberately does not fix a
 15. Record the raw-material retest date on the material record.
 16. Check the retest date before a material is issued for use.
 17. Do not use material past its retest date.
-18. Retest material past its retest date under SOP-QC-008, Raw Material Sampling, Testing, and TSE/BSE Control.
-19. Release the material for use only after retesting is complete.
+18. The Warehouse Supervisor segregates material that is past its retest date.
+19. Retest material past its retest date under SOP-QC-008, Raw Material Sampling, Testing, and TSE/BSE Control.
+20. Release the material for use only after retesting is complete.
 
 ## 5. Records
 

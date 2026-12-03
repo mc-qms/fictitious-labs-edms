@@ -1,6 +1,6 @@
 # SOP-QA-010 — Handling of Deviations
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -15,7 +15,7 @@ Does not cover laboratory results that fail specification, which follow SOP-QA-0
 ## 3. Responsibilities
 
 - **Initiator**
-  - The Initiator is the person who discovers the deviation. Record what happened, when it happened, and what was affected when the deviation is found, before any investigation conclusion is drawn, and report the deviation to the supervisor and to Quality Assurance the same business day. Quality Assurance initiates the deviation record in FL-EDMS under section 4.1.
+  - The person who discovers the deviation. Record what happened and report it the same business day, as section 4.1 provides.
 
 - **Investigator**
   - Investigate the deviation and assess its potential impact. Set the investigation depth in proportion to the potential impact on product quality and patient safety.

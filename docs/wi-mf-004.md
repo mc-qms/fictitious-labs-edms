@@ -1,6 +1,6 @@
 # WI-MF-004 — Airlock Pass-Through and Material Transfer
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Manufacturing
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Manufacturing
 
 ## 1. Purpose
 
@@ -45,20 +45,19 @@ This instruction describes how to prepare an item and pass it through an airlock
 9. Check that no cardboard has entered a Grade B corridor with the item.
 10. Check that no cardboard has entered a Grade C corridor with the item.
 11. Check that no outer packaging removed before the airlock has entered with the item.
-12. Move the item on from the airlock after it is removed.
-13. Report a failure of the airlock interlock to the Manufacturing Supervisor on the same day it is found.
-14. Raise a deviation for a transfer that does not follow this instruction under SOP-QA-010, Handling of Deviations.
-15. Check that both interlocked airlock doors are closed after the transfer.
-16. Check that no interlocked airlock door has been left propped open after the transfer.
-17. Check that the approved transfer exception, where one was required, is recorded in FL-EDMS.
-18. Record the completed transfer in accordance with SOP-QA-001, Good Documentation Practices.
+12. Report a failure of the airlock interlock to the Manufacturing Supervisor on the same day it is found.
+13. Raise a deviation for a transfer that does not follow this instruction under SOP-QA-010, Handling of Deviations.
+14. Check that both interlocked airlock doors are closed after the transfer.
+15. Check that no interlocked airlock door has been left propped open after the transfer.
+16. Check that the approved transfer exception, where one was required, is recorded in FL-EDMS.
+17. Record the completed transfer in accordance with SOP-QA-001, Good Documentation Practices.
 
 ## 4. Control of this instruction
 
 1. Quality Assurance and the Manufacturing Supervisor approve this instruction and each revision of it.
 2. Make each revision through SOP-QA-004, Change Control.
 
-## References
+## 5. References
 
 - SOP-QA-001, Good Documentation Practices.
 - SOP-QA-004, Change Control.

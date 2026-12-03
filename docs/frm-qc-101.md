@@ -1,6 +1,6 @@
 # FRM-QC-101 — A280 Assay Worksheet (template)
 
-**Fictitious Labs Inc.** · Version 2.1 · Effective 2026-12-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 2.2 · Effective 2026-12-03 · Owner: Quality Control
 Controlled form for TM-QC-101. Complete in ink or in the electronic
 worksheet; corrections per SOP-QA-001.
 
@@ -17,6 +17,7 @@ worksheet; corrections per SOP-QA-001.
 | Reading 1 (AU) | ______ |
 | Reading 2 (AU) | ______ |
 | Reading 3 (AU) | ______ |
+| Calculation | Per TM-QC-101, section 6 |
 | System suitability met? (Y/N, per TM-QC-101) | ______ |
 | Reported result (mg/mL) | ______ |
 | Acceptance criterion | Per SPEC-101, FL-101 Drug Substance Specification |

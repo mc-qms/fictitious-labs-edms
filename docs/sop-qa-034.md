@@ -1,6 +1,6 @@
 # SOP-QA-034 — Routine Facility Cleaning, Sanitization, and Sporicidal Rotation
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -118,11 +118,13 @@ Record the work in the area cleaning record in FL-EDMS on completion of the task
 7. Sign the completed entry in the area cleaning record.
 8. Report a missed scheduled task to the Manufacturing Supervisor.
 9. Report a surface with remaining visible residue to the Manufacturing Supervisor.
-10. Stop disinfection of a surface with remaining visible residue.
+10. The Manufacturing Supervisor routes a cleaning concern raised by area personnel to the Microbiology Supervisor for evaluation.
 11. Raise a deviation under SOP-QA-010, Handling of Deviations, for a departure from this procedure.
 12. Notify Quality Assurance of a departure from the approved program.
-13. Follow SOP-QC-001, Environmental Monitoring, for environmental monitoring of the area.
-14. Present the area cleaning record to the Manufacturing Supervisor for review.
+13. Present the area cleaning record to the Manufacturing Supervisor for review.
+14. The Microbiology Supervisor reviews the sporicidal rotation schedule for Grade B, Grade C, and Grade D areas.
+
+Note: Environmental monitoring of the area is performed by Quality Control under SOP-QC-001, Environmental Monitoring.
 
 ## 5. Records
 

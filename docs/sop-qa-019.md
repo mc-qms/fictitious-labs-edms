@@ -1,6 +1,6 @@
 # SOP-QA-019 — Use of Artificial Intelligence Tools in Regulated Activities (United States)
 
-**Fictitious Labs Inc.** · Version 2.1 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 2.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -29,12 +29,16 @@ Each tool is assigned one of two categories by its context of use:
 - **System Owner**
   - Own the tool's risk assessment, configuration, user support, and monitoring for each approved tool.
   - Maintain its entry in the AI tool register.
+  - Maintain the use log for each Category A tool (section 4.4).
   - Assign the tool's category under section 2 and record the basis for the assignment.
 
 - **Quality Assurance**
   - Oversee AI tool use under this procedure.
   - Approve each Category A tool for its intended use before use.
   - Accept residual risk for Category A tools.
+
+- **Quality Assurance Manager**
+  - The role defined in SOP-QA-006, Batch Record Review and Product Release. Accept any residual risk rated high (section 4.2).
   - Review monitoring outcomes.
   - Decide escalations.
   - May reclassify any Category B tool to Category A.
@@ -77,7 +81,7 @@ Each tool is assigned one of two categories by its context of use:
 3. A user who identifies a need outside the approved use reports the out-of-scope use or need to Quality Assurance the same business day.
 4. If an AI-assisted output has already entered a record outside the approved use, the record is handled under SOP-QA-010, Handling of Deviations.
 5. An AI tool never makes a GMP decision autonomously. Before AI-assisted output contributes to a record or decision, a person whose qualification to review AI-assisted output has been established reviews the output. The reviewer must be qualified on the underlying task under SOP-QA-005, Training and Qualification — competent to catch the tool's failure modes for that task — and that qualification is documented in the training record. The reviewer remains accountable for every record or decision the output contributes to.
-6. For a Category A tool, ensure every AI-assisted record is traceable to the sources used to produce it. The System Owner maintains a use log recording the tool, its version, the user, the date, and each record the output contributed to, sufficient to identify every record a given tool version has touched. The sources used to produce the output are retained and linked to the record in FL-EDMS or the record's own system, under the retention requirements of SOP-QA-001, Good Documentation Practices.
+6. For a Category A tool, ensure every AI-assisted record is traceable to the sources used to produce it. The System Owner maintains a use log recording the tool, its version, the user, the date, and each record the output contributed to, sufficient to identify every record a given tool version has touched. The register and the use log are maintained in FL-EDMS under SOP-QA-018, Computer System Validation and Data Integrity. The sources used to produce the output are retained and linked to the record in FL-EDMS or the record's own system, under the retention requirements of SOP-QA-001, Good Documentation Practices.
 7. For a Category B tool, no use log and no source retention beyond SOP-QA-001 is required. The person who verifies the output works from the sources directly and remains accountable for the verified content under step 5.
 
 ### 4.5 Monitoring

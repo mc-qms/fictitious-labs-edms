@@ -1,6 +1,6 @@
 # SOP-QA-008 — Management Review
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -68,7 +68,7 @@ Does not cover product-specific quality reviews, which follow SOP-QA-021, Annual
 3. Quality Assurance tracks actions; a systemic fix is effectiveness-checked, through SOP-QA-011, Corrective and Preventive Action (CAPA), where a CAPA is opened for it.
 4. The QA Manager closes actions when the completion evidence is recorded.
 5. Quality Assurance issues the minutes to participants and function heads within 15 business days of the review.
-6. Issues requiring senior management decision outside the review are escalated by the QA Manager, or by the chair, as they arise.
+6. Issues requiring senior management decision outside the review are escalated by the QA Manager, or by Senior Management as chair, as they arise.
 
 ## 5. Records
 

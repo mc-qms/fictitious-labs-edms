@@ -1,6 +1,6 @@
 # SOP-QA-036 — Reprocessing, Reworking, and Returned Goods
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -33,6 +33,7 @@ Does not cover recall returns, which are handled under SOP-QA-014, Product Recal
 **Manufacturing Supervisor**
 - Performs reprocessing only as written in the approved master batch record or as approved in advance by Quality Assurance.
 - Submits reworking proposals to Quality Assurance for evaluation.
+- Prepares the protocol for an approved reworking operation.
 - Records each reprocessing step in the batch record.
 
 **Warehouse Supervisor**
@@ -67,15 +68,15 @@ Does not cover recall returns, which are handled under SOP-QA-014, Product Recal
 
 ### 4.2 Evaluate a reworking proposal
 
-1. Submit a written reworking proposal to Quality Assurance.
+1. The Manufacturing Supervisor submits a written reworking proposal to Quality Assurance.
 2. Describe the nonconformity affecting the lot in the proposal.
 3. Describe the proposed operation in the proposal.
 4. Confirm the proposed operation is not part of the established manufacturing process.
 5. Treat the lot as nonconforming until a disposition is issued.
 6. Forward the proposal to Regulatory Affairs for assessment.
-7. Assess whether the proposed operation affects a filing or established condition.
-8. Provide the Regulatory Affairs assessment to Quality Assurance.
-9. Prepare a protocol for the proposed reworking operation.
+7. Regulatory Affairs assesses whether the proposed operation affects a filing or established condition.
+8. Regulatory Affairs provides the assessment to Quality Assurance.
+9. The Manufacturing Supervisor prepares a protocol for the proposed reworking operation.
 10. Submit the protocol to the QA Manager for approval.
 11. Prohibit the reworking operation until the QA Manager approves the protocol in advance.
 12. Perform approved reworking only in accordance with the approved protocol.
@@ -104,7 +105,7 @@ Does not cover recall returns, which are handled under SOP-QA-014, Product Recal
 15. Reject product whose strength cannot be assured.
 16. Reject product whose quality cannot be assured.
 17. Reject product whose purity cannot be assured.
-18. Destroy rejected product as Quality Assurance directs.
+18. Destroy product rejected on disposition as Quality Assurance directs.
 19. Return rejected product as Quality Assurance directs when destruction is not directed.
 20. Record the disposition in FL-EDMS.
 21. Change the batch status only as directed by Quality Assurance under SOP-QA-006, Batch Record Review and Product Release.
@@ -123,10 +124,11 @@ Does not cover recall returns, which are handled under SOP-QA-014, Product Recal
 9. Obtain approval from the QA Manager before release of the salvaged product.
 10. Release salvaged product only after the required evaluation is complete.
 11. Release salvaged product only after the required testing is complete.
-12. Retain a reserve sample of the salvaged lot under SOP-QC-005, Retention (Reserve) Samples.
-13. Reject returned product that does not meet the requirements for salvage.
-14. Destroy rejected product as Quality Assurance directs.
-15. Record the final disposition in FL-EDMS.
+12. Change the salvaged lot's status only as directed by Quality Assurance under SOP-QA-006, Batch Record Review and Product Release.
+13. Retain a reserve sample of the salvaged lot under SOP-QC-005, Retention (Reserve) Samples.
+14. Reject returned product that does not meet the requirements for salvage.
+15. Destroy product rejected from salvage as Quality Assurance directs.
+16. Record the final disposition in FL-EDMS.
 
 ## 5. Records
 

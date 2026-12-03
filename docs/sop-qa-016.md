@@ -1,6 +1,6 @@
 # SOP-QA-016 — Process Validation
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -45,9 +45,9 @@ Does not cover cleaning validation, analytical procedure validation, or computer
 
 1. Before planning validation activities, identify the applicable Validation Master Plan (PLN-001).
 2. Use it to define the qualification and validation system, roles and responsibilities, site qualification and validation status, change and deviation management, acceptance-criteria guidance, document references, and validation strategy, including requalification where applicable.
-3. Use development and process knowledge to identify product quality attributes and process parameters that require control.
-4. Document the basis for identifying critical quality attributes (CQAs) and critical process parameters (CPPs), including the risk assessment.
-5. Define the process control strategy using the available understanding of material attributes, process parameters, equipment, in-process controls, and product specifications.
+3. The Process Owner uses development and process knowledge to identify product quality attributes and process parameters that require control.
+4. The Process Owner documents the basis for identifying critical quality attributes (CQAs) and critical process parameters (CPPs), including the risk assessment.
+5. The Process Owner defines the process control strategy using the available understanding of material attributes, process parameters, equipment, in-process controls, and product specifications.
 6. Define the commercial process.
 7. Identify relevant differences from development or other manufacturing processes.
 8. Assess how those differences affect product quality and process performance.
@@ -115,20 +115,19 @@ Does not cover cleaning validation, analytical procedure validation, or computer
 15. Route them through SOP-QA-010, Handling of Deviations.
 16. Record results that fail to meet predefined acceptance criteria as deviations.
 17. Fully investigate them through SOP-QA-010.
-18. Assess any implications for validation before making validation conclusions.
-19. Report any implications for validation before making validation conclusions.
-20. Summarize the results against acceptance criteria in a validation report. Include the review, conclusions, and recommendation on the validation outcome.
-21. Document any scientifically justified change to acceptance criteria.
-22. Obtain formal authorization from Quality Assurance before proceeding to the next validation stage. Conditional authorization may be used only when unresolved criteria or deviations have been assessed and documented as having no significant impact on the next activity.
-23. The QA Manager releases the process to commercial manufacture on approval of the final qualification report.
+18. Assess any implications for validation, and report them, before making validation conclusions.
+19. Summarize the results against acceptance criteria in a validation report. Include the review, conclusions, and recommendation on the validation outcome.
+20. Document any scientifically justified change to acceptance criteria.
+21. Obtain formal authorization from Quality Assurance before proceeding to the next validation stage. Conditional authorization may be used only when unresolved criteria or deviations have been assessed and documented as having no significant impact on the next activity.
+22. The QA Manager releases the process to commercial manufacture on approval of the final qualification report.
 
 ### 4.6 Use continuous or hybrid verification approaches
 
-1. Use continuous process verification in place of traditional validation only when product development provides a scientific basis for high assurance from the control strategy.
+1. Use continuous process verification in place of traditional validation only when product development provides a scientific basis for high assurance from the control strategy. A hybrid approach may use relevant manufacturing experience and historical batch data, including after changes or during ongoing verification.
 2. Define a science-based verification strategy that addresses incoming-material attributes, CQAs, and CPPs.
 3. Set out how data will be collected, evaluated, and used to assess process performance.
 4. Justify the number of batches and amount of data needed to provide assurance of consistent quality.
-5. Review the strategy regularly. A hybrid approach may use relevant manufacturing experience and historical batch data, including after changes or during ongoing verification.
+5. Review the strategy regularly.
 6. Update the strategy as process understanding changes.
 7. A continuous or hybrid approach is selected only where process understanding and the control strategy support it, on a risk assessment under SOP-QA-009 approved by the QA Manager, recorded in the validation plan.
 
@@ -142,7 +141,7 @@ Does not cover cleaning validation, analytical procedure validation, or computer
 6. Use continued-verification results to support validated status in the Product Quality Review under SOP-QA-021, Annual Product Quality Review.
 7. Consider incremental changes and whether additional actions, such as enhanced sampling, are needed.
 8. Conduct continued verification under an approved protocol or equivalent.
-9. Report the results. Results are reviewed at least annually; a significant adverse trend, a major change, or a critical deviation triggers an earlier review.
+9. The Validation Engineer reports the results. Results are reviewed at least annually; a significant adverse trend, a major change, or a critical deviation triggers an earlier review.
 10. Quality Assurance may change the continued-verification requirements through SOP-QA-004, Change Control.
 
 ### 4.8 Manage changes and requalification

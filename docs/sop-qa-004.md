@@ -1,6 +1,6 @@
 # SOP-QA-004 — Change Control
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -27,6 +27,9 @@ Does not cover emergency changes made to protect patients or product during an o
   - Approve or reject changes within the Quality Unit's authority.
   - Quality Assurance classifies every change as Major or Minor under Section 4.3, and that classification is final. Changes are approved under the approval sequence of section 4.3.
 
+- **Document Control**
+  - Assign the change request number when a change request is submitted.
+
 - **Approvers**
   - Review the change and its assessment, then approve or reject it within their assigned authority. Do not approve a change for implementation until applicable regulatory requirements for the change have been met. Approvers are the owners of the functions the change affects, together with Quality Assurance; Quality Assurance assigns the approvers when the change is classified.
 
@@ -37,8 +40,8 @@ Does not cover emergency changes made to protect patients or product during an o
 1. The Requester shall describe the proposed change and its rationale.
 2. The Requester shall identify the affected product, process, system, equipment, material, specification, or controlled document.
 3. The Requester and Change Owner shall identify the change's scope and relevant background information, including known interactions with other changes or parts of the control strategy.
-4. Change requests are submitted in FL-EDMS; Document Control assigns the change request number (format CR-<year>-<number>, e.g., CR-2026-007). A submission states the description and rationale, the affected products, processes, systems, equipment, materials, specifications, and documents, and the known potential impacts.
-5. Do not use this procedure for an emergency change made to protect patients or product during an ongoing event. Handle that event under SOP-QA-010, Handling of Deviations, and assess the change retrospectively.
+4. Change requests are submitted in FL-EDMS; on submission, Quality Assurance assigns the Change Owner, and Document Control assigns the change request number under SOP-QA-003, Document Control (format CR-<year>-<number>, e.g., CR-2026-007). A submission states the description and rationale, the affected products, processes, systems, equipment, materials, specifications, and documents, and the known potential impacts.
+5. Do not use this procedure for an emergency change (see Section 2). Handle that event under SOP-QA-010, Handling of Deviations, and assess the change retrospectively.
 
 ### 4.2 Assess the change
 

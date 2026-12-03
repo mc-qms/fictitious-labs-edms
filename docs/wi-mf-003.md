@@ -1,6 +1,6 @@
 # WI-MF-003 — Clean/Dirty Hold Time and Equipment Status Tagging
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Manufacturing
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Manufacturing
 
 ## 1. Purpose
 
@@ -48,14 +48,14 @@ This instruction describes how to tag equipment status and how to apply clean an
 
 1. Check the clean hold time expiry on the status tag before using cleaned equipment.
 2. Do not use equipment that is past its clean hold time.
-3. Re-clean equipment that is past its clean hold time before use.
+3. Re-clean equipment that is past its clean hold time before use; re-cleaning restores the validated clean state.
 4. Complete a new status tag after the re-cleaning is finished.
 5. Write CLEAN on the new status tag.
 6. Write the new cleaning date and time on the new status tag.
 7. Write the new clean hold time expiry on the new status tag.
 8. Check the dirty hold time for equipment held dirty.
 9. Report equipment held dirty past its dirty hold time to the Manufacturing Supervisor.
-10. Handle a dirty hold time overrun under SOP-QA-010, Handling of Deviations.
+10. Handle a dirty hold time overrun under SOP-QA-010, Handling of Deviations; a dirty overrun cannot be undone.
 11. Check that the tag status of equipment with a dirty hold time overrun agrees with the equipment register in FL-EDMS.
 
 ## 5. Control of this instruction
@@ -70,4 +70,3 @@ This instruction describes how to tag equipment status and how to apply clean an
 - SOP-QA-010, Handling of Deviations.
 - SOP-QA-017, Cleaning Validation.
 - SOP-QA-020, Calibration and Preventive Maintenance.
-- SOP-QA-034, Routine Facility Cleaning, Sanitization, and Sporicidal Rotation.

@@ -1,6 +1,6 @@
 # SOP-QC-010 — Compressed Gases and Clean Utilities Monitoring
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -36,7 +36,6 @@ Water and clean steam are governed by SOP-QC-009, Pharmaceutical Water and Clean
 **Quality Assurance**
 - Approve level tables set by QC Microbiology.
 - Approve monitoring results that require a product-impact decision.
-- Make product-impact decisions together with Quality Control.
 - Approve the handling of excursions under SOP-QA-010, Handling of Deviations.
 
 **Maintenance Technician**
@@ -48,6 +47,8 @@ Water and clean steam are governed by SOP-QC-009, Pharmaceutical Water and Clean
 ## 4. Procedure
 
 ### 4.1 Sample the points of use
+
+QC Microbiology collects the samples in this section.
 
 1. Obtain the current rotating sampling schedule from FL-EDMS.
 2. Confirm that every product-contact point of use is listed on the schedule.

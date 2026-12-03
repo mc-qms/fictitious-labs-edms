@@ -1,6 +1,6 @@
 # SOP-QC-012 — Glassware Washing, Depyrogenation, and Endotoxin-Free Consumables
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -79,12 +79,10 @@ and consumables only.
 4. Select the qualified dry heat cycle recorded in FL-EDMS.
 5. Start the depyrogenation oven.
 6. Unload the glassware after the cycle is complete.
-7. Cover the depyrogenated glassware after unloading.
-8. Protect the depyrogenated glassware from recontamination after
-   unloading.
-9. Record the depyrogenation in the laboratory's glassware record in
+7. Store the depyrogenated glassware covered and protected from recontamination under section 4.4.
+8. Record the depyrogenation in the laboratory's glassware record in
    FL-EDMS.
-10. Refer any endotoxin result suspected to arise from glassware or
+9. Refer any endotoxin result suspected to arise from glassware or
     consumables for investigation under SOP-QA-012, Out-of-Specification
     (OOS) Investigation.
 

@@ -1,6 +1,6 @@
 # SOP-QA-017 — Cleaning Validation
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -87,25 +87,23 @@ Does not cover routine cleaning operations themselves, which follow equipment-sp
 ### 4.4 Execute and evaluate the study
 
 1. Perform cleaning using the applicable equipment-specific cleaning procedure.
-2. For manual cleaning, assess the effectiveness of the manual process.
-3. For manual cleaning, document the effectiveness of the manual process.
-4. For manual cleaning, define a justified frequency for confirming it.
-5. Perform cleaning and sampling under the protocol-defined conditions.
-6. Conduct the cleaning process an appropriate number of times, justified by risk assessment.
-7. Evaluate each result against the predefined criteria. Include visual cleanliness as an acceptance criterion, but do not use visual inspection alone as evidence of acceptable cleaning.
-8. Do not repeat cleaning and testing until acceptable residue results are obtained.
-9. Record results that fail to meet predefined criteria as deviations.
-10. Fully investigate each failure through SOP-QA-010, Handling of Deviations: the failure is initiated as a deviation record the same business day, investigated under that procedure.
-11. The failure's implications for the validation are assessed and discussed in the report.
-12. Document any significant change to an approved protocol during execution, including a change to acceptance criteria or operating parameters, as a deviation.
-13. Scientifically justify any significant change to an approved protocol during execution.
-14. Route planned changes that may affect validated status through SOP-QA-004, Change Control: the change is submitted as a change request.
-15. The change is assessed using quality risk management.
-16. The change is reviewed — including supporting data demonstrating the impact of the change.
-17. The change is approved before implementation.
-18. After implementation, evaluate the change's effectiveness where appropriate.
-19. Assess the effect of a significant protocol change on the validation.
-20. Document the assessment in the report.
+2. For manual cleaning, assess and document the effectiveness of the manual process; the Validation Engineer defines a justified frequency for confirming it.
+3. Perform cleaning and sampling under the protocol-defined conditions.
+4. Conduct the cleaning process an appropriate number of times, justified by risk assessment.
+5. Evaluate each result against the predefined criteria. Include visual cleanliness as an acceptance criterion, but do not use visual inspection alone as evidence of acceptable cleaning.
+6. Do not repeat cleaning and testing until acceptable residue results are obtained.
+7. Record results that fail to meet predefined criteria as deviations.
+8. Fully investigate each failure through SOP-QA-010, Handling of Deviations: the failure is initiated as a deviation record the same business day, investigated under that procedure.
+9. The failure's implications for the validation are assessed and discussed in the report.
+10. Document any significant change to an approved protocol during execution, including a change to acceptance criteria or operating parameters, as a deviation.
+11. Scientifically justify any significant change to an approved protocol during execution.
+12. Route planned changes that may affect validated status through SOP-QA-004, Change Control: the change is submitted as a change request.
+13. The change is assessed using quality risk management.
+14. The change is reviewed — including supporting data demonstrating the impact of the change.
+15. The change is approved before implementation.
+16. After implementation, evaluate the change's effectiveness where appropriate.
+17. Assess the effect of a significant protocol change on the validation.
+18. Document the assessment in the report.
 
 ### 4.5 Report, verify, and maintain the validated state
 
@@ -128,8 +126,7 @@ Does not cover routine cleaning operations themselves, which follow equipment-sp
 17. After implementation, assess whether the change achieved its intended effect where appropriate.
 18. If a cleaning process is ineffective or unsuitable for particular equipment, the Validation Engineer coordinates an assessment of whether dedicated equipment or other appropriate controls are needed.
 19. Quality Assurance decides the outcome of the assessment.
-20. The decision and its basis are documented in FL-EDMS.
-21. The decision and its basis are acted on through SOP-QA-004.
+20. The decision and its basis are documented in FL-EDMS and acted on through SOP-QA-004, Change Control.
 
 ## 5. Records
 

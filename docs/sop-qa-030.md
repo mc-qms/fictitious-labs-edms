@@ -1,6 +1,6 @@
 # SOP-QA-030 — Pest Control and Facility Sanitation
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -11,46 +11,46 @@ It defines how pest evidence is reported, assessed, and trended so that GMP area
 
 Applies to pest control and to facility sanitation of non-classified areas at Fictitious Labs Inc., a US-based biologics organization manufacturing monoclonal antibody drug substance in the United States, in the following functions: Quality Assurance, Manufacturing, Warehouse.
 
-Does not cover cleaning and disinfection of classified areas. Cleaning and disinfection of classified areas is governed by SOP-QA-034, Routine Facility Cleaning, Sanitization, and Sporicidal Rotation, not this procedure.
+Does not cover cleaning and disinfection of classified areas. Cleaning and disinfection of classified areas is governed by SOP-QA-034, Routine Facility Cleaning, Sanitization, and Sporicidal Rotation, not this procedure. Personnel consider pest exclusion and sanitation requirements for classified areas under SOP-QA-029, Contamination Control Strategy.
 
 ## 3. Responsibilities
 
-**Quality Assurance**
+- **Quality Assurance**
+  - Own the pest control program.
+  - Review contractor service reports.
+  - Trend the contractor's findings.
+  - Assess pest evidence that may affect a GMP area.
+  - Determine whether pest evidence requires handling under SOP-QA-010, Handling of Deviations.
 
-- Own the pest control program.
-- Review contractor service reports.
-- Trend the contractor's findings.
-- Assess pest evidence that may affect a GMP area.
-- Determine whether pest evidence requires handling under SOP-QA-010, Handling of Deviations.
 
-**QA Manager**
+- **QA Manager**
+  - Approve the site map for monitoring devices and traps.
+  - Review trends of contractor findings.
+  - Review assessments of pest evidence affecting a GMP area.
+  - Approve changes to the pest control program.
 
-- Approve the site map for monitoring devices and traps.
-- Review trends of contractor findings.
-- Review assessments of pest evidence affecting a GMP area.
-- Approve changes to the pest control program.
 
-**Warehouse Supervisor**
+- **Warehouse Supervisor**
+  - Maintain sanitation schedules for warehouse areas.
+  - Confirm completion of scheduled sanitation in warehouse areas.
+  - Report pest evidence observed in warehouse areas to Quality Assurance.
+  - Restrict access to an affected warehouse area when directed by Quality Assurance.
 
-- Maintain sanitation schedules for warehouse areas.
-- Confirm completion of scheduled sanitation in warehouse areas.
-- Report pest evidence observed in warehouse areas to Quality Assurance.
-- Restrict access to an affected warehouse area when directed by Quality Assurance.
 
-**Manufacturing Supervisor**
+- **Manufacturing Supervisor**
+  - Report pest evidence observed in manufacturing support areas to Quality Assurance.
+  - Confirm completion of scheduled sanitation in manufacturing support areas.
+  - Restrict access to an affected support area when directed by Quality Assurance.
+  - Provide area access for scheduled contractor service visits.
 
-- Report pest evidence observed in manufacturing support areas to Quality Assurance.
-- Confirm completion of scheduled sanitation in manufacturing support areas.
-- Restrict access to an affected support area when directed by Quality Assurance.
-- Provide area access for scheduled contractor service visits.
 
-**Pest-Control Contractor**
+- **Pest-Control Contractor**
+  - Perform service visits as the licensed pest-control contractor.
+  - Service monitoring devices and traps at the locations shown on the site map.
+  - Record findings from each service visit.
+  - Report evidence of infestation to Quality Assurance.
+  - Apply pesticide only outside classified production areas.
 
-- Perform service visits as the licensed pest-control contractor.
-- Service monitoring devices and traps at the locations shown on the site map.
-- Record findings from each service visit.
-- Report evidence of infestation to Quality Assurance.
-- Apply pesticide only outside classified production areas.
 
 ## 4. Procedure
 
@@ -99,7 +99,7 @@ Does not cover cleaning and disinfection of classified areas. Cleaning and disin
 ### 4.3 Maintain sanitation of non-classified areas
 
 1. Each owning function maintains a sanitation schedule for its non-classified areas.
-2. Warehouse maintains the sanitation schedule for warehouse areas per SOP-QA-023, Warehouse and Distribution Control.
+2. The Warehouse Supervisor maintains the sanitation schedule for warehouse areas.
 3. The owning function lists warehouse areas, corridors, waste staging areas, locker areas, and support areas on the applicable schedule.
 4. Assigned personnel perform sanitation at the frequency stated on the schedule.
 5. Assigned personnel record completion of each scheduled sanitation activity.
@@ -112,7 +112,6 @@ Does not cover cleaning and disinfection of classified areas. Cleaning and disin
 12. The owning function updates its sanitation schedule when an area use changes.
 13. Quality Assurance reviews changes to sanitation schedules for non-classified areas.
 14. Personnel refer cleaning of classified production areas to SOP-QA-034, Routine Facility Cleaning, Sanitization, and Sporicidal Rotation.
-15. Personnel consider pest exclusion and sanitation requirements for classified areas under SOP-QA-029, Contamination Control Strategy.
 
 ## 5. Records
 

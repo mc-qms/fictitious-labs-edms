@@ -1,6 +1,6 @@
 # SOP-QA-037 — Site Master File and Quality Manual Maintenance
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -10,11 +10,13 @@ This procedure describes how the Site Master File and the Quality Manual are mai
 
 Applies to the Site Master File and the Quality Manual at Fictitious Labs Inc., a US-based biologics organization manufacturing monoclonal antibody drug substance in the United States, in the following functions: Quality Assurance, Document Control.
 
-Does not cover the content of any individual standard operating procedure. Neither the Site Master File nor the Quality Manual replaces any SOP, and neither document is used in place of an SOP. Document control mechanics themselves, including numbering, formatting, issuance, and archiving, follow SOP-QA-003, Document Control.
+Does not cover the content of any individual standard operating procedure. Neither the Site Master File nor the Quality Manual replaces any SOP, and neither document is used in place of an SOP. Document control mechanics themselves, including numbering, formatting, issuance, and archiving, follow SOP-QA-003, Document Control. Function heads of all functions participate in this procedure by providing information and reviewing drafts (section 4.3).
 
 ## 3. Responsibilities
 
 **Document Control**
+
+Document Control is a function within Quality Assurance.
 
 - Maintain the Site Master File as a controlled document in FL-EDMS.
 - Maintain the Quality Manual as a controlled document in FL-EDMS.
@@ -44,7 +46,7 @@ Does not cover the content of any individual standard operating procedure. Neith
 
 ### 4.1 Maintain the Site Master File
 
-Document Control, a function within Quality Assurance, maintains the Site Master File in FL-EDMS on the EU GMP Part III and PIC/S pattern, adapted to a US site.
+Document Control maintains the Site Master File in FL-EDMS on the EU GMP Part III and PIC/S pattern, adapted to a US site.
 
 1. Describe the site and its general information.
 2. Describe the quality management system.
@@ -63,7 +65,7 @@ Document Control, a function within Quality Assurance, maintains the Site Master
 
 ### 4.2 Maintain the Quality Manual
 
-Document Control, a function within Quality Assurance, maintains the Quality Manual in FL-EDMS as a controlled reference document.
+Document Control maintains the Quality Manual in FL-EDMS as a controlled reference document.
 
 1. State the quality policy.
 2. Describe the structure of the quality system by reference to the SOP system.
@@ -104,7 +106,7 @@ Records generated under this procedure include review records for the Site Maste
 
 Document Control keeps the current approved version of each document in FL-EDMS and keeps superseded versions available for reference.
 
-Contributors keep the source information they provide until the revision that uses it has been approved.
+Function heads keep the source information they provide until the revision that uses it has been approved.
 
 All records generated under this procedure are retained under the retention requirements of SOP-QA-001, Good Documentation Practices.
 

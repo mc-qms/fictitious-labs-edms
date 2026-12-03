@@ -1,6 +1,6 @@
 # SPEC-101 — FL-101 Drug Substance Specification
 
-**Fictitious Labs Inc.** · Version 2.1 · Effective 2026-12-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 2.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Product
 
@@ -16,7 +16,7 @@ FL-101, a monoclonal antibody drug substance derived from the approved CHO cell 
 | Purity, size-exclusion chromatography | TM-QC-103, Purity by Size-Exclusion Chromatography | Monomer ≥ 95.0% |
 | Purity, CE-SDS (reduced) | TM-QC-104, Purity by CE-SDS (Reduced) | Main peak ≥ 90.0% |
 | Bacterial endotoxin | TM-QC-105, Bacterial Endotoxins Test | < 0.5 EU/mg |
-| Bioburden | TM-QC-106, Bioburden Test, tested before sterilizing filtration | ≤ 10 CFU/100 mL |
+| Bioburden | TM-QC-106, Bioburden Test | ≤ 10 CFU/100 mL |
 | pH | TM-QC-107, pH Measurement | 5.5 – 6.5 |
 
 ## 3. Application
@@ -35,7 +35,6 @@ FL-101, a monoclonal antibody drug substance derived from the approved CHO cell 
 - SOP-QA-024, Aseptic Processing and Media Fills.
 - SOP-QA-028, Specification Management.
 - SOP-QC-016, Stability Program.
-- SOP-QC-003, Analytical Procedure Validation.
 - TM-QC-101, Protein Concentration by UV Absorbance (A280), FL-101 Drug Substance.
 - TM-QC-102, Identity by Peptide Mapping, FL-101 Drug Substance.
 - TM-QC-103, Purity by Size-Exclusion Chromatography, FL-101 Drug Substance.

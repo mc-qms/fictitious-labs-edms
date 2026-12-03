@@ -1,6 +1,6 @@
 # SOP-QC-007 — Analytical Method Transfer and Compendial Verification
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -67,8 +67,8 @@ Compendial procedures are cited by chapter number and title only, for example US
 10. Select the reference standards required by the protocol in accordance with SOP-QC-006, Reference Standards and Laboratory Controls.
 11. Confirm the current specification for the material under SOP-QA-028, Specification Management.
 12. Set the acceptance criteria for the transfer or verification.
-13. Record the acceptance criteria in the protocol before any testing begins.
-14. Prepare the transfer or verification protocol.
+13. Prepare the transfer or verification protocol.
+14. Record the acceptance criteria in the protocol before any testing begins.
 15. Submit the protocol to Quality Assurance for approval.
 16. Record the Quality Assurance approval of the protocol in FL-EDMS before testing begins.
 
@@ -89,10 +89,9 @@ Verification does not apply to procedures validated under SOP-QC-003, Analytical
 8. Record test data in accordance with SOP-QA-001, Good Documentation Practices.
 9. Identify each sample container with its protocol identifier.
 10. Report any discrepancy observed during testing to the Laboratory Supervisor.
-11. Refer a discrepancy or failure against protocol criteria for handling under SOP-QA-010, Handling of Deviations.
-12. Refer an out-of-specification result obtained during transfer or verification testing for handling under SOP-QA-012, Out-of-Specification (OOS) Investigation.
-13. Preserve all raw data generated under the protocol for inclusion in the report file.
-14. Notify the Study Director when protocol testing is complete.
+11. Handle discrepancies, failures, and out-of-specification results under section 4.3.
+12. Preserve all raw data generated under the protocol for inclusion in the report file.
+13. Notify the Study Director when protocol testing is complete.
 
 ### 4.3 Evaluate results against the criteria
 

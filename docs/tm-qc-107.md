@@ -1,6 +1,6 @@
 # TM-QC-107 — pH Measurement, FL-101 Drug Substance
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -45,14 +45,13 @@ section yields no reportable result.
 5.6 Rinse the electrode with purified water.
 5.7 Immerse the electrode in the sample.
 5.8 Record the reading exactly as displayed when it is stable.
-5.9 Return the probe to storage solution after use (per
+5.9 Return the electrode to storage solution after use (per
     SOP-QC-014).
 
 ## 6. Result and reporting
 
-The reported result is the recorded reading, reported to two
-decimal places per SOP-QA-002. Per SOP-QA-002, a value read from
-an instrument display is transcribed exactly as displayed.
+The reported result is the recorded reading, transcribed exactly
+as displayed per SOP-QA-002; the meter displays two decimal places.
 Record per SOP-QA-001 and SOP-QC-006.
 
 Acceptance of the reported result is per SPEC-101, FL-101

@@ -1,6 +1,6 @@
 # WI-MF-002 — Line Clearance and Room/Equipment Turnaround
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Manufacturing
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Manufacturing
 
 ## 1. Purpose
 
@@ -31,23 +31,24 @@ This instruction describes how to perform and verify line clearance in manufactu
 
 ## 3. Verify and release the room for the next batch
 
-1. Give the completed line clearance checklist to a second person for verification.
-2. Have the second person check the room against the completed checklist.
-3. Have the second person check each item of equipment against the completed checklist.
-4. Have the second person confirm that no materials of the previous batch remain in the room.
-5. Have the second person confirm that no labels of the previous batch remain in the room.
-6. Have the second person confirm that no records of the previous batch remain in the room.
-7. Have the second person confirm that no materials of the previous batch remain on the equipment.
-8. Have the second person confirm that no labels of the previous batch remain on the equipment.
-9. Have the second person confirm that no records of the previous batch remain on the equipment.
-10. Have the second person confirm that the room status is correct for the next batch.
-11. Have the second person confirm that the equipment status is correct for the next batch.
-12. Have the second person sign and date the checklist in the batch record.
-13. Release the room and equipment for the next batch only after the second person has signed the checklist.
-14. Do not start the batch if the clearance has failed.
-15. Notify the Manufacturing Supervisor of a failed clearance.
-16. Notify Quality Assurance of a failed clearance.
-17. Handle a product impact from a failed clearance under SOP-QA-010, Handling of Deviations.
+1. The second person is a trained operator who did not perform the line clearance in section 2.
+2. Give the completed line clearance checklist to a second person for verification.
+3. Have the second person check the room against the completed checklist.
+4. Have the second person check each item of equipment against the completed checklist.
+5. Have the second person confirm that no materials of the previous batch remain in the room.
+6. Have the second person confirm that no labels of the previous batch remain in the room.
+7. Have the second person confirm that no records of the previous batch remain in the room.
+8. Have the second person confirm that no materials of the previous batch remain on the equipment.
+9. Have the second person confirm that no labels of the previous batch remain on the equipment.
+10. Have the second person confirm that no records of the previous batch remain on the equipment.
+11. Have the second person confirm that the room status is correct for the next batch.
+12. Have the second person confirm that the equipment status is correct for the next batch.
+13. Have the second person sign and date the checklist in the batch record.
+14. Release the room and equipment for the next batch only after the second person has signed the checklist.
+15. Do not start the batch if the clearance has failed.
+16. Notify the Manufacturing Supervisor of a failed clearance.
+17. Notify Quality Assurance of a failed clearance.
+18. Handle a product impact from a failed clearance under SOP-QA-010, Handling of Deviations.
 
 ## 4. Control of this instruction
 

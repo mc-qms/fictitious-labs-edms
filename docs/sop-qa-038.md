@@ -1,6 +1,6 @@
 # SOP-QA-038 — Signature Log, Authorized Signatories, and Delegation of Authority
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -8,7 +8,7 @@ This procedure establishes the signature log for handwritten signatures and init
 
 ## 2. Scope
 
-Applies to handwritten signatures and initials on GMP records at Fictitious Labs Inc., a US-based biologics organization manufacturing monoclonal antibody drug substance in the United States, in the following functions: Quality Assurance, Quality Control laboratory, Manufacturing, Regulatory Affairs, Document Control.
+Applies to handwritten signatures and initials on GMP records at Fictitious Labs Inc., a US-based biologics organization manufacturing monoclonal antibody drug substance in the United States, in the following functions: Quality Assurance, Quality Control laboratory, Manufacturing, Document Control.
 
 Does not cover electronic signatures. Electronic signatures in FL-EDMS follow SOP-QA-018, Computer System Validation and Data Integrity; this procedure covers handwritten signatures and initials and the delegation of approval authority.
 
@@ -64,7 +64,7 @@ Does not cover electronic signatures. Electronic signatures in FL-EDMS follow SO
 1. The signer confirms their own entry is current in the signature log before signing a GMP record.
 2. The signer signs the record using the specimen signature recorded in the log.
 3. The signer initials the record using the initials recorded in the log.
-4. The signer applies initials only with the meaning defined in the documentation conventions for the record: performed, checked, or approved.
+4. The signer applies initials only with the meaning defined in the documentation conventions for the record under SOP-QA-001, Good Documentation Practices: performed, checked, or approved.
 5. The signer signs only records the signer is qualified to sign.
 6. A reviewer accepts a handwritten entry on a GMP record only from a person in the log.
 7. A reviewer compares the signature or initials on the record to the specimen in the log.
@@ -74,6 +74,8 @@ Does not cover electronic signatures. Electronic signatures in FL-EDMS follow SO
 11. The signer dates each signature or initials entry at the time of signing.
 
 ### 4.3 Delegate approval authority
+
+This section covers delegations of Quality Assurance approval authority, made by the QA Manager.
 
 1. The delegator prepares the delegation in writing.
 2. The delegator names the delegate in the delegation.

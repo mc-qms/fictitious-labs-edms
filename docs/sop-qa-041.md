@@ -1,6 +1,6 @@
 # SOP-QA-041 — Sterilizing-Grade Filter Integrity Testing
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Manufacturing
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Manufacturing
 
 ## 1. Purpose
 
@@ -8,7 +8,7 @@ This procedure describes how sterilizing-grade filters are integrity-tested befo
 
 ## 2. Scope
 
-Applies to sterilizing-grade filter integrity testing at Fictitious Labs Inc., a US-based biologics organization manufacturing monoclonal antibody drug substance in the United States, in the following functions: Manufacturing, Quality Assurance, Quality Control laboratory.
+Applies to sterilizing-grade filter integrity testing at Fictitious Labs Inc., a US-based biologics organization manufacturing monoclonal antibody drug substance in the United States, in the following functions: Manufacturing, Quality Assurance.
 
 Does not cover filter selection or the filtration step itself. Filter selection and the filtration step itself are governed by SOP-QA-024, Aseptic Processing and Media Fills, and single-use filter assemblies are governed by SOP-QA-032, Single-Use Systems and Extractables/Leachables; this procedure governs integrity testing only.
 
@@ -101,9 +101,9 @@ A filter that passes post-use testing supports release of the filtered batch und
 
 7. Notify Quality Assurance of a failed post-use test.
 
-8. Assess product impact for a batch filtered through a filter whose post-use test failed.
+8. Quality Assurance assesses product impact for a batch filtered through a filter whose post-use test failed.
 
-9. Determine disposition under SOP-QA-006, Batch Record Review and Product Release.
+9. Quality Assurance determines disposition under SOP-QA-006, Batch Record Review and Product Release.
 
 10. Hold release of the batch until Quality Assurance completes its assessment.
 

@@ -1,6 +1,6 @@
 # SOP-QA-045 — User Access Administration, Audit Trail Review, and Backup/Restore Verification
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -34,7 +34,6 @@ Does not cover system validation, criticality categorization, or the policy requ
 **Quality Assurance**
 
 - Provide concurrence for access to GMP-critical systems.
-- Approve criticality categories — GMP-critical, GMP-supporting, and non-GMP — under SOP-QA-018, Computer System Validation and Data Integrity.
 - Agree the backup frequency in the system inventory with the System Owner.
 - Agree the scope of each scheduled restore test with the System Owner.
 
@@ -67,6 +66,8 @@ Does not cover system validation, criticality categorization, or the policy requ
 
 ### 4.2 Review access authorizations
 
+The System Owner and the System Administrator perform this review together; the System Administrator removes or corrects authorizations (steps 6 and 7).
+
 1. Schedule the review of access authorizations at least annually.
 2. List the current access authorizations for the system.
 3. Compare each authorization against the documented approved requests.
@@ -79,7 +80,7 @@ Does not cover system validation, criticality categorization, or the policy requ
 
 ### 4.3 Review standalone audit trails
 
-1. Confirm the audit trail is for a system recorded in FL-EDMS, a closed system.
+1. Confirm the audit trail is for a system recorded in FL-EDMS.
 2. Obtain the standalone system audit trail for the review period.
 3. Review the audit trail at the frequency the QA Manager has set in the system inventory.
 4. Check the audit trail for changes to access and configuration.
@@ -92,7 +93,7 @@ Does not cover system validation, criticality categorization, or the policy requ
 ### 4.4 Verify backups and test restoration
 
 1. Confirm the backup frequency is set in the system inventory by the System Owner with Quality Assurance.
-2. Confirm the frequency is no less than weekly for GMP-critical systems.
+2. Confirm the frequency is no less than weekly for GMP-critical systems, the floor set under SOP-QA-018, Computer System Validation and Data Integrity.
 3. Take backups at the frequency set in the system inventory.
 4. Monitor each backup for successful completion.
 5. Record the backup outcome in FL-EDMS.

@@ -1,6 +1,6 @@
 # SOP-QA-001 — Good Documentation Practices
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -19,7 +19,12 @@ Does not cover the approval and version control of documents themselves, which f
   - Record information accurately and legibly.
   - Identify the person making each entry.
   - Correct errors using the method in this procedure.
-  - Sign or initial each entry to show whether you performed, checked, or approved it. You are accountable for the meaning of your signature or initial.
+  - Sign or initial each entry to show whether it was performed, checked, or approved. Accept accountability for the meaning of the signature or initial.
+
+- **Document Control (within Quality Assurance)**
+  - Set and maintain retention schedules and retrieval arrangements, approved by the QA Manager.
+  - Maintain the system inventory, including the Part 11 scope determinations recorded in it.
+  - Arrange retrieval of records for authorized inspection.
 
 - **Record Reviewer**
   - Review assigned records for accuracy, completeness, and consistency with applicable written procedures.
@@ -29,7 +34,7 @@ Does not cover the approval and version control of documents themselves, which f
 - **Quality Assurance**
   - Ensure records requiring quality-unit review are routed to the Quality Unit for review and approval before batch release. Quality Assurance and the Quality Control laboratory together form the Quality Unit; the QA Manager is its head.
   - Ensure blank forms are controlled through Document Control or another document control method.
-  - Ensure records are retained and can be retrieved for authorized inspection during their retention period. Document Control (within Quality Assurance) sets and maintains retention schedules and retrieval arrangements, approved by the QA Manager.
+  - Ensure records are retained and can be retrieved for authorized inspection during their retention period.
 
 ## 4. Procedure
 

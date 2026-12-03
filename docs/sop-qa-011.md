@@ -1,6 +1,6 @@
 # SOP-QA-011 — Corrective and Preventive Action (CAPA)
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -24,6 +24,11 @@ Does not cover the investigations that feed it, which follow SOP-QA-010, Handlin
   - Define the effectiveness check when planning actions.
   - Document implementation and results.
 
+- **QA Manager**
+  - Approve CAPA closure.
+  - Approve extensions to plan or action due dates.
+  - Act as the escalation route for overdue actions.
+
 - **Quality Assurance**
   - Oversees, reviews, and monitors the CAPA system: oversees the system, reviews CAPA records, and monitors CAPA status and effectiveness.
 
@@ -40,8 +45,8 @@ Does not cover the investigations that feed it, which follow SOP-QA-010, Handlin
 ### 4.2 Assess the cause and plan actions
 
 1. Review the investigation conclusions and supporting information to assess whether the identified cause is supported by the available evidence.
-2. If the cause is not established or remains uncertain, document the uncertainty. The CAPA Owner, together with Quality Assurance, determines and documents that the cause is not established.
-3. Quality Assurance routes the issue back to the owner of the source investigation for follow-up. If follow-up cannot establish the cause, the CAPA proceeds against the most likely cause, with the uncertainty and its basis documented in the CAPA record.
+2. If the cause is not established or remains uncertain, the CAPA Owner, together with Quality Assurance, determines and documents that the cause is not established, recording the uncertainty.
+3. Quality Assurance routes the issue back to the owner of the source investigation (for a deviation, the Investigator under SOP-QA-010, Handling of Deviations) for follow-up. If follow-up cannot establish the cause, the CAPA proceeds against the most likely cause, with the uncertainty and its basis documented in the CAPA record.
 4. Distinguish the type of action:
    - A corrective action addresses the cause of a problem that has occurred.
    - A preventive action addresses the cause of a problem that could occur.
@@ -56,7 +61,7 @@ Does not cover the investigations that feed it, which follow SOP-QA-010, Handlin
 
 ### 4.3 Implement and document actions
 
-1. Carry out the actions according to the action plan after the required approval. Quality Assurance's approval of the action plan, recorded in FL-EDMS, is the authorization to implement.
+1. Carry out the actions according to the action plan after the approval that authorizes implementation under section 4.2.
 2. Record completed actions and supporting evidence in the CAPA record.
 3. Assess whether implementation introduced new risks or changed existing risks.
 4. Document the assessment.

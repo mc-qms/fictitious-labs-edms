@@ -24,18 +24,18 @@
    "change_note": "Revision 2.1, Dec 2, 2026 (library cold-read pass, tranche 2): batch summary retest-date attribution corrected to SOP-QC-016, Stability Program."
   },
   {
-   "change_note": "Revision 2.1, Dec 2, 2026 (library cold-read pass, tranche 2): the blank acceptance-criterion field is replaced by the SPEC-101 reference, and a system-suitability confirmation row is added.",
-   "effective_date": "2026-12-02",
+   "change_note": "Revision 2.2, Dec 3, 2026 (library cold-read pass, observation round): calculation pointer row added (calculation per TM-QC-101 section 6).",
+   "effective_date": "2026-12-03",
    "file": "docs/frm-qc-101.md",
    "number": "FRM-QC-101",
    "owner": "Quality Control",
    "status": "Effective",
    "title": "A280 Assay Worksheet",
    "type": "Form",
-   "version": "2.1"
+   "version": "2.2"
   },
   {
-   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, improvement round 1): section 6 deviation mechanics reduced to a pointer to SOP-QA-010; the section 4 Quality Assurance entry split into sub-bullets; the Validation Engineer role restated as the Validation function throughout; SOP-QA-025 added to References.",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): register updates attributed to Quality Assurance (Document Control); the annual-review sentence now lives only in section 12; section 13 reduced to a pointer to section 4.",
    "effective_date": "2026-12-03",
    "file": "docs/pln-001.md",
    "number": "PLN-001",
@@ -43,10 +43,10 @@
    "status": "Effective",
    "title": "Validation Master Plan",
    "type": "Plan",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 1): the 21 CFR 211.182 approval rule is stated once, in the section 4.5 workflow; the circular section 4.5 paragraph is deleted; section 4.4 closed-system and electronic-signature controls are broken into bullets.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): Document Control given its own section 3 entry (retention schedules, system inventory, inspection retrieval); Quality Assurance entry slimmed; Record Author entry set in imperative fragments.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-001.md",
    "number": "SOP-QA-001",
@@ -54,7 +54,7 @@
    "status": "Effective",
    "title": "Good Documentation Practices",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
    "change_note": "Initial issue.",
@@ -68,7 +68,7 @@
    "version": "1.0"
   },
   {
-   "change_note": "Revision 3.2, Dec 3, 2026 (library cold-read pass, improvement round 1): the numbering scheme is given its own list in section 4.1; the 21 CFR 211.22(c) approval authority is stated once, at section 4.3; section 4.7 periodic review reworded to each owner reviewing their own documents, prompted by FL-EDMS.",
+   "change_note": "Revision 3.3, Dec 3, 2026 (library cold-read pass, observation round): section 4.2 review step reworded to record review sign-off for the reviewed draft.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-003.md",
    "number": "SOP-QA-003",
@@ -76,10 +76,10 @@
    "status": "Effective",
    "title": "Document Control",
    "type": "SOP",
-   "version": "3.2"
+   "version": "3.3"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 1): actors named in the assessment and implementation steps that lacked them; section 4.2 step 7 split so the acceptability criterion stands as its own step.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): Document Control section 3 entry added (assigns the change request number); section 4.1 step 4 states the Change Owner assignment point and cites SOP-QA-003; step 5 reduced to a pointer to section 2.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-004.md",
    "number": "SOP-QA-004",
@@ -87,10 +87,10 @@
    "status": "Effective",
    "title": "Change Control",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, improvement round 1): section 3 reduced to role summaries - the retraining instruction is removed from the Supervisor entry and lives only at section 4.3, which is split into separate assessment, timing, and editorial-change steps.",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): Document Control and Quality Assurance section 3 entries added; section 4.3 step 2 cites SOP-QA-004; step 3 reworded to the SOP-QA-003 effectiveness mechanism.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-005.md",
    "number": "SOP-QA-005",
@@ -98,7 +98,7 @@
    "status": "Effective",
    "title": "Training and Qualification",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
    "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 1): section 4.1 assembly steps merged into one step carrying the selection rule; section 4.5 step 9 split so the recorded content list stands as its own step.",
@@ -112,7 +112,7 @@
    "version": "1.2"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 1): QA Manager given a section 3 entry; finding classifications moved out of section 4.3 step 2 into a labeled list; the management-review carry rule stated once, at section 4.6, and pointed to elsewhere; the scope exclusion shortened to external audits.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): section 4.4 step 2: the Auditee response now also records the effectiveness check defined for each action.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-007.md",
    "number": "SOP-QA-007",
@@ -120,21 +120,21 @@
    "status": "Effective",
    "title": "Internal Audit",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Adopted Nov 20, 2026: Procedure Machine Genesis draft resolved to Fictitious Labs specifics (annual review convened by the QA Manager as management representative, standing FL-EDMS inputs including APQR and audit results, actions tracked in FL-EDMS, minutes within 15 business days). The Genesis packet's device quality-system source (21 CFR Part 820) is out of frame for a biologics drug substance organization and is not relied on. Discussion Draft appendix removed. Editorial remediation 2026-11-21: steps split to one action per step; role terms clarified (QA/QC). Revision 1.1, Dec 2, 2026 (library cold-read pass): assigned the input package, minutes, and action tracking to Quality Assurance and action closure to the QA Manager in section 3, matching section 4.",
-   "effective_date": "2026-03-02",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): section 4.4 step 6: presiding alternate named as Senior Management as chair.",
+   "effective_date": "2026-12-03",
    "file": "docs/sop-qa-008.md",
    "number": "SOP-QA-008",
    "owner": "Quality Assurance",
    "status": "Effective",
    "title": "Management Review",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
-   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, improvement round 2): QA Manager given a section 3 entry; section 4.5 step 1 split into trigger, cadence, and update-mechanics steps.",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): Risk Owner duty tied to the section 4.5 review cadence; the section 4.2 template is maintained by Quality Assurance in FL-EDMS; section 4.5 step 4 reworded as method-lending to SOP-QA-011.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-009.md",
    "number": "SOP-QA-009",
@@ -142,10 +142,10 @@
    "status": "Effective",
    "title": "Quality Risk Management",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 4 converted from prose paragraphs to numbered one-action steps with actors named (content unchanged); QA Manager given a section 3 entry.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): section 3 Initiator entry trimmed to a role summary pointing at section 4.1.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-010.md",
    "number": "SOP-QA-010",
@@ -153,10 +153,10 @@
    "status": "Effective",
    "title": "Handling of Deviations",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 1): the section 3 Quality Assurance entry compressed to a summary; section 4.2 steps 6 and 7 split (effectiveness-check definition, record fields, plan contents, deadline, approval, extensions); the CAPA-system oversight steps moved from section 4.4 to their own section 4.5.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): QA Manager section 3 entry added; section 4.2 steps 2-3 clarified (redundant pair merged; source-investigation owner named); section 4.3 step 1 points back to section 4.2 for the authorization-to-implement rule.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-011.md",
    "number": "SOP-QA-011",
@@ -164,10 +164,10 @@
    "status": "Effective",
    "title": "Corrective and Preventive Action (CAPA)",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, improvement round 1): the section 3 Quality Assurance entry split into sub-bullets, with the invalidation rule left to section 4 where it operates; Warehouse named as the quarantine holder at section 4.1 step 7; section 4.3 step 6 split into four steps; the out-of-trend evaluation given its own section 4.4, and the conclusion section renumbered 4.5.",
+   "change_note": "Revision 1.4, Dec 3, 2026 (library cold-read pass, observation round): section 2 exclusion reworded; section 3 Analyst entry aligned with section 4.1 step 4, QA Manager and Manufacturing entries added; the object-less escalation step deleted from section 4.1; section 4.5 closure steps clarified and the restated 30-day deadline dropped.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-012.md",
    "number": "SOP-QA-012",
@@ -175,10 +175,10 @@
    "status": "Effective",
    "title": "Out-of-Specification (OOS) Investigation",
    "type": "SOP",
-   "version": "1.3"
+   "version": "1.4"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 5 records paragraph broken into a list and short paragraphs.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): section 3 Complaint Intake duty aligned with section 4; QA Manager entry added; section 4.2 first bullet given its actor; section 4.3 investigation bullet cites SOP-QA-010 and SOP-QA-012; section 4.5 soft bullets merged.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-013.md",
    "number": "SOP-QA-013",
@@ -186,10 +186,10 @@
    "status": "Effective",
    "title": "Complaint Handling",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 4.3 step 4 effectiveness-check level definitions moved into a list under the step.",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): SOP-QA-013 and SOP-QA-006 cited at section 4.1 steps 1 and 7; recall-decision wording aligned in section 3; section 4.4 effectiveness steps merged; section 4.5 step 10 distinguishes internal closure from FDA termination; section 4.6 ownership named.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-014.md",
    "number": "SOP-QA-014",
@@ -197,10 +197,10 @@
    "status": "Effective",
    "title": "Product Recall",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Supplier Quality Auditor named in the section 4.3 audit steps; Warehouse named in the section 4.5 receipt steps.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): Quality Assurance sentences moved out of the Supplier Quality Auditor entry; QA Manager entry added; terminology aligned (drug substance, starting materials); the supplier-evaluation system defined from its parts; section 4.2 step 4 shortened to a pointer; section 4.4 steps merged; section 4.5 receipt steps differentiated.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-015.md",
    "number": "SOP-QA-015",
@@ -208,10 +208,10 @@
    "status": "Effective",
    "title": "Supplier Quality",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 4.2 Validation Master Plan gate moved to the head of the section; section 4.4 step 3 and section 4.5 step 5 split; section 4.8 step 4 reduced to the routing instruction.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): Process Owner named at section 4.2 steps 3-5; section 4.5 assess/report pair merged; the hybrid-approach sentence moved to section 4.6 step 1; section 4.7 step 9 actor named.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-016.md",
    "number": "SOP-QA-016",
@@ -219,10 +219,10 @@
    "status": "Effective",
    "title": "Process Validation",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 4.2 PDE derivation split into one step per action; section 4.4 step 20 keeps only the report sentence (the gates live at section 4.1 step 6 and section 4.4 step 14).",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): section 4.4 steps 2-4 combined, naming the Validation Engineer as frequency owner; section 4.5 steps 20-21 merged.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-017.md",
    "number": "SOP-QA-017",
@@ -230,10 +230,10 @@
    "status": "Effective",
    "title": "Cleaning Validation",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): System Owner duties broken into sub-bullets; section 4.4 classification decision split from the controls list; the FDA-certification sub-bullet split in two.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): section 3 System Administrator entry shortened to point at section 4.4; the closing paragraph labeled as a note; assess/report pairs merged in sections 4.3 and 4.6.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-018.md",
    "number": "SOP-QA-018",
@@ -241,21 +241,21 @@
    "status": "Effective",
    "title": "Computer System Validation and Data Integrity",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Adopted Nov 20, 2026: Procedure Machine Genesis draft resolved to Fictitious Labs specifics (AI tool register in FL-EDMS, QA approval of each tool for its intended use, no autonomous GMP decisions, reviewer qualified on the underlying task, source traceability for AI-assisted records, annual and trigger-based review). Coverage note: the run's FDA draft AI guidance, NIST AI Risk Management Framework, and Good Machine Learning Practice sources could not be fetched, so the draft rested on ICH Q9(R1) and ICH Q10; no reliance on the unfetched sources is claimed. Discussion Draft appendix removed. Editorial remediation 2026-11-21: steps split to one action per step; role terms clarified (QA/QC). Superseded Dec 1, 2026 by the jurisdictional split of AI governance: replaced by SOP-QA-019 v2.0 (United States) and SOP-QA-051 v1.0 (European Union), which carry the same core controls under the two regulatory frames.",
-   "effective_date": "2026-03-02",
+   "change_note": "Revision 2.2, Dec 3, 2026 (library cold-read pass, observation round): QA Manager section 3 entry added (high residual-risk acceptance); use log added to the System Owner entry; SOP-QA-018 cited at section 4.4 step 6 for the register and use log.",
+   "effective_date": "2026-12-03",
    "file": "docs/sop-qa-019-v1.0.md",
    "number": "SOP-QA-019",
    "owner": "Quality Assurance",
    "status": "Superseded",
    "title": "AI Use",
    "type": "SOP",
-   "version": "1.0"
+   "version": "2.2"
   },
   {
-   "change_note": "Revision 2.1, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 4.1 step 1 selection criteria split into sub-bullets; the section 2 jurisdictional qualifier moved ahead of the function list.",
+   "change_note": "Revision 2.2, Dec 3, 2026 (library cold-read pass, observation round): QA Manager section 3 entry added (high residual-risk acceptance); use log added to the System Owner entry; SOP-QA-018 cited at section 4.4 step 6 for the register and use log.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-019.md",
    "number": "SOP-QA-019",
@@ -263,10 +263,10 @@
    "status": "Effective",
    "title": "Use of Artificial Intelligence Tools in Regulated Activities (United States)",
    "type": "SOP",
-   "version": "2.1"
+   "version": "2.2"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 4.2 step 7 split into assessment, deviation-routing, and return-to-use steps; section 4.4 five qualification stages promoted to subsections 4.4.1-4.4.5.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): section 4.4 steps 12-13 merged.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-020.md",
    "number": "SOP-QA-020",
@@ -274,10 +274,10 @@
    "status": "Effective",
    "title": "Calibration and Preventive Maintenance",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 4.3 step 3 split so the escalation criterion stands as its own step.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): section 4.1 step 7 clarified as report-completion tracking; section 4.4 step 10 names Quality Assurance as escalator; SOP-QA-016 dropped from References.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-021.md",
    "number": "SOP-QA-021",
@@ -285,10 +285,10 @@
    "status": "Effective",
    "title": "Annual Product Quality Review",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 4.5 do-not-return rule given its own step and the cut-label selection moved into its own step; section 4.7 step 2 split into the contents list and the checker-identity rule.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): the batch-packaging-record checklist named at first mention in section 4.4; Label Reviewer named at section 4.5 step 11; dangling clause deleted from section 4.6 step 15; section 4.7 step 8 points at section 4.6 for the discrepancy decision.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-022.md",
    "number": "SOP-QA-022",
@@ -296,10 +296,10 @@
    "status": "Effective",
    "title": "Labeling and Packaging Control",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 4.3 step 13 split; the scope sentence dropped from section 4.5 step 6.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): UK spellings normalized; section 4.4 step 3 names the second-person verifier; Warehouse Operator section 3 entry added.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-023.md",
    "number": "SOP-QA-023",
@@ -307,10 +307,10 @@
    "status": "Effective",
    "title": "Warehouse and Distribution Control",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Critical-set-limits definition moved ahead of the alarm steps in section 4.2; section 4.7 growth-promotion step split and successful resolution defined before the APS-failure sequence.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): microbiologist role given one name (Microbiologist, QC Microbiology); QA entry gains the QA Manager's APS-failure duties; section 4.3 operator maximum stated once; the personnel step given distinct content; section 4.6 step 10 states the SOP-QC-001 precedence rule.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-024.md",
    "number": "SOP-QA-024",
@@ -318,10 +318,10 @@
    "status": "Effective",
    "title": "Aseptic Processing and Media Fills",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 4.2 step 1 decision content split out; step 3 virus pathways broken into lettered sub-parts; section 4.5 step 4 three precision criteria split into one step each.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): section 4.5 step 3 keeps only the 1 log10 condition (the calculation rule lives in step 2); section 4.6 review triggers and the 3-year schedule stated in one step; the continuous-manufacturing exclusion moved to section 2.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-025.md",
    "number": "SOP-QA-025",
@@ -329,10 +329,10 @@
    "status": "Effective",
    "title": "Viral Clearance",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 4.6 step 3 split so the facilities/utilities load rule stands as its own step.",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): section 4.6 step 10: the post-PQ authorization is release to use.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-026.md",
    "number": "SOP-QA-026",
@@ -340,10 +340,10 @@
    "status": "Effective",
    "title": "Equipment, Facilities, Utilities, and Systems Qualification",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Quality Assurance named in section 4.3 steps 2-4.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): Manufacturing Supervisor's section 3 duty and section 4.5 steps reworded to the completed batch record and the Supervisor named; section 4.1 step 2 scoped to the bulk presentation.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-027.md",
    "number": "SOP-QA-027",
@@ -351,10 +351,10 @@
    "status": "Effective",
    "title": "Batch Record Content and Control",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 4.1 step 2 dangling referent spelled out (where no numbered test method exists).",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): Process Owner named in section 4.1 (data provision at step 4; achievability confirmation added as a step).",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-028.md",
    "number": "SOP-QA-028",
@@ -362,10 +362,10 @@
    "status": "Effective",
    "title": "Specification Management",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
-   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, improvement round 2): A responsibilities statement added to section 2 (Manufacturing maintains the strategy, Quality Assurance approves it and reviews it at least annually, per SOP-QA-024).",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): section 3.3 graded-area cleaning routed to SOP-QA-034; section 3.4 filter-integrity summary aligned with the conditional pre-use test rule of SOP-QA-024 and SOP-QA-041.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-029.md",
    "number": "SOP-QA-029",
@@ -373,10 +373,10 @@
    "status": "Effective",
    "title": "Contamination Control Strategy",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Device/trap step pairs combined in section 4.1; section 4.3 area list stated in one step.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): warehouse sanitation schedule kept under this procedure (SOP-QA-023 routing deleted); the pest-exclusion non-action step moved to section 2 as a scope note; section 3 role format aligned to the house bulleted list.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-030.md",
    "number": "SOP-QA-030",
@@ -384,10 +384,10 @@
    "status": "Effective",
    "title": "Pest Control and Facility Sanitation",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 4.1 three BSL-1 handling steps combined; section 4.3 escalation steps paired by trigger.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): section 3 role format aligned to the house bulleted list; QA Manager escalated-spill disposition approval added as a section 4.3 step; biological-indicator testing performer named at section 4.2 step 17.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-031.md",
    "number": "SOP-QA-031",
@@ -395,10 +395,10 @@
    "status": "Effective",
    "title": "Biosafety, Biohazard Waste, and Spill Response",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 2 duplicated sterilizing-filter exclusion and restated SOP-QA-024 requirements removed.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): circular QA Manager escalation bullet deleted; section 4.4 step 6 routes the impact assessment to the QA Manager for review; assembly identification pointed at the batch record.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-032.md",
    "number": "SOP-QA-032",
@@ -406,10 +406,10 @@
    "status": "Effective",
    "title": "Single-Use Systems and Extractables/Leachables",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 4.2 document-preparation step moved to section 4.1 preparation.",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): section 5 numbering authority corrected to the QA Manager; front/back room personnel noted as assignments in section 3; Document Control return step added at section 4.4; section 4.3 step 2 reworded as the formal record of the section 4.2 log.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-033.md",
    "number": "SOP-QA-033",
@@ -417,10 +417,10 @@
    "status": "Effective",
    "title": "Regulatory Inspection Management",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 1 names SOP-QA-024 as the document describing the cleaning and disinfection program; section 4.2 disinfection frequencies moved into the preamble so the steps start at cleaning.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): duplicate residue stop deleted from section 4.4 (governed in section 4.2); cleaning concerns routed to the Microbiology Supervisor; the environmental-monitoring pointer moved out of the operator sequence as a note; Microbiology Supervisor sporicidal-schedule review step added.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-034.md",
    "number": "SOP-QA-034",
@@ -428,21 +428,21 @@
    "status": "Effective",
    "title": "Routine Facility Cleaning, Sanitization, and Sporicidal Rotation",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Revision 1.1, Dec 2, 2026 (library cold-read pass, tranche 2): for an excursion beyond the stability budget, section 4.3 now has Quality Assurance decide the disposition and the QA Manager approve it before the consignee is notified.",
-   "effective_date": "2026-12-02",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): consignee named as the actor for the receipt steps in section 4.2; section 4.4 step 2 qualified to excursions; QA Manager completeness review added to section 4.4; stray 21 CFR 211.204 citation dropped.",
+   "effective_date": "2026-12-03",
    "file": "docs/sop-qa-035.md",
    "number": "SOP-QA-035",
    "owner": "Quality Assurance",
    "status": "Effective",
    "title": "Cold Chain Management and Temperature Excursion Evaluation",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
-   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, improvement round 2): Missing comma restored in the section 4.1 step 5 SOP-QA-010 citation.",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): protocol preparation assigned to the Manufacturing Supervisor (section 3 and section 4.2 step 9); actors named at section 4.2 steps 1, 7, 8; salvage status step under SOP-QA-006 added to section 4.4; the two destruction steps name their populations.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-036.md",
    "number": "SOP-QA-036",
@@ -450,10 +450,10 @@
    "status": "Effective",
    "title": "Reprocessing, Reworking, and Returned Goods",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
-   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 4.2 steps 2-3 merged.",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): section 5 Contributors corrected to Function heads; Document Control's reporting line stated once in section 3; function-head participation noted in section 2.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-037.md",
    "number": "SOP-QA-037",
@@ -461,10 +461,10 @@
    "status": "Effective",
    "title": "Site Master File and Quality Manual Maintenance",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
-   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 4.1 step 7 split into its two duties; section 4.2 tautological step deleted.",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): Regulatory Affairs removed from the section 2 function list; SOP-QA-001 cited at section 4.2 step 4; section 4.3 scoped to Quality Assurance delegations.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-038.md",
    "number": "SOP-QA-038",
@@ -472,10 +472,10 @@
    "status": "Effective",
    "title": "Signature Log, Authorized Signatories, and Delegation of Authority",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 4.3 retest-period notes folded into a single note under step 5; section 4.4 duplicated retest-date assignment merged, naming Quality Control.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): lot-number uniqueness check added to section 4.1; past-retest-date segregation step added to section 4.4.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-039.md",
    "number": "SOP-QA-039",
@@ -483,21 +483,21 @@
    "status": "Effective",
    "title": "Batch and Lot Numbering and Expiration Dating",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Revision 1.1, Dec 2, 2026 (library cold-read pass, tranche 2): filing-impact assessment ownership aligned to SOP-QA-004 section 4.3 (Quality Assurance assesses, Regulatory Affairs provides input); the section 4.1 risk assessment now precedes transfer protocol approval; QA Manager review steps added at sections 4.2 and 4.4.",
-   "effective_date": "2026-12-02",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): definitional step deleted from section 4.1; section 4.4 step 5 gate reworded to an affirmative, recorded comparability conclusion.",
+   "effective_date": "2026-12-03",
    "file": "docs/sop-qa-040.md",
    "number": "SOP-QA-040",
    "owner": "Quality Assurance",
    "status": "Effective",
    "title": "Process and Product Technology Transfer and Comparability",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
-   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 2 compressed to the scope statement plus one pointer sentence; the four facts restated in the section 4 preamble removed (the steps carry them); the duplicated hold paragraph after section 4.3 step 10 deleted.",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): Quality Control removed from the section 2 function list; Quality Assurance named at section 4.3 steps 8-9.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-041.md",
    "number": "SOP-QA-041",
@@ -505,7 +505,7 @@
    "status": "Effective",
    "title": "Sterilizing-Grade Filter Integrity Testing",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
    "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 4.3 step 4 points back to section 4.1 for first-use column performance; section 4.4 duplicate lifecycle-record steps merged.",
@@ -519,7 +519,7 @@
    "version": "1.2"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 4.3 note/record steps merged and the response step reworded to name both responders; section 4.4 HEPA steps deleted (filter return is governed by section 4.1 step 15).",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): QA Manager return-to-service approval step added where Quality Assurance escalates (section 4.4); airflow visualization records marked as generated and held under SOP-QA-026.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-043.md",
    "number": "SOP-QA-043",
@@ -527,7 +527,7 @@
    "status": "Effective",
    "title": "HVAC, HEPA Integrity, and Differential Pressure Excursion Response",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
    "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 2 duplicated exclusion and purpose restatement removed; Manufacturing Supervisor section 3 bullets collapsed to two; duplicated storage steps deleted from section 4.1; duplicated concurrence step deleted from section 4.3.",
@@ -541,7 +541,7 @@
    "version": "1.2"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 4.3 laboratory-audit-trail note moved to section 2 as a scope exclusion citing SOP-QA-018.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): section 3 bullet restating SOP-QA-018's criticality approval dropped; SOP-QA-018 cited at section 4.4 step 2; section 4.2 actors named in the section opening; dangling closed-system appositive deleted from section 4.3 step 1.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-045.md",
    "number": "SOP-QA-045",
@@ -549,21 +549,21 @@
    "status": "Effective",
    "title": "User Access Administration, Audit Trail Review, and Backup/Restore Verification",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Added Nov 24, 2026 to close a gap identified in library review: no procedure tracked pharmacopeial revisions or assessed their impact on the site's methods, specifications, and procedures. Written directly (not Procedure Machine-drafted), under the same disclosed approach as SOP-QA-027; rests on the public USP compendial notices, revision bulletins, and Pharmacopeial Forum proposals, with USP text never reproduced.",
-   "effective_date": "2026-03-02",
+   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, observation round): assessment basis rule moved from section 4.1 to section 4.3, addressed to the assessor; SPEC-101 folded into section 4.1 step 7 as an in-particular clause; Study Director bullet tail reworded.",
+   "effective_date": "2026-12-03",
    "file": "docs/sop-qa-046.md",
    "number": "SOP-QA-046",
    "owner": "Quality Assurance",
    "status": "Effective",
    "title": "Compendial Surveillance",
    "type": "SOP",
-   "version": "1.0"
+   "version": "1.1"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 4 steps restating SOP-QA-001 correction and N/A rules deleted; the step 3 pointer carries them.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): Records section added (downtime forms, paper originals, and the reconciliation retained under SOP-QA-001); References heading numbered.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-047.md",
    "number": "SOP-QA-047",
@@ -571,10 +571,10 @@
    "status": "Effective",
    "title": "Electronic System Downtime and Paper Backup",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, improvement round 2): Unwitnessed-work prohibition stated once (section 2); initials restatement deleted (section 3); record-routing steps moved to their own section 4; the two stop steps merged (section 5).",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): verifier defined in section 1; section 3 routing step cites SOP-QA-006 alone.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-048.md",
    "number": "SOP-QA-048",
@@ -582,10 +582,10 @@
    "status": "Effective",
    "title": "Second-Person Verification Rules",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
-   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, improvement round 2): Badging steps merged; the USB rule moved to a conduct note and the bare SOP-QA-018 pointer deleted; the SOP-QA-020 citation moved to the Equipment Owner first mention; the annotation steps combined, naming the Equipment Owner.",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): unescorted-person steps extended to visitors or contractors.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-049.md",
    "number": "SOP-QA-049",
@@ -593,10 +593,10 @@
    "status": "Effective",
    "title": "Visitor/Contractor Escort and Clock Change Adjustment",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
-   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 4.2 step 3 replaced with a pointer to SOP-QA-001.",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): section 4.3 step 3 gains the unavailable-maker correction path under SOP-QA-001; SOP-QA-018 and SOP-QA-027 added to References.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-050.md",
    "number": "SOP-QA-050",
@@ -604,10 +604,10 @@
    "status": "Effective",
    "title": "Bound Logbook Issuance, Use, and Review",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
-   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 4.1 step 1 selection criteria split into sub-bullets; the section 2 jurisdictional qualifier moved ahead of the function list.",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): QA Manager section 3 entry added (high residual-risk acceptance).",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-051.md",
    "number": "SOP-QA-051",
@@ -615,10 +615,10 @@
    "status": "Effective",
    "title": "Use of Artificial Intelligence Tools in Regulated Activities (European Union)",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 3 duties split into sub-bullets; section 4.1 step 10 split into the approval step and the no-approved-level step.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): alarm rule stated once in section 4.2; section 3 aligned with section 4.2 step 9 (with Quality Assurance); the two annual reviews cross-pointed; section 4.4 step 11 actor named and sentence completed.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qc-001.md",
    "number": "SOP-QC-001",
@@ -626,7 +626,7 @@
    "status": "Effective",
    "title": "Environmental Monitoring",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
    "change_note": "Adopted Nov 20, 2026: Procedure Machine Genesis draft resolved to Fictitious Labs specifics (Stability Coordinator role, QA protocol approval in FL-EDMS before study work, FL-101 frozen long-term storage at -20 C +/- 5 C, chamber monitoring and excursion assessment, OOS handling under SOP-QA-012). The Genesis packet rested on ICH Q1A(R2) principles and Part 211; ICH Q5C, the biologics stability guideline, is not in the machine's source library, so no reliance on it is claimed. Discussion Draft appendix removed. Editorial remediation 2026-11-21: steps split to one action per step; role terms clarified (QA/QC).",
@@ -651,7 +651,7 @@
    "version": "2.1"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): The combined assay/impurity linearity requirement moved out of the section 4.3 examples list into a numbered step.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): Study Director scaffolding phrase removed from section 3; SOP-QC-002 anchored at section 4.2 step 7 (stability samples).",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qc-003.md",
    "number": "SOP-QC-003",
@@ -659,10 +659,10 @@
    "status": "Effective",
    "title": "Analytical Procedure Validation",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Inventory trigger given its own step in section 4.1; the 1 percent rounding sentence moved into section 4.4 step 4; steps 7-8 merged so the approval gate completes the sentence.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): section 4.5 step 1 points to section 4.2 for storage conditions; the 24-month viability cycle surfaced as its own step in section 4.5; uninvoked SOP-QA-025 dropped from References.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qc-004.md",
    "number": "SOP-QC-004",
@@ -670,7 +670,7 @@
    "status": "Effective",
    "title": "Cell Bank Management",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
    "change_note": "Revision 1.1, Dec 2, 2026 (library cold-read pass, tranche 2): retention-period retest-date attribution corrected to SOP-QC-016, Stability Program, and SOP-QC-016 added to References.",
@@ -684,18 +684,18 @@
    "version": "1.1"
   },
   {
-   "change_note": "Added Nov 23, 2026 to close a gap identified in library review: reference standards and general laboratory controls \u2014 sample handling, reagent preparation, and laboratory records \u2014 were governed nowhere. Written directly (not Procedure Machine-drafted), under the same disclosed approach as SOP-QA-027; rests on 21 CFR 211.160, 211.165, and 211.194.",
-   "effective_date": "2026-03-02",
+   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, observation round): working-standard qualification report submission added to section 4.1.",
+   "effective_date": "2026-12-03",
    "file": "docs/sop-qc-006.md",
    "number": "SOP-QC-006",
    "owner": "Quality Control",
    "status": "Effective",
    "title": "Reference Standards and Laboratory Controls",
    "type": "SOP",
-   "version": "1.0"
+   "version": "1.1"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): The record/confirm step pairs in sections 4.1 and 4.4 merged.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): section 4.1 steps reordered (prepare the protocol before recording criteria in it); discrepancy/OOS referrals kept in section 4.3, with section 4.2 pointing to it.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qc-007.md",
    "number": "SOP-QC-007",
@@ -703,10 +703,10 @@
    "status": "Effective",
    "title": "Analytical Method Transfer and Compendial Verification",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 4.4 step 6 deleted (a product fact restated as a step).",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): section 4.2 rejection sequence reworked: Quality Assurance directs rejection before the Warehouse Supervisor changes the lot status.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qc-008.md",
    "number": "SOP-QC-008",
@@ -714,10 +714,10 @@
    "status": "Effective",
    "title": "Raw Material Sampling, Testing, and TSE/BSE Control",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Compendial-limit note steps folded into the comparison steps as parentheticals.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): section 4.3 step 6 aligned with section 3 (Quality Assurance assesses the excursion); Equipment Owner notification steps added (sections 4.1 and 4.2); QA Manager review of excursion assessments added to section 4.3.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qc-009.md",
    "number": "SOP-QC-009",
@@ -725,21 +725,21 @@
    "status": "Effective",
    "title": "Pharmaceutical Water and Clean Steam Operations",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Revision 1.1, Dec 2, 2026 (library cold-read pass, tranche 2): section 4.2 step 8 no longer hard-codes the bioburden action limit and points to the level table; section 4.5 step 3 states the certificate-review criteria in place of the pointer to SOP-QC-008, which contains no certificate review.",
-   "effective_date": "2026-12-02",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): joint product-impact decision stated once (Quality Control entry); section 4.1 lead-in names QC Microbiology as the collecting party.",
+   "effective_date": "2026-12-03",
    "file": "docs/sop-qc-010.md",
    "number": "SOP-QC-010",
    "owner": "Quality Control",
    "status": "Effective",
    "title": "Compressed Gases and Clean Utilities Monitoring",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
-   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, improvement round 2): Designated-panel step reduced to its SOP-QC-001 pointer; the two Note-that steps unnumbered as notes.",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): expiry rule stated once in section 4.1; hold rule stated once (section 4.1 step 11).",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qc-011.md",
    "number": "SOP-QC-011",
@@ -747,10 +747,10 @@
    "status": "Effective",
    "title": "Microbiological Media Preparation, Growth Promotion Testing, and Laboratory Autoclaves",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
-   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, improvement round 2): Certificate review assigned to the Laboratory Supervisor in section 3, and section 4.3 steps 4-5 aligned.",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): section 4.2 cover/protect steps reduced to a pointer to the section 4.4 storage rule.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qc-012.md",
    "number": "SOP-QC-012",
@@ -758,10 +758,10 @@
    "status": "Effective",
    "title": "Glassware Washing, Depyrogenation, and Endotoxin-Free Consumables",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Storage-location notes moved from the response sequence to section 1; the notify-and-assess pair stated once, in section 3, with section 4 pointing to it.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): stability-chamber temperature check stated in section 3 (limits under SOP-QC-002).",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qc-013.md",
    "number": "SOP-QC-013",
@@ -769,10 +769,10 @@
    "status": "Effective",
    "title": "Freezer Alarm and Power Outage Response",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Duplicate out-of-service steps merged; the balance-identity record moved up with the check records; the cabinet disinfection pairs merged.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): Responsibilities section added (Analyst performs the daily checks; Laboratory Supervisor reviews the check records); sections renumbered; pipette interval source named (as set under SOP-QA-020).",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qc-014.md",
    "number": "SOP-QC-014",
@@ -780,18 +780,18 @@
    "status": "Effective",
    "title": "Bench Instrument Operation and Daily Checks",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Added Nov 24, 2026: sample accessioning, the 3-cycle freeze-thaw limit for FL-101 aliquots, and the weekly expired reagent purge under SOP-QC-006. Written directly (not Procedure Machine-drafted), under the same disclosed approach as SOP-QA-027.",
-   "effective_date": "2026-03-02",
+   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, observation round): Responsibilities section added; sections renumbered; duplicate freeze-thaw statement deleted.",
+   "effective_date": "2026-12-03",
    "file": "docs/sop-qc-015.md",
    "number": "SOP-QC-015",
    "owner": "Quality Control",
    "status": "Effective",
    "title": "QC Sample Accessioning, Thaw-Cycle Limits, and Expired Reagent Purge",
    "type": "SOP",
-   "version": "1.0"
+   "version": "1.1"
   },
   {
    "change_note": "Added Dec 2, 2026: the governance half of SOP-QC-002 v1.0, issued as its own SOP when the stability program was split into governance (this SOP) and execution (SOP-QC-002 v2.0) on the adoption of the consolidated ICH Q1 (Step 4, November 17, 2026). Carries protocol design and approval, design standards (storage conditions, testing intervals, batch selection), reduced designs (bracketing and matrixing), supportive studies, evaluation and establishment of retest periods, shelf lives, and storage statements, and the commitment and ongoing program, rebased from ICH Q1A(R2) principles to ICH Q1. Fictitious Labs adopts ICH Q1 ahead of FDA implementation; 21 CFR 211.166 is unchanged. Revision 1.1, Dec 2, 2026 (cold read of the issued SOP): the Analyst responsibility moved to SOP-QC-002, where the testing it describes is performed; the Quality Assurance responsibilities are set out as separate duties; the significant-change step now names the review of results trended under SOP-QC-002; the stress-testing step is set out in sub-parts; the water-loss threshold paragraph and a humidity cross-reference were corrected. No requirement changed.",
@@ -805,7 +805,7 @@
    "version": "1.1"
   },
   {
-   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 3 Regulatory Affairs duties split into sub-bullets; the ICSR field set and the periodic and distribution report contents reformatted as lists; subject-less steps named to Regulatory Affairs; the biological-product-deviation criteria listed and the 45-day clock given its own step.",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): divided-manufacturing forwarding rule stated once, in section 4.3; the bare CBER step deleted from section 4.2; monthly QA Manager status report given a step in section 4.3; uninvoked SOP-QA-014 dropped from References.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-ra-001.md",
    "number": "SOP-RA-001",
@@ -813,10 +813,10 @@
    "status": "Effective",
    "title": "Adverse Event Intake and Reporting",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 2 duplicated exclusion merged into one sentence; section 4.1 steps 5-6 merged.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): calendar ownership clarified in section 3 (entries here; the calendar under SOP-RA-001); company-fact sentences deleted from the section 4 preamble.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-ra-002.md",
    "number": "SOP-RA-002",
@@ -824,40 +824,40 @@
    "status": "Effective",
    "title": "Biological Product Deviation Reporting",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Added Nov 22, 2026: the approved FL-101 drug substance specification was referenced throughout the library (named as the criteria document by SOP-QA-006 and SOP-QA-012) but existed nowhere as a document. Authored directly against the consistency ledger: the concentration criterion is 9.0-11.0 mg/mL as in TM-QC-101 v3.0; the test set matches the review coverage of SOP-QA-006 section 4.3 (identity, purity, concentration, endotoxin, bioburden); storage at -20 C +/- 5 C per SOP-QC-002; the retest period is deliberately not fixed here, being assigned under SOP-QC-002. Superseded by v2.0 on 2026-11-25: the Procedure column now cites TM-QC-102 through TM-QC-107 in place of the validated-procedure references; no acceptance criterion changed.",
-   "effective_date": "2026-03-02",
+   "change_note": "Revision 2.2, Dec 3, 2026 (library cold-read pass, observation round): unanchored SOP-QC-003 dropped from References; bioburden timing stated once (section 3).",
+   "effective_date": "2026-12-03",
    "file": "docs/spec-101-v1.0.md",
    "number": "SPEC-101",
    "owner": "Quality Control",
    "status": "Superseded",
    "title": "FL-101 Drug Substance Specification",
    "type": "Specification",
-   "version": "1.0"
+   "version": "2.2"
   },
   {
-   "change_note": "Revision 2.1, Dec 2, 2026 (library cold-read pass, tranche 2): retest-period assignment repointed from SOP-QC-002 to SOP-QC-016, Stability Program, in section 1 and References.",
-   "effective_date": "2026-12-02",
+   "change_note": "Revision 2.2, Dec 3, 2026 (library cold-read pass, observation round): unanchored SOP-QC-003 dropped from References; bioburden timing stated once (section 3).",
+   "effective_date": "2026-12-03",
    "file": "docs/spec-101-v2.0.md",
    "number": "SPEC-101",
    "owner": "Quality Assurance",
    "status": "Effective",
    "title": "FL-101 Drug Substance Specification",
    "type": "Specification",
-   "version": "2.1"
+   "version": "2.2"
   },
   {
-   "change_note": "Revision 1.1, Dec 2, 2026 (library cold-read pass, tranche 2): section 3 step 2 corrected to identity verification, matching the certificate-verification procedure of section 2.",
-   "effective_date": "2026-12-02",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): osmolality reliance on supplier instructions recorded as deliberate in section 2.",
+   "effective_date": "2026-12-03",
    "file": "docs/spec-110-v1.0.md",
    "number": "SPEC-110",
    "owner": "Quality Assurance",
    "status": "Effective",
    "title": "CHO Basal Culture Medium",
    "type": "Specification",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
    "change_note": "Revision 1.1, Dec 2, 2026 (library cold-read pass, tranche 2): section 3 step 2 corrected to identity verification; the particle-size criterion now states the qualified grade mean particle-size range (75 to 95 um) instead of deferring to the certificate it checks.",
@@ -882,48 +882,48 @@
    "version": "1.1"
   },
   {
-   "change_note": "Added Dec 2, 2026: FRM-MF-101 fills FL-101 drug substance into 500 mL bulk containers for frozen storage, but no specification existed for the container. Authored directly against the consistency ledger: capacity and storage temperature from FRM-MF-101 and SPEC-101; extractables control routed to the supplier data package held under SOP-QA-032. Written directly (not Procedure Machine-drafted), under the same disclosed approach as SOP-QA-027.",
-   "effective_date": "2026-12-02",
+   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, observation round): uncited SPEC-101 dropped from References.",
+   "effective_date": "2026-12-03",
    "file": "docs/spec-113-v1.0.md",
    "number": "SPEC-113",
    "owner": "Quality Assurance",
    "status": "Effective",
    "title": "Single-Use Bulk Container, 500 mL",
    "type": "Specification",
-   "version": "1.0"
+   "version": "1.1"
   },
   {
-   "change_note": "Dilution changed from 1:5 to 1:10. Superseded by v3.0 on 2026-09-14. Editorial remediation 2026-11-21: steps split to one action per step; role terms clarified (QA/QC). Renumbered 2.1 \u2192 3.0 on 2026-11-21 under the whole-revision convention (effective revisions are whole numbers; draft revisions are decimals).",
-   "effective_date": "2025-11-03",
+   "change_note": "Revision 3.2, Dec 3, 2026 (library cold-read pass, observation round): record name unified to the worksheet (FRM-QC-101) at section 5.7; SOP-QC-003 added to References.",
+   "effective_date": "2026-12-03",
    "file": "docs/tm-qc-101-v2.0.md",
    "number": "TM-QC-101",
    "owner": "Quality Control",
    "status": "Superseded",
    "title": "Protein Concentration by UV Absorbance (A280), FL-101 Drug Substance",
    "type": "Test Method",
-   "version": "2.0"
+   "version": "3.2"
   },
   {
-   "change_note": "Revision 3.1, Dec 2, 2026 (library cold-read pass, tranche 2): section 4 restated as system suitability (replicate agreement); the calculation is stated at section 6; the product acceptance criterion is removed from the method - acceptance of the reported result is per SPEC-101, now cited in References.",
-   "effective_date": "2026-12-02",
+   "change_note": "Revision 3.2, Dec 3, 2026 (library cold-read pass, observation round): record name unified to the worksheet (FRM-QC-101) at section 5.7; SOP-QC-003 added to References.",
+   "effective_date": "2026-12-03",
    "file": "docs/tm-qc-101-v3.0.md",
    "number": "TM-QC-101",
    "owner": "Quality Control",
    "status": "Effective",
    "title": "Protein Concentration by UV Absorbance (A280), FL-101 Drug Substance",
    "type": "Test Method",
-   "version": "3.1"
+   "version": "3.2"
   },
   {
-   "change_note": "Added Nov 25, 2026: the identity procedure SPEC-101 v2.0 cites for FL-101 - tryptic peptide mapping against the FL-101 reference standard, validated under SOP-QC-003. The method states system suitability only; acceptance is per SPEC-101. Written directly (not Procedure Machine-drafted), under the same disclosed approach as SOP-QA-027.",
-   "effective_date": "2026-03-02",
+   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, observation round): peak match window cited at section 5.9; the blank digest noted as run for the record in section 6.",
+   "effective_date": "2026-12-03",
    "file": "docs/tm-qc-102.md",
    "number": "TM-QC-102",
    "owner": "Quality Control",
    "status": "Effective",
    "title": "Identity by Peptide Mapping, FL-101 Drug Substance",
    "type": "Test Method",
-   "version": "1.0"
+   "version": "1.1"
   },
   {
    "change_note": "Added Nov 25, 2026: the size-exclusion chromatography purity procedure SPEC-101 v2.0 cites for FL-101, validated under SOP-QC-003. The method states system suitability only; acceptance is per SPEC-101. Written directly (not Procedure Machine-drafted), under the same disclosed approach as SOP-QA-027.",
@@ -959,26 +959,26 @@
    "version": "1.1"
   },
   {
-   "change_note": "Added Nov 25, 2026: the bioburden procedure SPEC-101 v2.0 cites for FL-101 - membrane filtration per USP <61>, media growth promotion under SOP-QC-011, verified under SOP-QC-007. The method states system suitability only; acceptance is per SPEC-101. Written directly (not Procedure Machine-drafted), under the same disclosed approach as SOP-QA-027.",
-   "effective_date": "2026-03-02",
+   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, observation round): section 3 media-quality row reduced to a pointer to section 4.",
+   "effective_date": "2026-12-03",
    "file": "docs/tm-qc-106.md",
    "number": "TM-QC-106",
    "owner": "Quality Control",
    "status": "Effective",
    "title": "Bioburden Test, FL-101 Drug Substance",
    "type": "Test Method",
-   "version": "1.0"
+   "version": "1.1"
   },
   {
-   "change_note": "Added Nov 25, 2026: the pH measurement procedure SPEC-101 v2.0 cites for FL-101 - potentiometric measurement per USP <791>, daily meter calibration under SOP-QC-014. The method states system suitability only; acceptance is per SPEC-101. Written directly (not Procedure Machine-drafted), under the same disclosed approach as SOP-QA-027.",
-   "effective_date": "2026-03-02",
+   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, observation round): section 6 reworded so exact transcription of the display governs; probe corrected to electrode at section 5.9.",
+   "effective_date": "2026-12-03",
    "file": "docs/tm-qc-107.md",
    "number": "TM-QC-107",
    "owner": "Quality Control",
    "status": "Effective",
    "title": "pH Measurement, FL-101 Drug Substance",
    "type": "Test Method",
-   "version": "1.0"
+   "version": "1.1"
   },
   {
    "change_note": "Revision 1.1, Dec 2, 2026 (library cold-read pass, tranche 2): the label table retest-date source repointed from SOP-QC-002 to SOP-QC-016, Stability Program, and References updated.",
@@ -992,7 +992,7 @@
    "version": "1.1"
   },
   {
-   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, improvement round 2): Handoff and failure path stated once, in section 3, with section 2 pointing to it; the scope statements moved from section 3 to the Purpose.",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): the second person defined at the head of section 3 (a trained operator who did not perform the clearance).",
    "effective_date": "2026-12-03",
    "file": "docs/wi-mf-002.md",
    "number": "WI-MF-002",
@@ -1000,10 +1000,10 @@
    "status": "Effective",
    "title": "Line Clearance and Room/Equipment Turnaround",
    "type": "Work Instruction",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
-   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, improvement round 2): Duplicated hold-time statements deleted (one statement per section).",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): uninvoked SOP-QA-034 dropped from References; the hold-time asymmetry basis stated at both response points in section 4.",
    "effective_date": "2026-12-03",
    "file": "docs/wi-mf-003.md",
    "number": "WI-MF-003",
@@ -1011,10 +1011,10 @@
    "status": "Effective",
    "title": "Clean/Dirty Hold Time and Equipment Status Tagging",
    "type": "Work Instruction",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
-   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, improvement round 2): Section 2 governing-policy restatement and duplicate recording step deleted; the recording step remains in section 3.",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): content-free transfer step deleted from section 3; References heading numbered.",
    "effective_date": "2026-12-03",
    "file": "docs/wi-mf-004.md",
    "number": "WI-MF-004",
@@ -1022,10 +1022,10 @@
    "status": "Effective",
    "title": "Airlock Pass-Through and Material Transfer",
    "type": "Work Instruction",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 2): Reject-cage access rule stated once (Quality Assurance and the Warehouse Supervisor).",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): section 2 step 1 qualified as the initial status assignment on receipt; section 3 step 10 points back to section 2 for the red sticker; acting roles summarized in section 1; References heading numbered.",
    "effective_date": "2026-12-03",
    "file": "docs/wi-mf-005.md",
    "number": "WI-MF-005",
@@ -1033,7 +1033,7 @@
    "status": "Effective",
    "title": "Physical Quarantine, Reject Cage, and Status Stickers",
    "type": "Work Instruction",
-   "version": "1.2"
+   "version": "1.3"
   }
  ]
 }

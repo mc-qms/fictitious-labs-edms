@@ -1,6 +1,6 @@
 # SOP-QA-003 — Document Control
 
-**Fictitious Labs Inc.** · Version 3.2 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 3.3 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -46,7 +46,7 @@ For laboratory control specifications, standards, sampling plans, test procedure
 
 ### 4.2 Review documents
 
-The document owner selects reviewers from each function the document affects, together with Quality Assurance. Reviewers record their comments in FL-EDMS; the author and owner resolve each comment with the reviewer who raised it, and unresolved comments are escalated to the QA Manager. Review is complete when each reviewer records approval of the reviewed draft in FL-EDMS.
+The document owner selects reviewers from each function the document affects, together with Quality Assurance. Reviewers record their comments in FL-EDMS; the author and owner resolve each comment with the reviewer who raised it, and unresolved comments are escalated to the QA Manager. Review is complete when each reviewer records review sign-off for the reviewed draft in FL-EDMS.
 
 ### 4.3 Approve documents
 

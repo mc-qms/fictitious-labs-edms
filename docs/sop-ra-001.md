@@ -1,6 +1,6 @@
 # SOP-RA-001 — Adverse Event Intake and Reporting
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Regulatory Affairs
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Regulatory Affairs
 
 ## 1. Purpose
 
@@ -42,10 +42,8 @@ Complaint investigation, product recalls, and clinical trial safety reporting ar
 6. Regulatory Affairs monitors the designated scientific literature sources for FL-101 weekly.
 7. Before creating a case, Regulatory Affairs checks FL-EDMS for duplicates and for reports previously forwarded to the Company by FDA, matching on patient code, reporter, product, event, and dates.
 8. Complaint Handling personnel must hand off possible adverse experiences to Regulatory Affairs on the same business day they are identified.
-9. For a person who elects to send adverse experience reports to the final product applicant rather than to FDA, send each report by any appropriate means within 5 calendar days of that person's initial receipt.
-10. Keep a record containing a copy of each report, the date it was received, the date it was sent to the applicant, and the applicant's name and address.
-11. For each adverse experience, document at intake the reporter identity and contact information, the patient identification code, the suspect product and lot number where known, the event description, and the receipt date.
-12. Where any of the minimum information — an identifiable reporter, an identifiable patient, the suspect product, and an event description — is missing, Regulatory Affairs pursues it by documented follow-up under section 4.3.
+9. For each adverse experience, document at intake the reporter identity and contact information, the patient identification code, the suspect product and lot number where known, the event description, and the receipt date.
+10. Where any of the minimum information — an identifiable reporter, an identifiable patient, the suspect product, and an event description — is missing, Regulatory Affairs pursues it by documented follow-up under section 4.3.
 
 ### 4.2 Case assessment and reportability
 
@@ -69,9 +67,8 @@ Complaint investigation, product recalls, and clinical trial safety reporting ar
    - Involves distributed product.
 15. Report as soon as possible and no later than 45 calendar days after the Company, its agent, or another person acting under its control obtains information reasonably suggesting that a reportable event occurred.
 16. Use Form FDA-3486.
-17. FL-101 is a CBER-regulated product.
-18. Send the completed form to the CBER Document Control Center or submit it through CBER's electronic web-based application.
-19. Quality Assurance assesses possible deviations and documents the reporting decision, with Regulatory Affairs submitting the report.
+17. Send the completed form to the CBER Document Control Center or submit it through CBER's electronic web-based application.
+18. Quality Assurance assesses possible deviations and documents the reporting decision, with Regulatory Affairs submitting the report.
 
 ### 4.3 FDA adverse experience reports
 
@@ -105,6 +102,7 @@ Complaint investigation, product recalls, and clinical trial safety reporting ar
 16. Regulatory Affairs submits it as in step 4.
 17. If a person named on the product label as a manufacturer, packer, distributor, shared manufacturer, joint manufacturer, or other participant in divided manufacturing submits serious adverse experience reports to the applicant of the final product instead of to FDA, that person must send each report to the applicant within five calendar days of initial receipt.
 18. Retain a copy of each report, the date received, the date sent to the applicant, and the applicant's name and address.
+19. Regulatory Affairs reports reporting status to the QA Manager monthly.
 
 ### 4.4 Distribution reports
 
@@ -134,5 +132,4 @@ Maintain records of all adverse experiences known to the applicant, including ra
 - 21 CFR 600.81, Distribution reports.
 - SOP-QA-001, Good Documentation Practices.
 - SOP-QA-013, Complaint Handling.
-- SOP-QA-014, Product Recall.
 - SOP-QA-023, Warehouse and Distribution Control.

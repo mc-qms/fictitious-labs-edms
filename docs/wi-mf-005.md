@@ -1,14 +1,14 @@
 # WI-MF-005 — Physical Quarantine, Reject Cage, and Status Stickers
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Manufacturing
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Manufacturing
 
 ## 1. Purpose
 
-This instruction describes how to apply and change status stickers, how to use the reject cage, and how to resolve a disagreement between a sticker and the status in FL-EDMS. It sits under SOP-QA-023, Warehouse and Distribution Control, and batch status is controlled by Quality Assurance under SOP-QA-006, Batch Record Review and Product Release.
+This instruction describes how to apply and change status stickers, how to use the reject cage, and how to resolve a disagreement between a sticker and the status in FL-EDMS. It sits under SOP-QA-023, Warehouse and Distribution Control, and batch status is controlled by Quality Assurance under SOP-QA-006, Batch Record Review and Product Release. Warehouse applies and replaces stickers and operates the reject cage; Quality Assurance alone changes a status or releases material; the Warehouse Supervisor shares access to the reject cage.
 
 ## 2. Apply and change status stickers
 
-1. Assign the status Quarantine to a material on receipt, as Warehouse.
+1. Assign the initial status Quarantine to a material on receipt, as Warehouse.
 2. Apply a yellow sticker to an item with the status Quarantine.
 3. Apply an orange sticker to an item with the status Hold.
 4. Apply a green sticker to an item with the status Released.
@@ -40,7 +40,7 @@ This instruction describes how to apply and change status stickers, how to use t
 7. Hold returned materials and product in the designated segregated area.
 8. Keep the reject cage locked.
 9. Allow access to the reject cage only to Quality Assurance and the Warehouse Supervisor.
-10. Apply a red sticker to an item with the status Rejected before it is placed in the reject cage.
+10. Confirm the item carries the red Rejected sticker (section 2) before it is placed in the reject cage.
 11. Lock the reject cage after an item is placed in it.
 12. Lock the reject cage after an item is removed from it by Quality Assurance or the Warehouse Supervisor.
 
@@ -60,7 +60,7 @@ This instruction describes how to apply and change status stickers, how to use t
 1. Quality Assurance and the Manufacturing Supervisor approve this instruction and each revision of it.
 2. Make each revision through SOP-QA-004, Change Control.
 
-## References
+## 6. References
 
 - SOP-QA-001, Good Documentation Practices.
 - SOP-QA-004, Change Control.

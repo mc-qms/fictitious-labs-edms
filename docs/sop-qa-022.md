@@ -1,6 +1,6 @@
 # SOP-QA-022 — Labeling and Packaging Control
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Manufacturing
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Manufacturing
 
 ## 1. Purpose
 
@@ -89,9 +89,9 @@ Does not cover artwork design and regulatory approval of label content, which fo
 ### 4.4 Prepare the packaging line
 
 1. Before packaging begins, clear the work area, line, printing equipment, and other equipment of products, materials, and documents from previous operations that are not required for the current batch.
-2. Perform line clearance using the applicable checklist.
+2. Perform line clearance using the checklist in the batch packaging record.
 3. Document line clearance using the applicable checklist. Do not begin packaging until line clearance is complete and documented.
-4. Line clearance uses the checklist in the batch packaging record, performed by the Packaging Operator.
+4. Line clearance is performed by the Packaging Operator.
 5. Line clearance is verified and signed off by the Packaging Supervisor before packaging starts.
 6. Display the product name and batch number at each packaging station or line.
 7. Examine packaging and labeling materials for suitability and correctness before packaging starts.
@@ -109,7 +109,7 @@ Does not cover artwork design and regulatory approval of label content, which fo
 8. When electronic code readers, label counters, or similar devices are used, check that they operate correctly before use.
 9. Each device is challenged with known correct and incorrect samples before use.
 10. The result of each device challenge is recorded in the batch packaging record.
-11. During packaging, check the general appearance and completeness of packages, correct product and packaging materials, correctness of overprinting, and proper functioning of line monitors.
+11. During packaging, the Label Reviewer checks the general appearance and completeness of packages, correct product and packaging materials, correctness of overprinting, and proper functioning of line monitors.
 12. Record these in-process results in the batch packaging record.
 13. Do not return samples removed from the packaging line to the line.
 14. During finishing operations, examine packaged and labeled products to confirm that containers and packages in the lot have the correct label.
@@ -143,7 +143,7 @@ Does not cover artwork design and regulatory approval of label content, which fo
 12. Reconcile bulk product and printed packaging materials against the number of units produced.
 13. Investigate and satisfactorily account for significant or unusual discrepancies before product release. Printed labeling must be 100 percent accounted for; any unexplained count discrepancy is significant. Bulk and packaging material yields are reconciled against the limits in the Packaging Instructions.
 14. Quality Assurance decides whether a discrepancy is satisfactorily accounted for before release.
-15. Reconciliation results, discrepancies, investigations, and destruction records are recorded in the batch packaging record in FL-EDMS; no additional site-specific reconciliation requirements apply.
+15. Reconciliation results, discrepancies, investigations, and destruction records are recorded in the batch packaging record in FL-EDMS.
 
 ### 4.7 Complete and review the batch record
 
@@ -154,7 +154,7 @@ Does not cover artwork design and regulatory approval of label content, which fo
 5. Document and obtain signed authorization for deviations from the Packaging Instructions.
 6. Record the quantities and identities of printed packaging materials and bulk product issued, used, destroyed, or returned to stock, and the quantity of product obtained.
 7. Have the person responsible for packaging operations approve the completed batch packaging record. The Packaging Supervisor is the person responsible for packaging operations. The review sequence is operator completion, Label Reviewer check, Packaging Supervisor approval, then Quality Assurance review under SOP-QA-006; the record is held in FL-EDMS.
-8. Do not release a batch with an unresolved significant or unusual reconciliation discrepancy. The release decision is made by Quality Assurance under SOP-QA-006, Batch Record Review and Product Release.
+8. Do not release a batch while a significant or unusual reconciliation discrepancy remains unresolved under section 4.6. The release decision is made by Quality Assurance under SOP-QA-006, Batch Record Review and Product Release.
 
 ## 5. Records
 

@@ -1,6 +1,6 @@
 # SOP-QA-051 — Use of Artificial Intelligence Tools in Regulated Activities (European Union)
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -31,6 +31,9 @@ Before approval, each tool is classified by the criticality of its application: 
   - Oversee AI tool use under this procedure.
   - Approve each tool for its intended use before use.
   - Accept residual risk.
+
+- **Quality Assurance Manager**
+  - The role defined in SOP-QA-006, Batch Record Review and Product Release. Accept any residual risk rated high (section 4.2).
   - Review monitoring outcomes.
   - Decide escalations.
 

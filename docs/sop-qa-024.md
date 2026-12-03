@@ -1,6 +1,6 @@
 # SOP-QA-024 — Aseptic Processing and Media Fills
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Manufacturing
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Manufacturing
 
 ## 1. Purpose
 
@@ -25,7 +25,7 @@ Does not cover terminal sterilization processes, which are validated under SOP-Q
   - Ensure that operator numbers do not exceed the established maximum.
   - Ensure that deviations and monitoring results are escalated for assessment.
 
-- **Microbiologist**
+- **Microbiologist (QC Microbiology)**
   - Support contamination-control design, environmental monitoring, aseptic process simulation planning and evaluation, and microbiological investigations.
   - Assess and record the potential sterility impact of unplanned maintenance on equipment critical to product sterility.
 
@@ -34,6 +34,7 @@ Does not cover terminal sterilization processes, which are validated under SOP-Q
   - Review relevant excursions and investigations.
   - Assess whether changes may affect contamination control.
   - Approve equipment return to use after unplanned maintenance, on the Microbiologist's sterility-impact assessment.
+  - The QA Manager approves release of any batch affected by an aseptic process simulation failure and authorizes resumption of production after successful revalidation.
 
 ## 4. Procedure
 
@@ -81,23 +82,21 @@ Does not cover terminal sterilization processes, which are validated under SOP-Q
 ### 4.3 Personnel and aseptic practices
 
 1. Allow only the minimum number of personnel needed in cleanrooms.
-2. Establish the maximum operator number for each area.
-3. Document the maximum operator number for each area.
-4. Before permitting entry or planning an APS, use the applicable documented maximum. The maximum operator number for each area is set in the CCS. Consider these maxima during qualification and APS.
-5. Train personnel who enter cleanrooms according to their function and the criticality of the area. Training must cover microbiology, hygiene, cleanroom practices, contamination control, aseptic technique, and product protection.
-6. Gown-qualify personnel who enter cleanrooms according to their function and the criticality of the area.
-7. Assess personnel who enter cleanrooms according to their function and the criticality of the area.
-8. Assess gowning compliance and reassess it at least annually using visual and microbial assessment. A gowning assessment passes when the visual assessment is satisfactory and microbial results are within the approved levels for the grade under SOP-QC-001.
-9. Restrict unsupervised access to Grade A/B areas where aseptic operations occur to qualified personnel who have passed gowning assessment and participated in a successful APS. Do not admit unqualified personnel to Grade B or Grade A in operation except under written procedures for exceptional cases.
-10. Exceptional access is authorized and supervised by the Manufacturing Supervisor with Quality Assurance concurrence.
-11. The authorized person supervises the access and assesses its cleanliness impact.
-12. The access and assessment are recorded in FL-EDMS.
-13. Use written gowning and handwashing procedures.
-14. Check garments for cleanliness and integrity before and after gowning, and check integrity again on exit.
-15. For Grade A/B entry, use clean, sterilized, correctly sized protective garments, including eye coverings and masks.
-16. Disinfect gloves regularly.
-17. Immediately change damaged garments or gloves that present a contamination risk.
-18. Move slowly and deliberately. Maintain aseptic technique, avoid disturbing airflow, restrict movement beside the critical zone, and do not obstruct first-air protection.
+2. Establish the maximum operator number for each area and document it in the CCS. Before permitting entry or planning an APS, use the applicable documented maximum, and consider these maxima during qualification and APS.
+3. Train personnel who enter cleanrooms according to their function and the criticality of the area. Training must cover microbiology, hygiene, cleanroom practices, contamination control, aseptic technique, and product protection.
+4. Gown-qualify personnel who enter cleanrooms according to their function and the criticality of the area.
+5. Determine which personnel may enter each cleanroom area, based on their function and the criticality of the area.
+6. Assess gowning compliance and reassess it at least annually using visual and microbial assessment. A gowning assessment passes when the visual assessment is satisfactory and microbial results are within the approved levels for the grade under SOP-QC-001.
+7. Restrict unsupervised access to Grade A/B areas where aseptic operations occur to qualified personnel who have passed gowning assessment and participated in a successful APS. Do not admit unqualified personnel to Grade B or Grade A in operation except under written procedures for exceptional cases.
+8. Exceptional access is authorized and supervised by the Manufacturing Supervisor with Quality Assurance concurrence.
+9. The authorized person supervises the access and assesses its cleanliness impact.
+10. The access and assessment are recorded in FL-EDMS.
+11. Use written gowning and handwashing procedures.
+12. Check garments for cleanliness and integrity before and after gowning, and check integrity again on exit.
+13. For Grade A/B entry, use clean, sterilized, correctly sized protective garments, including eye coverings and masks.
+14. Disinfect gloves regularly.
+15. Immediately change damaged garments or gloves that present a contamination risk.
+16. Move slowly and deliberately. Maintain aseptic technique, avoid disturbing airflow, restrict movement beside the critical zone, and do not obstruct first-air protection.
 
 ### 4.4 Cleaning and disinfection
 
@@ -131,7 +130,7 @@ Does not cover terminal sterilization processes, which are validated under SOP-Q
 7. Monitor personnel periodically, after critical interventions (at least gloves), and on each Grade B exit (gloves and gown).
 8. Replace outer gloves after intervention sampling; if a gown is sampled, replace it before further activity.
 9. Set and periodically review viable and total-particle alert levels.
-10. Set action limits, which may be stricter than the maxima below.
+10. Set action limits, which may be stricter than the maxima below; the alert and action levels set in the monitoring program under SOP-QC-001 govern routine monitoring.
 11. Establish Grade D in-operation particle limits by risk assessment and routine data. At-rest particle limits apply after the qualification-defined clean-up period, with the area unmanned.
 
 **Maximum total particles/m³ (≥0.5 µm / ≥5 µm):**

@@ -1,6 +1,6 @@
 # SOP-QA-035 — Cold Chain Management and Temperature Excursion Evaluation
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -77,11 +77,11 @@ This procedure covers transport and distribution only.
 1. Track the shipment against the planned transit time for the lane.
 2. Record a carrier delay in the distribution record.
 3. Report a carrier delay to the Warehouse Supervisor.
-4. Report a damaged shipper on arrival to Quality Assurance.
-5. Retrieve the temperature data logger at receipt.
-6. Download the logger record.
-7. Attach the logger record to the distribution record in FL-EDMS.
-8. Forward the distribution record to Quality Assurance for review.
+4. The consignee reports a damaged shipper on arrival to Quality Assurance.
+5. The consignee retrieves the temperature data logger at receipt.
+6. The consignee downloads the logger record.
+7. The consignee attaches the logger record to the distribution record in FL-EDMS.
+8. The consignee forwards the distribution record to Quality Assurance for review.
 
 ### 4.3 Evaluate a temperature excursion
 
@@ -103,13 +103,14 @@ This procedure covers transport and distribution only.
 ### 4.4 Close the shipment
 
 1. Confirm the logger record is attached to the distribution record.
-2. Confirm the excursion evaluation is documented in the distribution record.
+2. Confirm the excursion evaluation is documented in the distribution record, where an excursion occurred.
 3. Confirm the distribution record states the consignee.
 4. Confirm the distribution record states the lot number.
 5. Confirm the distribution record states the quantity.
 6. Confirm the distribution record states the dispatch date.
-7. Sign the review entry in the distribution record.
-8. Close the shipment in FL-EDMS.
+7. The QA Manager reviews the excursion evaluations for completeness.
+8. Sign the review entry in the distribution record.
+9. Close the shipment in FL-EDMS.
 
 ## 5. Records
 
@@ -123,7 +124,6 @@ Records generated under this procedure are retained under the retention requirem
 
 - World Health Organization. WHO Technical Report Series 961, Annex 9: Model guidance for the storage and transport of time- and temperature-sensitive pharmaceutical products. 2011.
 - 21 CFR 211.150, Distribution procedures, as applicable.
-- 21 CFR 211.204, Returned drug products, as applicable.
 - SOP-QA-001, Good Documentation Practices.
 - SOP-QA-006, Batch Record Review and Product Release.
 - SOP-QA-010, Handling of Deviations.

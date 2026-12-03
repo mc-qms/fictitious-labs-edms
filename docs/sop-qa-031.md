@@ -1,6 +1,6 @@
 # SOP-QA-031 — Biosafety, Biohazard Waste, and Spill Response
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -15,43 +15,43 @@ Does not cover chemical safety, general occupational safety programs, or facilit
 
 ## 3. Responsibilities
 
-**Quality Assurance**
+- **Quality Assurance**
+  - Own this procedure.
+  - Provide oversight of the biosafety, biohazard waste, and spill response program.
+  - Review escalated spills for product or personnel impact.
+  - Review personnel exposure reports.
 
-- Own this procedure.
-- Provide oversight of the biosafety, biohazard waste, and spill response program.
-- Review escalated spills for product or personnel impact.
-- Review personnel exposure reports.
 
-**QA Manager**
+- **QA Manager**
+  - Approve escalated spill dispositions.
+  - Review deviations raised under this procedure.
+  - Confirm required follow-up actions are assigned.
 
-- Approve escalated spill dispositions.
-- Review deviations raised under this procedure.
-- Confirm required follow-up actions are assigned.
 
-**Laboratory Supervisor**
+- **Laboratory Supervisor**
+  - Maintain spill kits in the Quality Control laboratory.
+  - Confirm analysts assigned to spill cleanup are trained.
+  - Review biohazard waste records generated in the laboratory.
 
-- Maintain spill kits in the Quality Control laboratory.
-- Confirm analysts assigned to spill cleanup are trained.
-- Review biohazard waste records generated in the laboratory.
 
-**Microbiology Supervisor**
+- **Microbiology Supervisor**
+  - Schedule weekly biological-indicator testing of the autoclave kill cycle.
+  - Review biological-indicator test results.
+  - Escalate a failed biological-indicator result to Quality Assurance.
 
-- Schedule weekly biological-indicator testing of the autoclave kill cycle.
-- Review biological-indicator test results.
-- Escalate a failed biological-indicator result to Quality Assurance.
 
-**Manufacturing Supervisor**
+- **Manufacturing Supervisor**
+  - Maintain spill kits in the production suites.
+  - Confirm personnel assigned to spill cleanup are trained.
+  - Escalate spills outside containment to Quality Assurance.
 
-- Maintain spill kits in the production suites.
-- Confirm personnel assigned to spill cleanup are trained.
-- Escalate spills outside containment to Quality Assurance.
 
-**Analyst**
+- **Analyst**
+  - Follow BSL-1 containment practices during assigned work.
+  - Place biohazard waste in the designated containers.
+  - Report a spill to the area supervisor.
+  - Report personnel exposure to the supervisor the same business day.
 
-- Follow BSL-1 containment practices during assigned work.
-- Place biohazard waste in the designated containers.
-- Report a spill to the area supervisor.
-- Report personnel exposure to the supervisor the same business day.
 
 ## 4. Procedure
 
@@ -84,7 +84,7 @@ Does not cover chemical safety, general occupational safety programs, or facilit
 14. Record the chemical indicator result.
 15. Escalate a failed chemical indicator result to the area supervisor.
 16. Send decontaminated waste for disposal through the designated waste stream.
-17. Perform biological-indicator testing of the kill cycle weekly.
+17. QC Microbiology performs biological-indicator testing of the kill cycle weekly.
 18. Record the biological-indicator test result.
 19. Escalate a failed biological-indicator result to Quality Assurance.
 20. Handle an escalated failure under SOP-QA-010, Handling of Deviations.
@@ -109,7 +109,8 @@ Does not cover chemical safety, general occupational safety programs, or facilit
 15. Wash hands after completing the cleanup.
 16. Report the completed cleanup to the area supervisor.
 17. Handle an escalated spill under SOP-QA-010, Handling of Deviations where product or personnel impact is possible.
-18. Clean the affected area under SOP-QA-034, Routine Facility Cleaning, Sanitization, and Sporicidal Rotation after the spill cleanup is complete.
+18. The QA Manager approves the disposition of an escalated spill.
+19. Clean the affected area under SOP-QA-034, Routine Facility Cleaning, Sanitization, and Sporicidal Rotation after the spill cleanup is complete.
 
 ### 4.4 Report personnel exposure
 

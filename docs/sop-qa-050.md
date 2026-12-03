@@ -1,6 +1,6 @@
 # SOP-QA-050 — Bound Logbook Issuance, Use, and Review
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -48,7 +48,7 @@ Does not cover batch records, which follow SOP-QA-027, Batch Record Content and 
 
 1. The owning function supervisor reviews each of the function's active logbooks once a month.
 2. Sign and date the review beside the last entry reviewed.
-3. Have an error found in review corrected under section 4.2 by the person who made the entry, where that person is available.
+3. Have an error found in review corrected under section 4.2 by the person who made the entry, where that person is available. Where that person is not available, the correction is made and attributed under SOP-QA-001, Good Documentation Practices.
 4. Refer a missing or damaged page to Quality Assurance the same business day it is found.
 
 ### 4.4 Close and reconcile a logbook
@@ -78,3 +78,5 @@ Logbook register entries, issued logbooks, monthly review signatures, and closur
 - SOP-QA-001, Good Documentation Practices.
 - SOP-QA-003, Document Control.
 - SOP-QA-010, Handling of Deviations.
+- SOP-QA-018, Computer System Validation and Data Integrity.
+- SOP-QA-027, Batch Record Content and Control.

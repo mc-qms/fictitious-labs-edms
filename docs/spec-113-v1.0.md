@@ -1,6 +1,6 @@
 # SPEC-113 — Single-Use Bulk Container, 500 mL
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-12-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Material
 
@@ -36,7 +36,6 @@ Single-use container, nominal capacity 500 mL, into which FL-101 drug substance 
 - SOP-QA-028, Specification Management.
 - SOP-QA-032, Single-Use Systems and Extractables/Leachables.
 - SOP-QC-008, Raw Material Sampling, Testing, and TSE/BSE Control.
-- SPEC-101, FL-101 Drug Substance Specification.
 
 ## 5. Revision history
 

@@ -1,6 +1,6 @@
 # SOP-QA-005 — Training and Qualification
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -24,6 +24,14 @@ Does not cover professional licensing or continuing education outside the qualit
   - Be qualified on the task being taught and designated as a trainer by the Supervisor.
   - Assess qualification by documented observed performance, as section 4.2 provides.
   - Record the assessment in the training record.
+
+- **Document Control**
+  - Monitor training currency from FL-EDMS.
+  - Report overdue training monthly to Supervisors and Quality Assurance.
+
+- **Quality Assurance**
+  - Approve the training matrix with the function Supervisor.
+  - Review overdue GMP training monthly with the Supervisor.
 
 - **Supervisor**
   - Ensure personnel are trained and qualified before assigning them tasks that affect product quality.
@@ -51,8 +59,8 @@ Does not cover professional licensing or continuing education outside the qualit
 ### 4.3 Keep training current
 
 1. Provide continuing training appropriate to personnel's duties and needs.
-2. When a document revision affects a task, the Supervisor assesses who must be retrained and what changed, and sets the retraining response in proportion to the change.
-3. Where the revision changes how a task is performed, retraining is completed before the revision's effective date, as required by SOP-QA-003, Document Control.
+2. When a document revision (approved under SOP-QA-004, Change Control) affects a task, the Supervisor assesses who must be retrained and what changed, and sets the retraining response in proportion to the change.
+3. Where the revision changes how a task is performed, the revision does not become effective until the required retraining is complete, per SOP-QA-003, Document Control.
 4. Where the revision is editorial, read-and-understand notification is sufficient.
 5. Document Control monitors training currency from FL-EDMS.
 6. Document Control reports overdue training monthly to Supervisors and Quality Assurance, and Quality Assurance reviews overdue GMP training monthly with the Supervisor.

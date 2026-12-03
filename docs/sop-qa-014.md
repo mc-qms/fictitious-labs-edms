@@ -1,6 +1,6 @@
 # SOP-QA-014 — Product Recall
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -39,7 +39,7 @@ Does not cover market withdrawals of product for purely commercial reasons with 
   - Assess biological product deviation reporting under 21 CFR 600.14.
 
 - **Executive Management**
-  - Provide the people and resources needed to assess and conduct a recall. Do not delay or prevent a Quality Assurance recall decision for commercial reasons.
+  - Provide the people and resources needed to assess and conduct a recall. Do not delay or prevent a recall decision for commercial reasons.
 
 - **Warehouse and Distribution**
   - Receive returned product against the recall record.
@@ -50,13 +50,13 @@ Does not cover market withdrawals of product for purely commercial reasons with 
 
 ### 4.1 Identify and assess a potential recall
 
-1. Anyone who becomes aware of a potential recall event — a quality defect in distributed product, a complaint trend, a confirmed out-of-specification result on a distributed lot, or a regulatory action affecting distributed product — notifies Quality Assurance the same business day.
+1. Anyone who becomes aware of a potential recall event — a quality defect in distributed product, a complaint trend (under SOP-QA-013, Complaint Handling), a confirmed out-of-specification result on a distributed lot, or a regulatory action affecting distributed product — notifies Quality Assurance the same business day.
 2. Quality Assurance logs the report in FL-EDMS.
 3. Quality Assurance informs the QA Manager within 1 business day; a report indicating an imminent risk to patients is escalated to the QA Manager immediately.
 4. Document the reported defect or suspected defect, including the original details.
 5. Assess the report's validity and the extent of the potential defect.
 6. Identify the affected product and batch or batches.
-7. Review relevant production, certification, and distribution records.
+7. Review relevant production (as reviewed under SOP-QA-006, Batch Record Review and Product Release), certification, and distribution records.
 8. Quality Assurance decides whether reference or retention samples are checked or tested, based on whether the examination can confirm the defect, bound the affected population, or inform the risk assessment.
 9. The decision and its basis are documented in the recall record.
 10. Assess whether other batches or products may be affected, including batches that may contain portions of the affected batch or defective components.
@@ -114,17 +114,16 @@ Effectiveness-check levels:
 2. Direct affected accounts to stop further distribution or use and to follow the stated product-handling instructions.
 3. Track which consignees were notified, how and when they were notified, their responses, and the quantities of product they report having on hand.
 4. Follow up with nonresponding consignees according to the strategy.
-5. Conduct effectiveness checks when the strategy specifies Levels A through D. For Level E, do not conduct effectiveness checks.
-6. Document effectiveness checks when the strategy specifies Levels A through D.
-7. Verify that consignees at the selected recall depth received the notification and took the required action.
-8. Provide recall status reports to the FDA at the frequency specified for the recall. Include notification and response counts, product returned or corrected, quantities accounted for, effectiveness-check results, and the estimated time to completion.
-9. Warehouse receives returned product against the recall record.
-10. Warehouse verifies its identity and quantity.
-11. Warehouse logs it in FL-EDMS.
-12. Returned product is identified with recall status labeling.
-13. Returned product is stored separately in the designated secure quarantine area while its disposition is pending.
-14. Only Quality Assurance dispositions recalled product.
-15. The formal disposition of each recalled batch is documented in the recall record.
+5. Conduct and document effectiveness checks when the strategy specifies Levels A through D. For Level E, do not conduct effectiveness checks.
+6. Verify that consignees at the selected recall depth received the notification and took the required action.
+7. Provide recall status reports to the FDA at the frequency specified for the recall. Include notification and response counts, product returned or corrected, quantities accounted for, effectiveness-check results, and the estimated time to completion.
+8. Warehouse receives returned product against the recall record.
+9. Warehouse verifies its identity and quantity.
+10. Warehouse logs it in FL-EDMS.
+11. Returned product is identified with recall status labeling.
+12. Returned product is stored separately in the designated secure quarantine area while its disposition is pending.
+13. Only Quality Assurance dispositions recalled product.
+14. The formal disposition of each recalled batch is documented in the recall record.
 
 ### 4.5 Reconcile and close
 
@@ -137,17 +136,16 @@ Effectiveness-check levels:
 7. Quality Assurance reviews the report.
 8. The QA Manager determines that the organization's recall activities are complete.
 9. The QA Manager approves closure.
-10. Continue to provide recall status reports until the FDA terminates the recall, when applicable.
+10. Continue to provide recall status reports until the FDA terminates the recall, when applicable; closure under this procedure is the organization's internal closure and does not end FDA reporting.
 
 ### 4.6 Maintain and test recall readiness
 
-1. Maintain this written recall procedure under SOP-QA-003, Document Control.
-2. Review and update this written recall procedure when necessary, under SOP-QA-003, Document Control.
-3. Maintain distribution records that permit prompt identification and location of distributed product by batch.
-4. Test recall readiness with a mock recall at least annually, including a traceability exercise from distribution records, covering events during and outside office hours.
-5. Quality Assurance reviews the results.
-6. Gaps are handled under SOP-QA-010, Handling of Deviations, or SOP-QA-011, Corrective and Preventive Action (CAPA), as applicable.
-7. The evaluation and its rationale are documented in FL-EDMS.
+1. Quality Assurance maintains this written recall procedure under SOP-QA-003, Document Control, and reviews and updates it when necessary.
+2. Maintain distribution records that permit prompt identification and location of distributed product by batch.
+3. Test recall readiness with a mock recall at least annually, including a traceability exercise from distribution records, covering events during and outside office hours.
+4. Quality Assurance reviews the results.
+5. Gaps are handled under SOP-QA-010, Handling of Deviations, or SOP-QA-011, Corrective and Preventive Action (CAPA), as applicable.
+6. The mock recall evaluation and its rationale are documented in FL-EDMS.
 
 ## 5. Records
 
