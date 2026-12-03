@@ -1,6 +1,6 @@
 # SOP-QA-001 — Good Documentation Practices
 
-**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.4 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -49,6 +49,7 @@ Maintain all information needed to recreate the GMP activity. Keep incomplete or
 Retain production, control, and distribution records associated with a lot for at least 1 year after the lot's expiration date. Retain records for components, containers, closures, and labeling for at least 1 year after expiration of the last lot in which they were used. For any lot without expiration dating, retain these records for 3 years after distribution. Make required records readily available for authorized inspection during the retention period. (21 CFR § 211.180)
 
 Retain all other GMP records, including training records, calibration records, and electronic audit trails, for the periods in the retention schedule maintained by Document Control; retain audit trails at least as long as the records they belong to. Store paper originals in the QA Records Archive (Room 214) and electronic records and scanned copies in the company EDMS (FL-EDMS); Document Control arranges retrieval for authorized inspection.
+For laboratory control specifications, standards, sampling plans, test procedures, and other laboratory control mechanisms, the organizational unit responsible for the activity the document governs drafts the document; laboratory control documents are drafted by the Quality Control laboratory. Quality Assurance reviews and approves these documents and any changes to them. Document required laboratory-control activities when they are performed (21 CFR § 211.160(a)).
 
 ### 4.2 Creating and completing records
 

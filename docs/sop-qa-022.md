@@ -1,6 +1,6 @@
 # SOP-QA-022 — Labeling and Packaging Control
 
-**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Manufacturing
+**Fictitious Labs Inc.** · Version 1.4 · Effective 2026-12-03 · Owner: Manufacturing
 
 ## 1. Purpose
 
@@ -47,20 +47,19 @@ Does not cover artwork design and regulatory approval of label content, which fo
 
 ### 4.1 Receive and assess materials
 
-1. Receive each delivery of labeling and packaging materials under written procedures.
-2. Record the material name, internal name or code if different, receipt date, supplier and manufacturer names, manufacturer's batch or reference number, total quantity and number of containers, assigned batch or control number, and relevant comments.
-3. Check incoming materials against the order.
-4. Examine containers for correct identification, damage, broken seals, and contamination.
-5. Investigate damage or any other problem that could affect material quality before accepting or releasing the material.
-6. Record damage or any other problem that could affect material quality before accepting or releasing the material.
-7. Report damage or any other problem that could affect material quality to Quality Assurance before accepting or releasing the material.
-8. Quality Control samples and examines or tests each material against its specification, under SOP-QA-015, Supplier Quality.
-9. Quality Assurance releases each material for use, under SOP-QA-015, Supplier Quality.
-10. Keep materials quarantined until the required examination or testing is complete and Quality Assurance releases them for use.
-11. Identify each lot and its status.
-12. Identify and control rejected materials to prevent their use. Rejected material carries Rejected status in FL-EDMS and is physically segregated in the quarantine area.
-13. Only Quality Assurance dispositions rejected material, by destruction or return to the supplier.
-14. Record receipt, examination or testing, and acceptance or rejection for each shipment of each labeling and packaging material in the material receipt record in FL-EDMS.
+1. Record the material name, internal name or code if different, receipt date, supplier and manufacturer names, manufacturer's batch or reference number, total quantity and number of containers, assigned batch or control number, and relevant comments.
+2. Check incoming materials against the order.
+3. Examine containers for correct identification, damage, broken seals, and contamination.
+4. Investigate damage or any other problem that could affect material quality before accepting or releasing the material.
+5. Record damage or any other problem that could affect material quality before accepting or releasing the material.
+6. Report damage or any other problem that could affect material quality to Quality Assurance before accepting or releasing the material.
+7. Quality Control samples and examines or tests each material against its specification, under SOP-QA-015, Supplier Quality.
+8. Quality Assurance releases each material for use, under SOP-QA-015, Supplier Quality.
+9. Keep materials quarantined until the required examination or testing is complete and Quality Assurance releases them for use.
+10. Identify each lot and its status.
+11. Identify and control rejected materials to prevent their use. Rejected material carries Rejected status in FL-EDMS and is physically segregated in the quarantine area.
+12. Only Quality Assurance dispositions rejected material, by destruction or return to the supplier.
+13. Record receipt, examination or testing, and acceptance or rejection for each shipment of each labeling and packaging material in the material receipt record in FL-EDMS.
 
 ### 4.2 Store and control materials
 
@@ -69,12 +68,9 @@ Does not cover artwork design and regulatory approval of label content, which fo
 3. Store cut labels and other loose printed materials in separate, closed containers during storage and transport.
 4. Store materials under the conditions established for them and in an orderly way that supports batch segregation and stock rotation.
 5. Use the oldest approved stock first.
-6. Identify obsolete or outdated labeling and packaging materials.
-7. Destroy obsolete or outdated labeling and packaging materials.
-8. Record the destruction of obsolete or outdated labeling and packaging materials.
-9. Printed labeling is stored in the access-controlled labeling storage area of the warehouse, under SOP-QA-023, Warehouse and Distribution Control, accessible only to authorized packaging and Quality Assurance personnel. Material status is shown in FL-EDMS and by physical status labeling, and storage conditions are those of the material specification.
-10. Warehouse, with Quality Assurance, reviews stock periodically for obsolete or outdated materials.
-11. Destruction is witnessed by Quality Assurance and recorded in FL-EDMS.
+5.1. If obsolete or outdated labeling or packaging materials are found, discard them and record the discard in the labeling logbook.
+6. Printed labeling is stored in the access-controlled labeling storage area of the warehouse, under SOP-QA-023, Warehouse and Distribution Control, accessible only to authorized packaging and Quality Assurance personnel. Material status is shown in FL-EDMS and by physical status labeling, and storage conditions are those of the material specification.
+7. Warehouse, with Quality Assurance, reviews stock periodically for obsolete or outdated materials.
 
 ### 4.3 Issue materials for a batch
 

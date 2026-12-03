@@ -35,6 +35,17 @@
    "version": "2.2"
   },
   {
+   "change_note": "Issued Dec 3, 2026: visitor sign-in log created per Manuel's disposition of the cold-read pass; Reception signs visitors in and issues badges under SOP-QA-049.",
+   "effective_date": "2026-12-03",
+   "file": "docs/frm-qa-101.md",
+   "number": "FRM-QA-101",
+   "owner": "Quality Assurance",
+   "status": "Effective",
+   "title": "Visitor Sign-In Log",
+   "type": "Form",
+   "version": "1.0"
+  },
+  {
    "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): register updates attributed to Quality Assurance (Document Control); the annual-review sentence now lives only in section 12; section 13 reduced to a pointer to section 4.",
    "effective_date": "2026-12-03",
    "file": "docs/pln-001.md",
@@ -46,7 +57,7 @@
    "version": "1.2"
   },
   {
-   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): Document Control given its own section 3 entry (retention schedules, system inventory, inspection retrieval); Quality Assurance entry slimmed; Record Author entry set in imperative fragments.",
+   "change_note": "Revision 1.4, Dec 3, 2026 (per Manuel's disposition of the cold-read pass): the laboratory-control paragraph (drafting authority and 21 CFR 211.160(a)) moved here from SOP-QA-003, at the end of section 4.1; laboratory documentation belongs with Good Documentation Practices.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-001.md",
    "number": "SOP-QA-001",
@@ -54,7 +65,7 @@
    "status": "Effective",
    "title": "Good Documentation Practices",
    "type": "SOP",
-   "version": "1.3"
+   "version": "1.4"
   },
   {
    "change_note": "Initial issue.",
@@ -68,7 +79,7 @@
    "version": "1.0"
   },
   {
-   "change_note": "Revision 3.3, Dec 3, 2026 (library cold-read pass, observation round): section 4.2 review step reworded to record review sign-off for the reviewed draft.",
+   "change_note": "Revision 3.4, Dec 3, 2026 (per Manuel's disposition of the cold-read pass): the laboratory-control paragraph moved to SOP-QA-001, Good Documentation Practices (section 4.1).",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-003.md",
    "number": "SOP-QA-003",
@@ -76,7 +87,7 @@
    "status": "Effective",
    "title": "Document Control",
    "type": "SOP",
-   "version": "3.3"
+   "version": "3.4"
   },
   {
    "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): Document Control section 3 entry added (assigns the change request number); section 4.1 step 4 states the Change Owner assignment point and cites SOP-QA-003; step 5 reduced to a pointer to section 2.",
@@ -211,7 +222,7 @@
    "version": "1.3"
   },
   {
-   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): Process Owner named at section 4.2 steps 3-5; section 4.5 assess/report pair merged; the hybrid-approach sentence moved to section 4.6 step 1; section 4.7 step 9 actor named.",
+   "change_note": "Revision 1.4, Dec 3, 2026 (per Manuel's disposition of the cold-read pass): the Validation Engineer role title is swept to Validation, the function, throughout.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-016.md",
    "number": "SOP-QA-016",
@@ -219,10 +230,10 @@
    "status": "Effective",
    "title": "Process Validation",
    "type": "SOP",
-   "version": "1.3"
+   "version": "1.4"
   },
   {
-   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): section 4.4 steps 2-4 combined, naming the Validation Engineer as frequency owner; section 4.5 steps 20-21 merged.",
+   "change_note": "Revision 1.4, Dec 3, 2026 (per Manuel's disposition of the cold-read pass): the Validation Engineer role title is swept to Validation, the function, throughout.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-017.md",
    "number": "SOP-QA-017",
@@ -230,7 +241,7 @@
    "status": "Effective",
    "title": "Cleaning Validation",
    "type": "SOP",
-   "version": "1.3"
+   "version": "1.4"
   },
   {
    "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): section 3 System Administrator entry shortened to point at section 4.4; the closing paragraph labeled as a note; assess/report pairs merged in sections 4.3 and 4.6.",
@@ -266,7 +277,7 @@
    "version": "2.2"
   },
   {
-   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): section 4.4 steps 12-13 merged.",
+   "change_note": "Revision 1.4, Dec 3, 2026 (per Manuel's disposition of the cold-read pass): the Validation Engineer role title is swept to Validation, the function, throughout.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-020.md",
    "number": "SOP-QA-020",
@@ -274,7 +285,7 @@
    "status": "Effective",
    "title": "Calibration and Preventive Maintenance",
    "type": "SOP",
-   "version": "1.3"
+   "version": "1.4"
   },
   {
    "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): section 4.1 step 7 clarified as report-completion tracking; section 4.4 step 10 names Quality Assurance as escalator; SOP-QA-016 dropped from References.",
@@ -288,7 +299,7 @@
    "version": "1.3"
   },
   {
-   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): the batch-packaging-record checklist named at first mention in section 4.4; Label Reviewer named at section 4.5 step 11; dangling clause deleted from section 4.6 step 15; section 4.7 step 8 points at section 4.6 for the discrepancy decision.",
+   "change_note": "Revision 1.4, Dec 3, 2026 (per Manuel's disposition of the cold-read pass): section 4.1 step 1 (receive under written procedures) deleted; section 4.2 restructured: obsolete or outdated material is discarded and the discard recorded in the labeling logbook, as step 5.1 under stock rotation.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-022.md",
    "number": "SOP-QA-022",
@@ -296,7 +307,7 @@
    "status": "Effective",
    "title": "Labeling and Packaging Control",
    "type": "SOP",
-   "version": "1.3"
+   "version": "1.4"
   },
   {
    "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): UK spellings normalized; section 4.4 step 3 names the second-person verifier; Warehouse Operator section 3 entry added.",
@@ -332,7 +343,7 @@
    "version": "1.3"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): section 4.6 step 10: the post-PQ authorization is release to use.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (per Manuel's disposition of the cold-read pass): the Validation Engineer role title is swept to Validation, the function, throughout.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-026.md",
    "number": "SOP-QA-026",
@@ -340,7 +351,7 @@
    "status": "Effective",
    "title": "Equipment, Facilities, Utilities, and Systems Qualification",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
    "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): Manufacturing Supervisor's section 3 duty and section 4.5 steps reworded to the completed batch record and the Supervisor named; section 4.1 step 2 scoped to the bulk presentation.",
@@ -574,18 +585,18 @@
    "version": "1.4"
   },
   {
-   "change_note": "Revision 1.3, Dec 3, 2026 (per Manuel's disposition of the cold-read pass): section 5 rewritten: the verifier contacts the performer first, the performer corrects the entry under SOP-QA-001 with a comment when the reason is not obvious, a corrected entry error does not by itself hold approval, and a deviation is raised only when the discrepancy warrants one; procedure approval rests with Quality Assurance and QA Management.",
+   "change_note": "Superseded by WI-QA-001, Second-Person Verification, on Dec 3, 2026: reissued as a work instruction per Manuel's disposition of the cold-read pass. Final revision 1.3, Dec 3, 2026: section 5 rewritten so the performer corrects the entry and a deviation is raised only when warranted; approval by Quality Assurance and QA Management.",
    "effective_date": "2026-12-03",
-   "file": "docs/sop-qa-048.md",
+   "file": "docs/sop-qa-048-v1.3.md",
    "number": "SOP-QA-048",
    "owner": "Quality Assurance",
-   "status": "Effective",
+   "status": "Superseded",
    "title": "Second-Person Verification Rules",
    "type": "SOP",
    "version": "1.3"
   },
   {
-   "change_note": "Revision 1.3, Dec 3, 2026 (per Manuel's disposition of the cold-read pass): procedure approval rests with Quality Assurance and QA Management; the Quality Assurance Supervisor title is no longer used.",
+   "change_note": "Revision 1.4, Dec 3, 2026 (per Manuel's disposition of the cold-read pass): Reception signs each visitor or contractor in on FRM-QA-101, Visitor Sign-In Log, and issues the badge at entry (section 2 step 1).",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-049.md",
    "number": "SOP-QA-049",
@@ -593,7 +604,7 @@
    "status": "Effective",
    "title": "Visitor/Contractor Escort and Clock Change Adjustment",
    "type": "SOP",
-   "version": "1.3"
+   "version": "1.4"
   },
   {
    "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): section 4.3 step 3 gains the unavailable-maker correction path under SOP-QA-001; SOP-QA-018 and SOP-QA-027 added to References.",
@@ -783,12 +794,12 @@
    "version": "1.4"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (per Manuel's disposition of the cold-read pass): procedure approval rests with Quality Assurance and QC Management; the Quality Control Supervisor title is no longer used.",
+   "change_note": "Superseded by WI-QC-001 on Dec 3, 2026: reissued as a work instruction per Manuel's disposition of the cold-read pass. Final revision 1.2, Dec 3, 2026 (observation round): Responsibilities section added; duplicate freeze-thaw statement deleted.",
    "effective_date": "2026-12-03",
-   "file": "docs/sop-qc-015.md",
+   "file": "docs/sop-qc-015-v1.2.md",
    "number": "SOP-QC-015",
    "owner": "Quality Control",
-   "status": "Effective",
+   "status": "Superseded",
    "title": "QC Sample Accessioning, Thaw-Cycle Limits, and Expired Reagent Purge",
    "type": "SOP",
    "version": "1.2"
@@ -1034,6 +1045,28 @@
    "title": "Physical Quarantine, Reject Cage, and Status Stickers",
    "type": "Work Instruction",
    "version": "1.3"
+  },
+  {
+   "change_note": "Issued Dec 3, 2026: second-person verification reissued as a work instruction; supersedes SOP-QA-048. Content carried over, including the Dec 3, 2026 section 5 revision.",
+   "effective_date": "2026-12-03",
+   "file": "docs/wi-qa-001.md",
+   "number": "WI-QA-001",
+   "owner": "Quality Assurance",
+   "status": "Effective",
+   "title": "Second-Person Verification",
+   "type": "Work Instruction",
+   "version": "1.0"
+  },
+  {
+   "change_note": "Issued Dec 3, 2026: QC sample accessioning reissued as a work instruction; supersedes SOP-QC-015. Responsibilities restated as QC Analyst and QC Management; the accession record/check step pairs consolidated into single steps with sub-bullets.",
+   "effective_date": "2026-12-03",
+   "file": "docs/wi-qc-001.md",
+   "number": "WI-QC-001",
+   "owner": "Quality Control",
+   "status": "Effective",
+   "title": "QC Sample Accessioning, Thaw-Cycle Limits, and Expired Reagent Purge",
+   "type": "Work Instruction",
+   "version": "1.0"
   }
  ]
 }

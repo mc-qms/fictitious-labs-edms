@@ -1,6 +1,6 @@
 # SOP-QA-016 — Process Validation
 
-**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.4 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -14,7 +14,7 @@ Does not cover cleaning validation, analytical procedure validation, or computer
 
 ## 3. Responsibilities
 
-- **Validation Engineer**
+- **Validation**
   - Draft validation plans, protocols, and reports.
   - Coordinate execution.
   - Evaluate results against acceptance criteria.
@@ -87,7 +87,7 @@ Does not cover cleaning validation, analytical procedure validation, or computer
 3. Complete installation and operational qualification before performance qualification. Operational qualification normally follows installation qualification.
 4. A combined installation/operational qualification may be used when appropriate to the equipment's complexity.
 5. Performance qualification normally follows successful installation and operational qualification, but may be performed with operational qualification or process validation where appropriate.
-6. A combined or differently sequenced approach is approved by the Validation Engineer and Quality Assurance.
+6. A combined or differently sequenced approach is approved by Validation and Quality Assurance.
 7. The justification for a combined or differently sequenced approach is documented in the protocol.
 8. For performance qualification, use production materials, qualified substitutes, or simulated product shown to behave equivalently under normal operating conditions.
 9. Include worst-case batch sizes where applicable.
@@ -141,7 +141,7 @@ Does not cover cleaning validation, analytical procedure validation, or computer
 6. Use continued-verification results to support validated status in the Product Quality Review under SOP-QA-021, Annual Product Quality Review.
 7. Consider incremental changes and whether additional actions, such as enhanced sampling, are needed.
 8. Conduct continued verification under an approved protocol or equivalent.
-9. The Validation Engineer reports the results. Results are reviewed at least annually; a significant adverse trend, a major change, or a critical deviation triggers an earlier review.
+9. Validation reports the results. Results are reviewed at least annually; a significant adverse trend, a major change, or a critical deviation triggers an earlier review.
 10. Quality Assurance may change the continued-verification requirements through SOP-QA-004, Change Control.
 
 ### 4.8 Manage changes and requalification
@@ -153,7 +153,7 @@ Does not cover cleaning validation, analytical procedure validation, or computer
 5. Evaluate equipment, facilities, utilities, and systems at an appropriate frequency to confirm they remain in a state of control.
 6. When periodic requalification is used, justify the interval.
 7. When periodic requalification is used, define the evaluation criteria.
-8. Requalification frequency is determined by Quality Assurance with the Validation Engineer, from risk and continued-verification data.
+8. Requalification frequency is determined by Quality Assurance with Validation, from risk and continued-verification data.
 9. Requalification criteria are approved by Quality Assurance.
 
 ## 5. Records

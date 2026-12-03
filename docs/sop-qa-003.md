@@ -1,6 +1,6 @@
 # SOP-QA-003 — Document Control
 
-**Fictitious Labs Inc.** · Version 3.3 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 3.4 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -41,8 +41,7 @@ To initiate a controlled document, the author requests a document number from Do
 - Plans: PLN-<number>
 
 Function codes are QA (Quality Assurance), QC (Quality Control), RA (Regulatory Affairs), and MF (Manufacturing); Document Control assigns a code to any further function when its first document is initiated. The Validation Master Plan is numbered PLN-001 under this scheme. The author selects the document type and the standard format for that type, prepares the draft in FL-EDMS, and identifies the document owner and the reviewers before submitting the draft for review. Drafts are marked DRAFT in FL-EDMS and are never effective.
-
-For laboratory control specifications, standards, sampling plans, test procedures, and other laboratory control mechanisms, the organizational unit responsible for the activity the document governs drafts the document; laboratory control documents are drafted by the Quality Control laboratory. Quality Assurance reviews and approves these documents and any changes to them. Document required laboratory-control activities when they are performed (21 CFR § 211.160(a)). Controlled documents are created, routed, and stored in FL-EDMS, the company's controlled document repository.
+ Controlled documents are created, routed, and stored in FL-EDMS, the company's controlled document repository.
 
 ### 4.2 Review documents
 

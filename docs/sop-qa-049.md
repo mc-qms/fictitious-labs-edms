@@ -1,6 +1,6 @@
 # SOP-QA-049 — Visitor/Contractor Escort and Clock Change Adjustment
 
-**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.4 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -10,7 +10,7 @@ It sits under SOP-QA-005, Training and Qualification, SOP-QA-018, Computer Syste
 
 ## 2. Badge and escort a visitor or contractor
 
-1. Badge each visitor or contractor at entry.
+1. Reception signs each visitor or contractor in on FRM-QA-101, Visitor Sign-In Log, and issues the badge at entry.
 
 2. Assign a trained escort to the visitor or contractor.
 
@@ -61,6 +61,7 @@ Note: a visitor or contractor does not connect a personal storage device, such a
 
 ## References
 
+- FRM-QA-101, Visitor Sign-In Log.
 - SOP-QA-001, Good Documentation Practices.
 - SOP-QA-004, Change Control.
 - SOP-QA-005, Training and Qualification.

@@ -1,6 +1,6 @@
 # SOP-QA-017 — Cleaning Validation
 
-**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.4 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -14,7 +14,7 @@ Does not cover routine cleaning operations themselves, which follow equipment-sp
 
 ## 3. Responsibilities
 
-- **Validation Engineer**
+- **Validation**
   - Plan and coordinate cleaning validation across the equipment and process lifecycle.
   - Coordinate risk assessments, worst-case selection, protocol preparation, and reporting of results against protocol criteria.
   - Document the rationale for study design and the conclusions supported by the results.
@@ -87,7 +87,7 @@ Does not cover routine cleaning operations themselves, which follow equipment-sp
 ### 4.4 Execute and evaluate the study
 
 1. Perform cleaning using the applicable equipment-specific cleaning procedure.
-2. For manual cleaning, assess and document the effectiveness of the manual process; the Validation Engineer defines a justified frequency for confirming it.
+2. For manual cleaning, assess and document the effectiveness of the manual process; Validation defines a justified frequency for confirming it.
 3. Perform cleaning and sampling under the protocol-defined conditions.
 4. Conduct the cleaning process an appropriate number of times, justified by risk assessment.
 5. Evaluate each result against the predefined criteria. Include visual cleanliness as an acceptance criterion, but do not use visual inspection alone as evidence of acceptable cleaning.
@@ -111,7 +111,7 @@ Does not cover routine cleaning operations themselves, which follow equipment-sp
 2. Document the review, conclusions, and recommendation regarding the validation outcome in a report.
 3. Document any unresolved deviations.
 4. Assess the impact of any unresolved deviations on the validation.
-5. The Validation Engineer reviews the report.
+5. Validation reviews the report.
 6. Quality Assurance approves the report.
 7. Quality Assurance authorizes any decision to proceed.
 8. Where verification after each batch or campaign is used, gather chemical analysis evidence showing that residues of the previous product or cleaning agents meet the scientifically established limits.
@@ -124,7 +124,7 @@ Does not cover routine cleaning operations themselves, which follow equipment-sp
 15. Evaluate proposed changes that could affect cleaning effectiveness or validated status through SOP-QA-004, Change Control.
 16. Use a risk assessment to determine whether validation, verification, or requalification is needed.
 17. After implementation, assess whether the change achieved its intended effect where appropriate.
-18. If a cleaning process is ineffective or unsuitable for particular equipment, the Validation Engineer coordinates an assessment of whether dedicated equipment or other appropriate controls are needed.
+18. If a cleaning process is ineffective or unsuitable for particular equipment, Validation coordinates an assessment of whether dedicated equipment or other appropriate controls are needed.
 19. Quality Assurance decides the outcome of the assessment.
 20. The decision and its basis are documented in FL-EDMS and acted on through SOP-QA-004, Change Control.
 

@@ -8,10 +8,10 @@ that stay findable, change notes — because that is what it is for.
 
 ## What's inside
 
-94 controlled documents: 71 SOPs (Good Documentation Practices, Document
+97 controlled documents: 71 SOPs (Good Documentation Practices, Document
 Control, Change Control, Deviations, CAPA, Batch Record Review and Product
 Release, Computerized Systems & Data Integrity, and the rest of a small
-quality system's backbone), 5 work instructions, a Validation Master Plan,
+quality system's backbone), 7 work instructions, a Validation Master Plan,
 the FL-101 drug substance specification in two versions (v2.0 effective,
 v1.0 superseded), and a test method set covering every test in that
 specification: the A280 test method in two versions (v3.0 effective, v2.0

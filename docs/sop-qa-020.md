@@ -1,6 +1,6 @@
 # SOP-QA-020 — Calibration and Preventive Maintenance
 
-**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Engineering and Maintenance
+**Fictitious Labs Inc.** · Version 1.4 · Effective 2026-12-03 · Owner: Engineering and Maintenance
 
 ## 1. Purpose
 
@@ -27,7 +27,7 @@ Does not cover corrective repair work orders, which follow the maintenance work-
 - **Equipment Owner**
   - The head of the function that owns the equipment. Accountable for the equipment's status, scheduling of calibration and maintenance, impact assessments for out-of-tolerance results, and return-to-use authorization under section 4.1.
 
-- **Validation Engineer**
+- **Validation**
   - As defined in SOP-QA-016, Process Validation, section 3. Under this procedure, determine qualification needs, frequencies, and criteria with the Equipment Owner, approve qualification protocols with the Equipment Owner, and perform qualification assessments.
 
 - **Quality Assurance**
@@ -76,15 +76,15 @@ Personnel performing qualification activities must be suitably trained and follo
 
 1. Plan qualification across the equipment lifecycle, from initial requirements through the end of use. Use quality risk management under SOP-QA-009, Quality Risk Management, to support qualification.
 2. Document how risk assessments inform qualification activities.
-3. Whether changed knowledge requires a repeat risk assessment is determined by the Equipment Owner with the Validation Engineer and documented in the equipment record in FL-EDMS.
+3. Whether changed knowledge requires a repeat risk assessment is determined by the Equipment Owner with Validation and documented in the equipment record in FL-EDMS.
 4. Before planning qualification, identify and use the applicable Validation Master Plan (PLN-001). Do not proceed with qualification planning until it is available.
 5. Use it to identify the qualification system, roles and responsibilities, equipment and qualification status, change and deviation management, acceptance-criteria guidance, applicable documents, and qualification strategy, including requalification where applicable.
 6. Prepare protocols that identify critical systems, attributes, and parameters, with associated acceptance criteria, using the protocol and report formats in PLN-001.
-7. Approve and authorize qualification documents: the Validation Engineer and the Equipment Owner approve the protocol, and Quality Assurance authorizes it.
+7. Approve and authorize qualification documents: Validation and the Equipment Owner approve the protocol, and Quality Assurance authorizes it.
 8. Use the qualification stages determined for the equipment and its qualification plan.
-9. Which stages apply is determined by the Validation Engineer with the Equipment Owner against the criteria in PLN-001, and the determination is documented in the qualification plan.
+9. Which stages apply is determined by Validation with the Equipment Owner against the criteria in PLN-001, and the determination is documented in the qualification plan.
 
-10. Before proceeding to the next qualification stage, obtain formal authorization from Quality Assurance. Conditional authorization may be given when some acceptance criteria or deviations remain unresolved only if a documented assessment — by the Validation Engineer, accepted by Quality Assurance — finds no significant impact on the next activity.
+10. Before proceeding to the next qualification stage, obtain formal authorization from Quality Assurance. Conditional authorization may be given when some acceptance criteria or deviations remain unresolved only if a documented assessment — by Validation, accepted by Quality Assurance — finds no significant impact on the next activity.
 11. The assessment and authorization are documented in the qualification report.
 12. Record results that fail predefined acceptance criteria as deviations under SOP-QA-010, Handling of Deviations, following the qualification pathway of SOP-QA-026, Equipment, Facilities, Utilities, and Systems Qualification, and investigate them fully under SOP-QA-010. Discuss any implications for qualification in the report.
 13. Summarize results against acceptance criteria, and document the review and conclusions.
@@ -127,7 +127,7 @@ Personnel performing qualification activities must be suitably trained and follo
 ### 4.5 Requalification and changes
 
 1. Evaluate equipment at an appropriate frequency to confirm that it remains in a state of control. If requalification is performed at a set interval, justify the interval, define evaluation criteria, and assess the possibility of changes over time.
-2. Requalification needs, frequencies, and criteria are determined as in SOP-QA-016, Process Validation — by Quality Assurance with the Validation Engineer, from risk and performance data — and approved by Quality Assurance.
+2. Requalification needs, frequencies, and criteria are determined as in SOP-QA-016, Process Validation — by Quality Assurance with Validation, from risk and performance data — and approved by Quality Assurance.
 3. Before implementing a planned change that may affect equipment, calibration, maintenance, validation, or product quality, route the change through SOP-QA-004, Change Control.
 4. Use quality risk management to assess potential impacts and determine any needed verification, validation, or requalification.
 5. Authorize and approve changes through the applicable pharmaceutical quality system.
