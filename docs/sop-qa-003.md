@@ -1,6 +1,6 @@
 # SOP-QA-003 — Document Control
 
-**Fictitious Labs Inc.** · Version 3.1 · Effective 2026-11-23 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 3.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -21,7 +21,7 @@ Does not cover records retention schedules for specific record types, which are 
   - Maintain the document's content and coordinate its review and revision.
 
 - **Approvers**
-  - Review and approve or reject documents within their assigned authority. For laboratory control documents covered by 21 CFR § 211.160(a), Quality Assurance reviews and approves the documents and changes. Quality Assurance is responsible for approving or rejecting procedures and specifications that affect a drug product's identity, strength, quality, or purity (21 CFR § 211.22(c)).
+  - Review and approve or reject documents within their assigned authority. For laboratory control documents covered by 21 CFR § 211.160(a), Quality Assurance reviews and approves the documents and changes.
 
 - **Quality Assurance**
   - Administer the document system and coordinate document routing, issuance, and withdrawal. Document Control (within Quality Assurance) administers FL-EDMS and assigns every document number. Quality Assurance's system-administration role does not replace Quality Assurance's responsibilities and authority under 21 CFR §§ 211.22(c) and 211.160(a).
@@ -30,7 +30,17 @@ Does not cover records retention schedules for specific record types, which are 
 
 ### 4.1 Draft documents
 
-To initiate a controlled document, the author requests a document number from Document Control, which assigns the number under the company's numbering scheme: policies, POL-<number>; procedures, SOP-<function>-<number>; work instructions, WI-<function>-<number>; test methods, TM-<function>-<number>; forms, FRM-<function>-<number>; specifications, SPEC-<number>; plans, PLN-<number>. Function codes are QA (Quality Assurance), QC (Quality Control), RA (Regulatory Affairs), and MF (Manufacturing); Document Control assigns a code to any further function when its first document is initiated. The Validation Master Plan is numbered PLN-001 under this scheme. The author selects the document type and the standard format for that type, prepares the draft in FL-EDMS, and identifies the document owner and the reviewers before submitting the draft for review. Drafts are marked DRAFT in FL-EDMS and are never effective.
+To initiate a controlled document, the author requests a document number from Document Control, which assigns the number under the company's numbering scheme:
+
+- Policies: POL-<number>
+- Procedures: SOP-<function>-<number>
+- Work instructions: WI-<function>-<number>
+- Test methods: TM-<function>-<number>
+- Forms: FRM-<function>-<number>
+- Specifications: SPEC-<number>
+- Plans: PLN-<number>
+
+Function codes are QA (Quality Assurance), QC (Quality Control), RA (Regulatory Affairs), and MF (Manufacturing); Document Control assigns a code to any further function when its first document is initiated. The Validation Master Plan is numbered PLN-001 under this scheme. The author selects the document type and the standard format for that type, prepares the draft in FL-EDMS, and identifies the document owner and the reviewers before submitting the draft for review. Drafts are marked DRAFT in FL-EDMS and are never effective.
 
 For laboratory control specifications, standards, sampling plans, test procedures, and other laboratory control mechanisms, the organizational unit responsible for the activity the document governs drafts the document; laboratory control documents are drafted by the Quality Control laboratory. Quality Assurance reviews and approves these documents and any changes to them. Document required laboratory-control activities when they are performed (21 CFR § 211.160(a)). Controlled documents are created, routed, and stored in FL-EDMS, the company's controlled document repository.
 
@@ -58,7 +68,7 @@ A document is retired when its owner and Quality Assurance agree it is no longer
 
 ### 4.7 Periodic review
 
-The document owner reviews every controlled document at least every 2 years and records the outcome — still current, revise, or retire — in FL-EDMS.
+Each document owner reviews their documents at least every 2 years, prompted by FL-EDMS, and records the outcome — still current, revise, or retire — in FL-EDMS.
 
 ## 5. Records
 

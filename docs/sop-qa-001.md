@@ -1,6 +1,6 @@
 # SOP-QA-001 — Good Documentation Practices
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -67,7 +67,12 @@ Limit electronic record access and changes to authorized individuals. Do not use
 
 For electronic records within Part 11 scope, apply controls that protect record authenticity and integrity and, when appropriate, confidentiality. Ensure that records can be retrieved accurately throughout their retention period and that accurate, complete copies are available in human-readable and electronic form for inspection and review. Part 11 applies to electronic records created, modified, maintained, archived, retrieved, or transmitted under agency record requirements, and to electronic records submitted under the Federal Food, Drug, and Cosmetic Act or Public Health Service Act, subject to the exclusions stated in Part 11. The QA Manager, with the system owner, determines whether each electronic record or system is within Part 11 scope and whether it is a closed or open system; determinations are recorded in the system inventory maintained by Document Control.
 
-For closed systems within Part 11 scope, validate the system for accuracy, reliability, consistent intended performance, and detection of invalid or altered records. Use secure, computer-generated, time-stamped audit trails to record actions that create, modify, or delete records without obscuring prior information. Retain audit trails at least as long as the associated records and make them available for agency review and copying. Use operational checks for permitted sequencing and authority checks for system use, signatures, access, alterations, and operations, as appropriate.
+For closed systems within Part 11 scope:
+
+- Validate the system for accuracy, reliability, consistent intended performance, and detection of invalid or altered records.
+- Use secure, computer-generated, time-stamped audit trails to record actions that create, modify, or delete records without obscuring prior information.
+- Retain audit trails at least as long as the associated records and make them available for agency review and copying.
+- Use operational checks for permitted sequencing and authority checks for system use, signatures, access, alterations, and operations, as appropriate.
 
 For open systems within Part 11 scope, apply the closed-system controls as appropriate. Use encryption and appropriate digital-signature standards when needed to ensure authenticity, integrity, and confidentiality from creation to receipt.
 
@@ -75,15 +80,21 @@ Ensure personnel are qualified by education, training, and experience for their 
 
 Review audit trails that capture changes to data associated with a record when reviewing that record. When GMP regulations specify a review frequency, review the audit trail at the same frequency. When no frequency is specified, the QA Manager sets and documents the frequency in the system inventory, using process knowledge and risk assessment, including data criticality, control mechanisms, and impact on product quality; audit trails for laboratory electronic records are reviewed together with the record.
 
-For a signed electronic record, ensure that it shows the signer's printed name, signature date and time, and the meaning of the signature. Link the signature to the record so it cannot be transferred by ordinary means to falsify the record. Make each electronic signature unique to one individual; do not reuse or reassign it. Verify the individual's identity before establishing, assigning, certifying, or sanctioning the signature or any signature element. For nonbiometric electronic signatures, use at least two distinct identification components. During a single, continuous period of controlled system access, require all components for the first signing and at least one component for each later signing. For each later signing, require at least one component that is executable only by, and designed only for use by, the individual.
+For a signed electronic record:
+
+- Ensure that it shows the signer's printed name, signature date and time, and the meaning of the signature.
+- Link the signature to the record so it cannot be transferred by ordinary means to falsify the record.
+- Make each electronic signature unique to one individual; do not reuse or reassign it.
+- Verify the individual's identity before establishing, assigning, certifying, or sanctioning the signature or any signature element.
+- For nonbiometric electronic signatures, use at least two distinct identification components.
+- During a single, continuous period of controlled system access, require all components for the first signing and at least one component for each later signing.
+- For each later signing, require at least one component that is executable only by, and designed only for use by, the individual.
 
 ### 4.5 Reviewing records
 
 Review records for accuracy and completeness against applicable written procedures. Review relevant electronic audit trails with the associated record.
 
-If the review identifies an error, do not approve the record or allow it to proceed to batch release until the error has been fully investigated. Fully investigate unexplained discrepancies before approval or release, under SOP-QA-010, Handling of Deviations. Quality Assurance must review and approve production and control records, including packaging and labeling records, before batch release or distribution. (21 CFR § 211.182)
-
-For personnel in Quality Assurance and the Quality Control laboratory, apply this procedure's applicable record-handling requirements when they review or route production and control records, including packaging and labeling records. This requirement applies to those covered review and routing activities; it does not extend this procedure to production activities outside the functions listed in Section 2.
+If the review identifies an error, do not approve the record or allow it to proceed to batch release until the error has been fully investigated. Fully investigate unexplained discrepancies before approval or release, under SOP-QA-010, Handling of Deviations.
 
 The analyst completes the record; the QC reviewer performs second-person verification and routes the completed record to Quality Assurance; Quality Assurance reviews and approves production and control records, including packaging and labeling records, before batch release or distribution, as required by 21 CFR § 211.182.
 

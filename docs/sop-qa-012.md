@@ -1,6 +1,6 @@
 # SOP-QA-012 — Out-of-Specification (OOS) Investigation
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-11-25 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -24,7 +24,9 @@ Does not cover out-of-specification results on stability studies' alert limits b
   - Document the review and its findings.
 
 - **Quality Assurance**
-  - Independently review the investigation and ensure its conclusions and follow-up are documented. Quality Assurance, as part of the Quality Unit, holds the authority under this procedure: only Quality Assurance may invalidate a result, and only for a documented, scientifically sound laboratory cause; Quality Assurance decides the disposition of affected batches; and Quality Assurance escalates to the QA Manager when a result is confirmed out of specification or an affected lot has been distributed.
+  - Independently review the investigation and ensure its conclusions and follow-up are documented.
+  - Decide the disposition of affected batches.
+  - Escalate to the QA Manager when a result is confirmed out of specification or an affected lot has been distributed.
 
 ## 4. Procedure
 
@@ -36,7 +38,7 @@ Does not cover out-of-specification results on stability studies' alert limits b
 4. The Analyst notifies the Laboratory Supervisor and Quality Assurance the same business day an out-of-specification or out-of-trend result is identified.
 5. Quality Assurance assigns the investigation number (format OOS-<year>-<number>, e.g., OOS-2026-002).
 6. Quality Assurance notifies the QA Manager within 1 business day when a result is confirmed out of specification or the affected lot has been distributed.
-7. Keep a batch in quarantine until Quality Assurance releases it.
+7. Warehouse keeps a batch in quarantine until Quality Assurance releases it.
 8. If the batch is already distributed or otherwise outside quarantine, Quality Assurance notifies the QA Manager immediately.
 9. The QA Manager escalates.
 10. Quality Assurance assesses the distributed product, and a field action or recall is assessed under SOP-QA-014, Product Recall.
@@ -57,13 +59,21 @@ Does not cover out-of-specification results on stability studies' alert limits b
 3. Review the executed batch record and associated records, including: the raw material and component lots used; the equipment used and its status; in-process controls and their results; process parameters against their established ranges; and any deviations, interventions, or unusual occurrences recorded during manufacture.
 4. Identify potentially affected batches and products, including batches sharing materials, equipment, or a manufacturing campaign, and assess whether the failure or discrepancy may affect them.
 5. Interview manufacturing and laboratory personnel, and examine the manufacturing area and equipment, where the record review identifies a need.
-6. Additional laboratory testing is performed only under a testing plan that Quality Assurance approves and documents in the investigation record before testing begins. The plan states the samples to be tested, the number of retests or resamples, and how the results will be evaluated. All results obtained under the plan are reported and retained. Results are not averaged for the purpose of obtaining a compliant result, and the plan is not revised to continue testing after a failing result without documented Quality Assurance approval given before further testing.
-7. Conclude by assigning the most probable cause supported by the evidence, or by documenting that no assignable cause was identified. Where the investigation identifies a departure from an approved procedure, open a deviation record under SOP-QA-010, Handling of Deviations.
-8. The full-scale investigation is completed within 30 calendar days of opening. If that limit cannot be met, Quality Assurance documents the reason in the investigation record and the QA Manager may grant one extension of up to 15 additional calendar days.
-9. A CAPA determination is made under SOP-QA-011, Corrective and Preventive Action (CAPA).
-10. For an out-of-trend result, Quality Assurance owns the evaluation, together with the Quality Control laboratory. A result outside its established trend limits but within specification triggers a documented evaluation of the trend, the method, and the process. A full-scale batch investigation is required only when the evaluation identifies a potential impact on product quality; otherwise the evaluation is closed with Quality Assurance approval and the result is trended.
+6. Additional laboratory testing is performed only under a testing plan that Quality Assurance approves and documents in the investigation record before testing begins.
+7. The plan states the samples to be tested, the number of retests or resamples, and how the results will be evaluated.
+8. All results obtained under the plan are reported and retained. Results are not averaged for the purpose of obtaining a compliant result.
+9. The plan is not revised to continue testing after a failing result without documented Quality Assurance approval given before further testing.
+10. Conclude by assigning the most probable cause supported by the evidence, or by documenting that no assignable cause was identified. Where the investigation identifies a departure from an approved procedure, open a deviation record under SOP-QA-010, Handling of Deviations.
+11. The full-scale investigation is completed within 30 calendar days of opening. If that limit cannot be met, Quality Assurance documents the reason in the investigation record and the QA Manager may grant one extension of up to 15 additional calendar days.
+12. A CAPA determination is made under SOP-QA-011, Corrective and Preventive Action (CAPA).
 
-### 4.4 Conclude and act on the investigation
+### 4.4 Evaluate an out-of-trend result
+
+1. For an out-of-trend result, Quality Assurance owns the evaluation, together with the Quality Control laboratory.
+2. A result outside its established trend limits but within specification triggers a documented evaluation of the trend, the method, and the process.
+3. A full-scale batch investigation under section 4.3 is required only when the evaluation identifies a potential impact on product quality; otherwise the evaluation is closed with Quality Assurance approval and the result is trended.
+
+### 4.5 Conclude and act on the investigation
 
 1. Document whether the original result remains valid or is invalidated. If it is invalidated, document the scientifically sound laboratory cause supporting that conclusion.
 2. For a valid out-of-specification result showing that a drug substance fails established standards or specifications, reject the lot. Reprocessing may be performed; before acceptance and use, reprocessed material must meet applicable standards, specifications, and other relevant criteria. Quality Assurance makes these decisions as part of the Quality Unit; rejection of a lot, and any disposition of distributed product, requires QA Manager approval.

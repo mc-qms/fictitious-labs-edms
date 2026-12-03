@@ -1,6 +1,6 @@
 # SOP-QA-004 — Change Control
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -35,22 +35,23 @@ Does not cover emergency changes made to protect patients or product during an o
 ### 4.1 Propose the change
 
 1. The Requester shall describe the proposed change and its rationale.
-2. Identify the affected product, process, system, equipment, material, specification, or controlled document.
+2. The Requester shall identify the affected product, process, system, equipment, material, specification, or controlled document.
 3. The Requester and Change Owner shall identify the change's scope and relevant background information, including known interactions with other changes or parts of the control strategy.
 4. Change requests are submitted in FL-EDMS; Document Control assigns the change request number (format CR-<year>-<number>, e.g., CR-2026-007). A submission states the description and rationale, the affected products, processes, systems, equipment, materials, specifications, and documents, and the known potential impacts.
 5. Do not use this procedure for an emergency change made to protect patients or product during an ongoing event. Handle that event under SOP-QA-010, Handling of Deviations, and assess the change retrospectively.
 
 ### 4.2 Assess the change
 
-1. Before approval, assess every change for its impact on product quality, patient safety, and the validated state. Make the depth of the assessment proportionate to the risk.
+1. Before approval, the Change Owner shall assess every change for its impact on product quality, patient safety, and the validated state. Make the depth of the assessment proportionate to the risk.
 2. The Change Owner shall coordinate a science- and knowledge-based assessment. Consider the potential consequences of the change and of not making it, relevant uncertainty and assumptions, and whether the available evidence is sufficient to support the decision.
-3. Assess impacts on affected products and processes, the control strategy, specifications, materials, equipment, systems, and controlled documents. Consider concurrent changes and whether risk controls introduce new risks or increase existing risks.
-4. For equipment, facility, or utility changes, assess relevant design and product-contact considerations, qualification scope, calibration, and preventive maintenance. For computer systems or computer-controlled equipment, assess software and hardware design, intended use, validation needs, critical performance, and electronic record and signature reliability.
-5. For manufacturing-process changes, determine the needed verification, qualification, or validation, including follow-up monitoring or sampling where supported by the assessment. Consider supplier or contract-manufacturer impacts and variability in starting materials.
-6. Determine what existing or new data, tests, or studies are needed to support the change.
-7. Where studies are needed, define their methods and acceptance criteria before execution. The site's risk-assessment method is the Major/Minor classification of Section 4.3, supported by the documented science- and risk-based rationale of this section; a change is acceptable only when Quality Assurance determines that the residual risk to product quality is acceptable with the planned controls in place.
-8. If the change affects a specification, standard, sampling plan, test procedure, or other laboratory control, the organizational unit responsible for that laboratory control drafts the change — for laboratory controls, the Quality Control laboratory.
-9. Quality Assurance shall review the assessment. Approval of the change follows classification, under section 4.3.
+3. The Change Owner shall assess impacts on affected products and processes, the control strategy, specifications, materials, equipment, systems, and controlled documents. Consider concurrent changes and whether risk controls introduce new risks or increase existing risks.
+4. For equipment, facility, or utility changes, the Change Owner shall assess relevant design and product-contact considerations, qualification scope, calibration, and preventive maintenance. For computer systems or computer-controlled equipment, assess software and hardware design, intended use, validation needs, critical performance, and electronic record and signature reliability.
+5. For manufacturing-process changes, the Change Owner shall determine the needed verification, qualification, or validation, including follow-up monitoring or sampling where supported by the assessment. Consider supplier or contract-manufacturer impacts and variability in starting materials.
+6. The Change Owner shall determine what existing or new data, tests, or studies are needed to support the change.
+7. Where studies are needed, define their methods and acceptance criteria before execution. The site's risk-assessment method is the Major/Minor classification of Section 4.3, supported by the documented science- and risk-based rationale of this section.
+8. A change is acceptable only when Quality Assurance determines that the residual risk to product quality is acceptable with the planned controls in place.
+9. If the change affects a specification, standard, sampling plan, test procedure, or other laboratory control, the organizational unit responsible for that laboratory control drafts the change — for laboratory controls, the Quality Control laboratory.
+10. Quality Assurance shall review the assessment. Approval of the change follows classification, under section 4.3.
 
 ### 4.3 Determine the approval and regulatory route
 
@@ -71,7 +72,7 @@ Does not cover emergency changes made to protect patients or product during an o
 4. Implement the change in accordance with the approved assessment and supporting protocols. If results fail acceptance criteria, conditions are not met, or unanticipated risks arise, do not proceed under the approved plan.
 5. The Change Owner shall coordinate reassessment of the change.
 6. Quality Assurance decides the revised controls and regulatory route — with the QA Manager, for a Major change — and Quality Assurance authorizes implementation to resume.
-7. Obtain the required approvals and meet applicable regulatory requirements before further implementation.
+7. The Change Owner shall obtain the required approvals and meet applicable regulatory requirements before further implementation.
 8. Communicate approved changes to affected personnel and relevant manufacturing stakeholders. Ensure that Quality Assurance, which is responsible for batch release, is aware of all relevant changes.
 9. Quality Assurance determines whether a change requires disposition of in-process or released lots; the trigger for that determination is any change affecting an in-process or released lot, or the release process itself.
 

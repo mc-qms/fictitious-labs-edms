@@ -35,26 +35,26 @@
    "version": "2.1"
   },
   {
-   "change_note": "Adopted Nov 21, 2026: built with the Procedure Machine in established mode (Mode 1) from EU GMP Annex 15 (Principle, General, and sections 1-4), an ICH Q10 excerpt, and the company's own fixing passages (SOP-QA-016 sections 3, 4.2 item 7, and 5; SOP-QA-020 section 4.4 items 1-4; SOP-QA-026 section 4.1 items 1 and 3; the validation family's scope statements); no Genesis topic exists for a validation master plan. Three earlier Mode 1 attempts the same day stopped before drafting: source sets of ~393K, ~181K, and ~108K chars built packets over the app's ~20,000-token cap (~69K, ~27.9K, ~22.6K tokens). This run's minimal source set (~40K chars) built an 8,216-token packet (session demo-55ae363a). Resolved to Fictitious Labs specifics from the company ledger: QA Manager approval, contents per SOP-QA-016 section 4.2 item 7, and the protocol and report formats and stage-applicability criteria defined in the plan itself, as SOP-QA-020 section 4.4 assigns them to it. 11 author-input markers and 1 internal placeholder resolved. Renumbered PLN-001 on Nov 23, 2026: the plan now carries the PLN number the SOP-QA-003 scheme assigns to plans. VMP-001 was retained as a grandfathered exception when the scheme was established on Nov 22, 2026; the exception has been removed.",
-   "effective_date": "2026-03-02",
+   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, improvement round 1): section 6 deviation mechanics reduced to a pointer to SOP-QA-010; the section 4 Quality Assurance entry split into sub-bullets; the Validation Engineer role restated as the Validation function throughout; SOP-QA-025 added to References.",
+   "effective_date": "2026-12-03",
    "file": "docs/pln-001.md",
    "number": "PLN-001",
    "owner": "Quality Assurance",
    "status": "Effective",
    "title": "Validation Master Plan",
    "type": "Plan",
-   "version": "1.0"
+   "version": "1.1"
   },
   {
-   "change_note": "Adopted Nov 20, 2026: Procedure Machine Genesis draft resolved to Fictitious Labs specifics (Quality Unit routing, retention schedule, SOP-QA-003 Document Control, Part 11 scope determinations); Discussion Draft appendix removed. Editorial remediation 2026-11-21: steps split to one action per step; role terms clarified (QA/QC). Revision 1.1, Dec 2, 2026 (library cold-read pass): removed the section 4.6 restatement of the sections 4.1 to 4.5 rules and replaced it with a pointer.",
-   "effective_date": "2026-03-02",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 1): the 21 CFR 211.182 approval rule is stated once, in the section 4.5 workflow; the circular section 4.5 paragraph is deleted; section 4.4 closed-system and electronic-signature controls are broken into bullets.",
+   "effective_date": "2026-12-03",
    "file": "docs/sop-qa-001.md",
    "number": "SOP-QA-001",
    "owner": "Quality Assurance",
    "status": "Effective",
    "title": "Good Documentation Practices",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
    "change_note": "Initial issue.",
@@ -68,59 +68,59 @@
    "version": "1.0"
   },
   {
-   "change_note": "Adopted Nov 20, 2026: Procedure Machine Genesis draft resolved to Fictitious Labs specifics (FL-EDMS administration and document numbering, QA approval with QA Manager approval of quality-system SOPs, biennial periodic review, revisions through SOP-QA-004); Discussion Draft appendix removed. Editorial remediation 2026-11-21: steps split to one action per step; role terms clarified (QA/QC). Revision 2.0, Nov 22, 2026: section 4.1 now defines the full numbering scheme (policies POL; procedures SOP; work instructions WI; test methods TM; forms FRM; specifications SPEC; plans PLN; function codes QA, QC, RA, MF), on the document-type model in use at Veeva-based quality systems. The scheme previously named only SOP, TM, and FRM numbers, although VMP-001 and the Nov 22, 2026 additions sat outside it. Under the scheme, CCS-001 is reclassified as SOP-QA-029 and PI-001 is renumbered WI-MF-001; VMP-001 retains its established number. Revision 3.0, Nov 23, 2026: the grandfathered exception for the Validation Master Plan's former number is removed from section 4.1; the plan is renumbered PLN-001 under the scheme. Revision 3.1, Dec 2, 2026 (library cold-read pass): corrected the specification numbering scheme to SPEC-<number>.",
-   "effective_date": "2026-11-23",
+   "change_note": "Revision 3.2, Dec 3, 2026 (library cold-read pass, improvement round 1): the numbering scheme is given its own list in section 4.1; the 21 CFR 211.22(c) approval authority is stated once, at section 4.3; section 4.7 periodic review reworded to each owner reviewing their own documents, prompted by FL-EDMS.",
+   "effective_date": "2026-12-03",
    "file": "docs/sop-qa-003.md",
    "number": "SOP-QA-003",
    "owner": "Quality Assurance",
    "status": "Effective",
    "title": "Document Control",
    "type": "SOP",
-   "version": "3.1"
+   "version": "3.2"
   },
   {
-   "change_note": "Adopted Nov 20, 2026: Procedure Machine Genesis draft resolved to Fictitious Labs specifics (CR numbering, QA Major/Minor classification, QA regulatory assessment and prior-approval rule, implementation verification and closure); Discussion Draft appendix removed. Editorial remediation 2026-11-21: steps split to one action per step; role terms clarified (QA/QC). Revision 1.1, Dec 2, 2026 (library cold-read pass): reconciled change approval: the approval chain is stated once in section 4.3, section 3 points to it, and section 4.2 step 9 no longer approves before classification.",
-   "effective_date": "2026-03-02",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 1): actors named in the assessment and implementation steps that lacked them; section 4.2 step 7 split so the acceptability criterion stands as its own step.",
+   "effective_date": "2026-12-03",
    "file": "docs/sop-qa-004.md",
    "number": "SOP-QA-004",
    "owner": "Quality Assurance",
    "status": "Effective",
    "title": "Change Control",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
-   "change_note": "Adopted Nov 20, 2026: Procedure Machine Genesis draft resolved to Fictitious Labs specifics (FL-EDMS training matrix and training records, trainer designation and observed-performance qualification, proportionate revision retraining, monthly overdue-training review); Discussion Draft appendix removed. Editorial remediation 2026-11-21: steps split to one action per step; role terms clarified (QA/QC).",
-   "effective_date": "2026-03-02",
+   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, improvement round 1): section 3 reduced to role summaries - the retraining instruction is removed from the Supervisor entry and lives only at section 4.3, which is split into separate assessment, timing, and editorial-change steps.",
+   "effective_date": "2026-12-03",
    "file": "docs/sop-qa-005.md",
    "number": "SOP-QA-005",
    "owner": "Quality Assurance",
    "status": "Effective",
    "title": "Training and Qualification",
    "type": "SOP",
-   "version": "1.0"
+   "version": "1.1"
   },
   {
-   "change_note": "Adopted Nov 20, 2026: Procedure Machine Genesis draft resolved to Fictitious Labs specifics (Quality Assurance as the designated Quality Unit function, QA Manager final authority for rejection and for release with a dispositioned issue, FL-EDMS batch status control, master-record review list); Discussion Draft appendix removed. Editorial remediation 2026-11-21: steps split to one action per step; role terms clarified (QA/QC). Revision 1.1, Dec 2, 2026 (library cold-read pass): removed the directed conclusion at section 4.4 so the deviation impact assessment concludes what it concludes, removed a Quality Assurance duty from the Batch Record Reviewer entry, and cited SOP-QA-009 for the risk management process.",
-   "effective_date": "2026-03-02",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 1): section 4.1 assembly steps merged into one step carrying the selection rule; section 4.5 step 9 split so the recorded content list stands as its own step.",
+   "effective_date": "2026-12-03",
    "file": "docs/sop-qa-006.md",
    "number": "SOP-QA-006",
    "owner": "Quality Assurance",
    "status": "Effective",
    "title": "Batch Record Review and Product Release",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
-   "change_note": "Adopted Nov 20, 2026: Procedure Machine Genesis draft resolved to Fictitious Labs specifics (AUD numbering in FL-EDMS, risk-based annual schedule approved by the QA Manager, auditor independence, Critical/Major/Minor findings, 10-business-day report and 15-business-day response, QA closure). The Genesis packet rested on ICH Q10 and EU GMP Chapter 1: EU GMP Chapter 9 (self-inspection) could not be fetched for the run and the source library holds no US regulation text on internal audits, so no reliance on either is claimed. Discussion Draft appendix removed. Editorial remediation 2026-11-21: steps split to one action per step; role terms clarified (QA/QC). Revision 1.1, Dec 2, 2026 (library cold-read pass): reordered section 4.4 so the Auditee response precedes its acceptance.",
-   "effective_date": "2026-03-02",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 1): QA Manager given a section 3 entry; finding classifications moved out of section 4.3 step 2 into a labeled list; the management-review carry rule stated once, at section 4.6, and pointed to elsewhere; the scope exclusion shortened to external audits.",
+   "effective_date": "2026-12-03",
    "file": "docs/sop-qa-007.md",
    "number": "SOP-QA-007",
    "owner": "Quality Assurance",
    "status": "Effective",
    "title": "Internal Audit",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
    "change_note": "Adopted Nov 20, 2026: Procedure Machine Genesis draft resolved to Fictitious Labs specifics (annual review convened by the QA Manager as management representative, standing FL-EDMS inputs including APQR and audit results, actions tracked in FL-EDMS, minutes within 15 business days). The Genesis packet's device quality-system source (21 CFR Part 820) is out of frame for a biologics drug substance organization and is not relied on. Discussion Draft appendix removed. Editorial remediation 2026-11-21: steps split to one action per step; role terms clarified (QA/QC). Revision 1.1, Dec 2, 2026 (library cold-read pass): assigned the input package, minutes, and action tracking to Quality Assurance and action closure to the QA Manager in section 3, matching section 4.",
@@ -156,26 +156,26 @@
    "version": "1.1"
   },
   {
-   "change_note": "Adopted Nov 20, 2026: Procedure Machine Genesis draft resolved to Fictitious Labs specifics (CAPA numbering, initiation within 5 business days, 30-day plan, effectiveness check defined at planning and required before closure, QA Manager closure approval); Discussion Draft appendix removed. Editorial remediation 2026-11-21: steps split to one action per step; role terms clarified (QA/QC). Revision 1.1, Dec 2, 2026 (library cold-read pass): limited section 4.2 step 7 to the CAPA root-cause determination; the source investigation remains outside this procedure.",
-   "effective_date": "2026-03-02",
+   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, improvement round 1): the section 3 Quality Assurance entry compressed to a summary; section 4.2 steps 6 and 7 split (effectiveness-check definition, record fields, plan contents, deadline, approval, extensions); the CAPA-system oversight steps moved from section 4.4 to their own section 4.5.",
+   "effective_date": "2026-12-03",
    "file": "docs/sop-qa-011.md",
    "number": "SOP-QA-011",
    "owner": "Quality Assurance",
    "status": "Effective",
    "title": "Corrective and Preventive Action (CAPA)",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
-   "change_note": "Adopted Nov 20, 2026: Procedure Machine Genesis draft resolved to Fictitious Labs specifics (OOS numbering, same-business-day notification, 5-business-day laboratory phase, invalidation only by QA for a documented laboratory cause, 30-day full-scale investigation, QA hold). The Genesis packet rested on 21 CFR Part 211 and ICH Q10: FDA's OOS guidance is not in the machine's source library and EU GMP Chapter 6 could not be fetched for the run, so no reliance on either is claimed. Discussion Draft appendix removed. Editorial remediation 2026-11-21: steps split to one action per step; role terms clarified (QA/QC). Revision 1.1, Nov 25, 2026: section 4.3 rewritten to expand the full-scale (Phase II) investigation \u2014 opening mechanics and ownership, batch record review scope, associated-batch assessment, and additional laboratory testing only under a Quality Assurance-approved plan documented before testing begins; the transitional step no longer characterizes the result as valid, only as not invalidated. FDA OOS guidance (Oct 2006; rev. 1, May 2022) added to References and used as a source for this revision only; the version 1.0 Genesis basis above is unchanged. Revision 1.2, Dec 2, 2026 (library cold-read pass): corrected section 4.4 step 2 to the drug-substance case this procedure governs.",
-   "effective_date": "2026-11-25",
+   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, improvement round 1): the section 3 Quality Assurance entry split into sub-bullets, with the invalidation rule left to section 4 where it operates; Warehouse named as the quarantine holder at section 4.1 step 7; section 4.3 step 6 split into four steps; the out-of-trend evaluation given its own section 4.4, and the conclusion section renumbered 4.5.",
+   "effective_date": "2026-12-03",
    "file": "docs/sop-qa-012.md",
    "number": "SOP-QA-012",
    "owner": "Quality Assurance",
    "status": "Effective",
    "title": "Out-of-Specification (OOS) Investigation",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
    "change_note": "Adopted Nov 20, 2026: Procedure Machine Genesis draft resolved to Fictitious Labs specifics (COMP numbering in FL-EDMS, entry within 1 business day, QA review within 5 business days, 30-day investigation and reply, QA Manager recall-escalation and closure authority, quarterly complaint review). Adverse-experience assessment set to the biologics frame (21 CFR 600.80; handoff under SOP-RA-001) in place of the draft's unapproved-drug and animal-drug citations. Discussion Draft appendix removed. Editorial remediation 2026-11-21: steps split to one action per step; role terms clarified (QA/QC). Revision 1.1, Dec 2, 2026 (library cold-read pass): reconciled the reply clocks: an interim reply within 30 calendar days of receipt where an investigation runs longer, and the final reply at closure.",

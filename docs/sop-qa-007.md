@@ -1,6 +1,6 @@
 # SOP-QA-007 — Internal Audit
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -10,7 +10,7 @@ Establish how the organization's compliance with its own procedures and with GMP
 
 Applies to planned and for-cause internal audits of every function at Fictitious Labs Inc., a US-based biologics organization manufacturing monoclonal antibody drug substance in the United States. Quality Assurance administers the audit program; every function is an auditee under it.
 
-Does not cover audits of suppliers and contractors, which follow SOP-QA-015, Supplier Quality, or regulatory inspections by authorities.
+Does not apply to external audits.
 
 ## 3. Responsibilities
 
@@ -33,7 +33,12 @@ Does not cover audits of suppliers and contractors, which follow SOP-QA-015, Sup
   - Respond to findings within the required time with investigation, actions, and dates.
 
 - **Quality Assurance**
-  - Own the audit program: maintain the audit schedule, designate auditors, review findings and responses, accept responses, and close findings. The QA Manager approves the annual schedule, authorizes for-cause audits, and receives escalations.
+  - Own the audit program: maintain the audit schedule, designate auditors, review findings and responses, accept responses, and close findings.
+
+- **QA Manager**
+  - Approve the annual audit schedule.
+  - Authorize for-cause audits.
+  - Receive escalations of overdue responses and of ineffective or repeat findings.
 
 ## 4. Procedure
 
@@ -56,7 +61,13 @@ Does not cover audits of suppliers and contractors, which follow SOP-QA-015, Sup
 ### 4.3 Record and report findings
 
 1. Record audit results and findings in FL-EDMS, the system of record for the audit program, for consideration in the pharmaceutical quality system, including its corrective and preventive action system under SOP-QA-011 and management review under SOP-QA-008.
-2. The Lead Auditor issues the audit report within 10 business days of the closing meeting, to the Auditee's management and the QA Manager. The report records the scope, objectives, and criteria; the evidence reviewed; each finding with its classification — Critical (direct impact on product quality, patient safety, or data integrity), Major (potential impact, no immediate risk), or Minor (no product impact) — and the required response date.
+2. The Lead Auditor issues the audit report within 10 business days of the closing meeting, to the Auditee's management and the QA Manager. The report records the scope, objectives, and criteria; the evidence reviewed; each finding with its classification, as defined below; and the required response date.
+
+Finding classifications:
+
+- **Critical** — direct impact on product quality, patient safety, or data integrity.
+- **Major** — potential impact, no immediate risk.
+- **Minor** — no product impact.
 3. The Lead Auditor, with Quality Assurance, assesses each finding for quality risk.
 4. The assessment is recorded with the finding.
 
@@ -65,14 +76,14 @@ Does not cover audits of suppliers and contractors, which follow SOP-QA-015, Sup
 1. Quality Assurance decides whether a finding requires investigation or a corrective and preventive action, applying the criteria of SOP-QA-011, Corrective and Preventive Action (CAPA): a structured investigation aimed at root cause, with effort, formality, and documentation in proportion to the level of risk.
 2. The Auditee responds within 15 business days of the report. The response records, for each finding, the investigation performed or planned, the corrective and preventive actions proposed, and a completion date for each action.
 3. Quality Assurance accepts the Auditee's response.
-4. Responses or actions overdue by 5 business days are escalated by Quality Assurance to the QA Manager; items that remain overdue are carried into management review under SOP-QA-008.
+4. Responses or actions overdue by 5 business days are escalated by Quality Assurance to the QA Manager; items that remain overdue are carried into management review under section 4.6.
 
 ### 4.5 Verify actions and close findings
 
 1. The Lead Auditor verifies completion of each action from objective evidence.
 2. The Lead Auditor evaluates the effectiveness of corrective and preventive actions at the check defined for the action.
 3. A finding is closed by Quality Assurance when the actions are complete, the verification evidence is recorded, and any required effectiveness check has passed.
-4. An ineffective action reopens the finding and is escalated to the QA Manager. A finding that recurs is flagged as a repeat finding in FL-EDMS and trended; findings that remain open are carried into management review under SOP-QA-008.
+4. An ineffective action reopens the finding and is escalated to the QA Manager. A finding that recurs is flagged as a repeat finding in FL-EDMS and trended; findings that remain open are carried into management review under section 4.6.
 
 ### 4.6 Review audit results
 

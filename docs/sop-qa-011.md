@@ -1,6 +1,6 @@
 # SOP-QA-011 — Corrective and Preventive Action (CAPA)
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -25,10 +25,7 @@ Does not cover the investigations that feed it, which follow SOP-QA-010, Handlin
   - Document implementation and results.
 
 - **Quality Assurance**
-  - Oversee the CAPA system.
-  - Review CAPA records.
-  - Monitor CAPA status and effectiveness.
-  - Quality Assurance reviews and approves each CAPA opening and each action plan, and approves closure; the QA Manager approves CAPA closure.
+  - Oversees, reviews, and monitors the CAPA system: oversees the system, reviews CAPA records, and monitors CAPA status and effectiveness.
 
 ## 4. Procedure
 
@@ -50,8 +47,12 @@ Does not cover the investigations that feed it, which follow SOP-QA-010, Handlin
    - A preventive action addresses the cause of a problem that could occur.
    - Fixing the instance of the problem is neither a corrective action nor a preventive action.
 5. Define actions that address the identified cause. Consider whether the actions could introduce new risks or increase existing risks. Set the level of effort and documentation in proportion to the risk, uncertainty, importance, and complexity of the issue.
-6. Define the effectiveness check in the action plan before implementing the actions. Specify the evidence, the criteria for determining whether the check is effective, and how and when the evidence will be assessed. Every CAPA must close with the effectiveness check defined when the action is planned; do not define or change the check only after the actions are complete. The CAPA record states, for the effectiveness check: the evidence to be reviewed, the objective pass criteria, the check date (a defined period after implementation), and who performs the check.
-7. The action plan states each action, its owner, its due date, and the effectiveness check. The CAPA Owner, together with Quality Assurance, completes the root-cause determination for the CAPA — using a documented root-cause method, on the conclusions of the source investigation — and the action plan within 30 calendar days of CAPA initiation. The plan is reviewed by the owner of each affected function and approved by Quality Assurance; the approval, recorded by electronic signature in FL-EDMS, authorizes implementation. Extensions to plan or action due dates require QA Manager approval.
+6. Define the effectiveness check in the action plan before implementing the actions. Specify the evidence, the criteria for determining whether the check is effective, and how and when the evidence will be assessed. Every CAPA must close with the effectiveness check defined when the action is planned; do not define or change the check only after the actions are complete.
+7. The CAPA record states, for the effectiveness check: the evidence to be reviewed, the objective pass criteria, the check date (a defined period after implementation), and who performs the check.
+8. The action plan states each action, its owner, its due date, and the effectiveness check.
+9. The CAPA Owner, together with Quality Assurance, completes the root-cause determination for the CAPA — using a documented root-cause method, on the conclusions of the source investigation — and the action plan within 30 calendar days of CAPA initiation.
+10. The plan is reviewed by the owner of each affected function and approved by Quality Assurance; the approval, recorded by electronic signature in FL-EDMS, authorizes implementation.
+11. Extensions to plan or action due dates require QA Manager approval.
 
 ### 4.3 Implement and document actions
 
@@ -73,9 +74,12 @@ Does not cover the investigations that feed it, which follow SOP-QA-010, Handlin
 4. If the check does not meet its planned criteria, document the result.
 5. The CAPA is reopened, and Quality Assurance decides the next steps — further actions, a revised effectiveness check, further investigation, or a new CAPA — and documents the decision and its rationale in the CAPA record.
 6. Close a CAPA only after its planned effectiveness check has been completed and its results documented. Quality Assurance owns the closure decision, and the QA Manager approves closure.
-7. Monitor CAPA information and trends as part of oversight of the CAPA system.
-8. Quality Assurance reviews CAPA status and trends monthly.
-9. Quality Assurance reports overdue CAPAs and adverse trends to the QA Manager, who is the escalation route for overdue actions.
+
+### 4.5 Oversee the CAPA system
+
+1. Monitor CAPA information and trends as part of oversight of the CAPA system.
+2. Quality Assurance reviews CAPA status and trends monthly.
+3. Quality Assurance reports overdue CAPAs and adverse trends to the QA Manager, who is the escalation route for overdue actions.
 
 ## 5. Records
 

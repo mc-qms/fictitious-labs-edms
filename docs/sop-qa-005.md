@@ -1,6 +1,6 @@
 # SOP-QA-005 — Training and Qualification
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -15,23 +15,21 @@ Does not cover professional licensing or continuing education outside the qualit
 ## 3. Responsibilities
 
 - **Trainee**
-  - Complete assigned training and qualification before performing the task.
-  - Do not perform a task affecting product quality until trained and qualified for that task. The training record, not the assignment, is evidence of training.
+  - Complete assigned training and qualification before performing the task (section 4.2).
   - Document completed training and qualification in the training record in FL-EDMS, by attestation recorded with the completion.
 
 - **Trainer**
   - Provide assigned training.
   - Assess whether the trainee can perform the task as required.
   - Be qualified on the task being taught and designated as a trainer by the Supervisor.
-  - Assess qualification by documented observed performance against the procedure — and, for laboratory methods, by acceptable qualification results where the method requires them.
+  - Assess qualification by documented observed performance, as section 4.2 provides.
   - Record the assessment in the training record.
 
 - **Supervisor**
   - Ensure personnel are trained and qualified before assigning them tasks that affect product quality.
   - Identify training needed for assigned duties.
-  - Arrange initial and continuing training. Training should be appropriate to the duties assigned, and its practical effectiveness should be assessed periodically.
-  - When a document revision affects a task, assess who must be retrained and on what changed. Make the assessment proportionate to the change.
-  - Manage training assignments for their personnel from the training matrix in FL-EDMS. Document Control reports overdue training monthly, and Quality Assurance reviews overdue GMP training monthly with the Supervisor.
+  - Arrange initial and continuing training.
+  - Manage training assignments for their personnel from the training matrix in FL-EDMS.
 
 ## 4. Procedure
 
@@ -47,16 +45,18 @@ Does not cover professional licensing or continuing education outside the qualit
 2. For personnel working where contamination is a hazard, provide specific training relevant to that hazard.
 3. Assess the practical effectiveness of training periodically. The Supervisor assesses each person's practical effectiveness for their assigned tasks at least annually, based on observed work and record quality, and documents the assessment in the training record in FL-EDMS.
 4. Qualification follows the assigned training: the trainee performs the task under observation.
-5. The Trainer assesses the performance against the procedure.
+5. The Trainer assesses the performance against the procedure — and, for laboratory methods, by acceptable qualification results where the method requires them.
 6. Qualification is demonstrated by the training record in FL-EDMS carrying the Trainer's assessment and the Supervisor's confirmation, each by electronic signature. Until qualification is documented in FL-EDMS, the person may perform the task only under the direct supervision of a person qualified for it.
 
 ### 4.3 Keep training current
 
 1. Provide continuing training appropriate to personnel's duties and needs.
-2. When a document revision affects a task, assess who must be retrained and what changed. Set the retraining response in proportion to the change. The Supervisor determines who must be retrained: where the revision changes how a task is performed, retraining is completed before the revision's effective date, as required by SOP-QA-003, Document Control; where the revision is editorial, read-and-understand notification is sufficient.
-3. Document Control monitors training currency from FL-EDMS.
-4. Document Control reports overdue training monthly to Supervisors and Quality Assurance.
-5. Retraining decisions and completions are documented in the training records in FL-EDMS.
+2. When a document revision affects a task, the Supervisor assesses who must be retrained and what changed, and sets the retraining response in proportion to the change.
+3. Where the revision changes how a task is performed, retraining is completed before the revision's effective date, as required by SOP-QA-003, Document Control.
+4. Where the revision is editorial, read-and-understand notification is sufficient.
+5. Document Control monitors training currency from FL-EDMS.
+6. Document Control reports overdue training monthly to Supervisors and Quality Assurance, and Quality Assurance reviews overdue GMP training monthly with the Supervisor.
+7. Retraining decisions and completions are documented in the training records in FL-EDMS.
 
 ### 4.4 Address training gaps
 

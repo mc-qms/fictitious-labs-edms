@@ -1,6 +1,6 @@
 # SOP-QA-006 — Batch Record Review and Product Release
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -34,9 +34,8 @@ Does not cover release of starting materials and components for use in productio
 ### 4.1 Identify the batch and assemble the review record
 
 1. Identify the batch under review by its batch or lot number.
-2. Assemble the batch production and control records and associated laboratory records. Include the batch's production and control information, in-process and laboratory control results, yield information, labeling control records, and records of investigations and sampling.
+2. Assemble the batch production and control records and associated laboratory records, as listed in the batch's master production and control record, together with the laboratory records for every test in the approved FL-101 specification. The master record's record list, held in FL-EDMS, is the selection rule for the review record: include the batch's production and control information, in-process and laboratory control results, yield information, labeling control records, and records of investigations and sampling.
 3. Confirm that the assembled records identify the batch and document its production and control.
-4. The reviewer assembles the records listed in the batch's master production and control record, together with the laboratory records for every test in the approved FL-101 specification. The master record's record list, held in FL-EDMS, is the selection rule for the review record.
 
 ### 4.2 Review batch production and control records
 
@@ -86,7 +85,8 @@ Does not cover release of starting materials and components for use in productio
 6. Keep the batch on hold when the review is incomplete, required information is missing, or the decision is not supported. Only Quality Assurance may place or remove a hold. Hold status is controlled in FL-EDMS and by a physical status label on the batch.
 7. Quality Assurance documents the removal of a hold in the batch record.
 8. Confirm in FL-EDMS that the batch status is no longer Hold before proceeding past a hold.
-9. Record the review and the release, rejection, or hold decision in the batch records. The decision is recorded in FL-EDMS and signed in the batch record, stating: the lot number; the reviewer's name, signature, and date; the decision (release, reject, or hold); the decision-maker's name, signature, and date; and the rationale for any rejection, hold, or explicitly dispositioned issue.
+9. Record the review and the release, rejection, or hold decision in the batch records. The decision is recorded in FL-EDMS and signed in the batch record.
+10. The record states: the lot number; the reviewer's name, signature, and date; the decision (release, reject, or hold); the decision-maker's name, signature, and date; and the rationale for any rejection, hold, or explicitly dispositioned issue.
 
 ## 5. Records
 
