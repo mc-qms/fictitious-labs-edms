@@ -1,6 +1,6 @@
 # SOP-QC-016 — Stability Program
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-12-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -14,14 +14,15 @@ Applies to registration, commitment, ongoing, and supportive stability studies a
 
 ## 3. Responsibilities
 
-- **Analyst**
-  - Record testing results and identify the methods, equipment, and samples used. Testing and calculations are verified by the QC reviewer as second-person verification, documented by the reviewer's initials and date in the record.
-
 - **Stability Coordinator**
   - A designated Quality Control role. Draft study protocols, schedule studies and sample pulls in FL-EDMS, monitor study progress and storage conditions, trend results, and draft study reports and evaluations.
 
 - **Quality Assurance**
-  - Approve every study protocol and amendment before study work begins, with the approval recorded in FL-EDMS. Approve study reports and proposed retest periods, shelf lives, and storage statements before use; the initial retest period or shelf life for a product also requires QA Manager approval. Determine, with the Stability Coordinator, the impact of deviations and storage-condition excursions on study results.
+  - Approve every study protocol and amendment before study work begins, with the approval recorded in FL-EDMS.
+  - Approve study reports and proposed retest periods, shelf lives, and storage statements before use; the initial retest period or shelf life for a product also requires QA Manager approval.
+  - Determine, with the Stability Coordinator, the impact of deviations and storage-condition excursions on study results.
+
+The Analyst responsibilities for stability studies are defined in SOP-QC-002, section 3; the Analyst performs no duties under this procedure.
 
 ## 4. Procedure
 
@@ -38,7 +39,10 @@ Applies to registration, commitment, ongoing, and supportive stability studies a
 ### 4.2 Design standards
 
 1. Select attributes that may change during storage and affect quality, safety, or efficacy. Consider relevant physical, chemical, biological, and microbiological attributes. The attributes selected for monitoring are the study's critical quality attributes.
-2. Use validated, stability-indicating test methods. For drug-substance registration studies, use stress testing to elucidate degradation pathways and intrinsic stability. Stress testing is performed on one primary batch and includes temperatures in 10 °C increments above accelerated conditions, humidity such as 75% RH or greater where appropriate, oxidation, photolysis, and hydrolysis across a wide pH range in solution or suspension; any product-specific stress-testing approach is documented in the protocol. Specific degradation products need not be examined if they are shown not to form under accelerated or long-term storage conditions.
+2. Use validated, stability-indicating test methods.
+   - For drug-substance registration studies, use stress testing to elucidate degradation pathways and intrinsic stability.
+   - Stress testing is performed on one primary batch and includes temperatures in 10 °C increments above accelerated conditions, humidity such as 75% RH or greater where appropriate, oxidation, photolysis, and hydrolysis across a wide pH range in solution or suspension; any product-specific stress-testing approach is documented in the protocol.
+   - Specific degradation products need not be examined if they are shown not to form under accelerated or long-term storage conditions.
 3. Set sample size and testing intervals using statistical criteria that provide valid estimates of stability.
 4. For registration studies on a drug substance, use at least three primary batches at a minimum of pilot scale.
 5. Use the intended production synthetic route and manufacturing method.
@@ -56,7 +60,7 @@ FL-101 drug substance is stored frozen; its long-term condition is −20 °C ± 
 14. The Stability Coordinator selects the condition for the study, based on the product's intended storage and the data to be supported.
 15. Records the selection and its basis in the study protocol.
 16. For general studies, use accelerated storage at **40 °C ± 2 °C/75% RH ± 5% RH** for 6 months, with at least three time points, including the initial and final points. A drug substance has significant change if it fails to meet specification. For a drug product, significant change includes a **5%** change in assay from the initial value, failure to meet potency criteria for biological or immunological methods, a degradation product exceeding its criterion, or failure of appearance, physical-attribute, or functionality criteria.
-17. The Stability Coordinator monitors results for approach to significant change.
+17. The Stability Coordinator reviews the results trended under SOP-QC-002, section 4.4 for approach to significant change.
 18. When results may be approaching significant change, the Stability Coordinator, with Quality Assurance approval, increases testing frequency, documented by protocol amendment.
 19. If long-term storage is at **25 °C ± 2 °C/60% RH ± 5% RH**, conduct intermediate testing at **30 °C ± 2 °C/65% RH ± 5% RH** when significant change occurs during 6 months of accelerated testing.
 20. Collect at least 6 months of intermediate data from a 12-month study at submission. No intermediate condition is needed when **30 °C ± 2 °C/65% RH ± 5% RH** is the long-term condition.
@@ -71,9 +75,9 @@ FL-101 drug substance is stored frozen; its long-term condition is −20 °C ± 
 29. Use these storage conditions: long term at **25 °C ± 2 °C/40% RH ± 5% RH** or **30 °C ± 2 °C/35% RH ± 5% RH**; intermediate at **30 °C ± 2 °C/65% RH ± 5% RH**; and accelerated at **40 °C ± 2 °C/NMT 25% RH**. No intermediate condition is needed if **30 °C ± 2 °C/35% RH ± 5% RH** is the long-term condition.
 30. When long-term storage is at **25 °C ± 2 °C/40% RH ± 5% RH**, conduct intermediate testing if a significant change other than water loss occurs during 6 months of accelerated testing. Water loss alone does not trigger intermediate testing; provide data demonstrating no significant water loss throughout the proposed shelf life at **25 °C/40% RH**.
 
-    A water loss of **5%** from the initial value after the equivalent of 3 months at **40 °C/NMT 25% RH** is significant. For containers of **1 mL or less** or unit-dose products, a threshold of **5% or more** may be appropriate if justified;
+    A water loss of **5%** from the initial value after the equivalent of 3 months at **40 °C/NMT 25% RH** is significant. For containers of **1 mL or less** or unit-dose products, a threshold of **5% or more** may be appropriate if justified.
 31. Quality Assurance determines and documents whether the alternative threshold is justified and which threshold applies to the study, in the study protocol.
-32. For drug products in impermeable containers, use any controlled or ambient humidity condition. For semi-permeable containers, use the humidity conditions specified in this section, steps 28–31.
+32. For drug products in impermeable containers, use any controlled or ambient humidity condition. For semi-permeable containers, use the humidity conditions specified in this section, step 29.
 33. Test long-term samples normally every 3 months during year 1, every 6 months during year 2, and annually thereafter.
 34. Continue long-term testing through the proposed retest period or shelf life.
 35. Use at least three time points over 6 months for accelerated testing.

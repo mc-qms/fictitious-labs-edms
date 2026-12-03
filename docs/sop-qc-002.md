@@ -1,6 +1,6 @@
 # SOP-QC-002 — Stability Testing
 
-**Fictitious Labs Inc.** · Version 2.0 · Effective 2026-12-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 2.1 · Effective 2026-12-02 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -12,7 +12,10 @@ Applies to the conduct of registration, commitment, ongoing, and supportive stab
 
 ## 3. Responsibilities
 
-The Analyst, Stability Coordinator, and Quality Assurance responsibilities for stability studies are defined in SOP-QC-016, section 3, and are not restated here. Personnel conducting studies under this procedure work to those responsibilities.
+- **Analyst**
+  - Record testing results and identify the methods, equipment, and samples used. Testing and calculations are verified by the QC reviewer as second-person verification, documented by the reviewer's initials and date in the record.
+
+The Stability Coordinator and Quality Assurance responsibilities for stability studies are defined in SOP-QC-016, section 3, and are not restated here.
 
 ## 4. Procedure
 

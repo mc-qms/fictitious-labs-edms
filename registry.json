@@ -640,7 +640,7 @@
    "version": "1.0"
   },
   {
-   "change_note": "Revised Dec 2, 2026: split into governance and execution on the adoption of ICH Q1 (Step 4, November 17, 2026), which consolidates ICH Q1A-Q1F and ICH Q5C into a single stability guideline for synthetic and biological products. Study design, evaluation, and program management moved to the new SOP-QC-016, Stability Program; this SOP now governs study conduct only: sample placement and storage, pulls, testing, and documentation. A gap assessment of v1.0 against ICH Q1 (Dec 2, 2026) is the change rationale: no v1.0 requirement was loosened, and the v1.0 reliance on ICH Q1A(R2) principles, with ICH Q5C expressly not relied on, is superseded by SOP-QC-016's adoption of ICH Q1 as the program's design basis. Version 1.0 is retained as Superseded.",
+   "change_note": "Revised Dec 2, 2026: split into governance and execution on the adoption of ICH Q1 (Step 4, November 17, 2026), which consolidates ICH Q1A-Q1F and ICH Q5C into a single stability guideline for synthetic and biological products. Study design, evaluation, and program management moved to the new SOP-QC-016, Stability Program; this SOP now governs study conduct only: sample placement and storage, pulls, testing, and documentation. A gap assessment of v1.0 against ICH Q1 (Dec 2, 2026) is the change rationale: no v1.0 requirement was loosened, and the v1.0 reliance on ICH Q1A(R2) principles, with ICH Q5C expressly not relied on, is superseded by SOP-QC-016's adoption of ICH Q1 as the program's design basis. Version 1.0 is retained as Superseded. Revision 2.1, Dec 2, 2026 (cold read, with SOP-QC-016): section 3 now defines the Analyst responsibility, moved from SOP-QC-016; the Stability Coordinator and Quality Assurance responsibilities remain defined in SOP-QC-016. No requirement changed.",
    "effective_date": "2026-12-02",
    "file": "docs/sop-qc-002.md",
    "number": "SOP-QC-002",
@@ -648,7 +648,7 @@
    "status": "Effective",
    "title": "Stability Testing",
    "type": "SOP",
-   "version": "2.0"
+   "version": "2.1"
   },
   {
    "change_note": "Adopted Nov 20, 2026: Procedure Machine Genesis draft resolved to Fictitious Labs specifics (Study Director as single protocol-owner role, QA protocol and report approval in FL-EDMS before studies begin and before method use, 95% default confidence level, failed-criterion disposition under SOP-QA-010, revalidation decisions under SOP-QA-004). Coverage note: the FDA analytical procedures and methods validation guidance could not be fetched for the run, so the draft rested on ICH Q2(R2) and ICH Q14; no reliance on the unfetched guidance is claimed. Discussion Draft appendix removed. Editorial remediation 2026-11-21: steps split to one action per step; role terms clarified (QA/QC).",
@@ -794,7 +794,7 @@
    "version": "1.0"
   },
   {
-   "change_note": "Added Dec 2, 2026: the governance half of SOP-QC-002 v1.0, issued as its own SOP when the stability program was split into governance (this SOP) and execution (SOP-QC-002 v2.0) on the adoption of the consolidated ICH Q1 (Step 4, November 17, 2026). Carries protocol design and approval, design standards (storage conditions, testing intervals, batch selection), reduced designs (bracketing and matrixing), supportive studies, evaluation and establishment of retest periods, shelf lives, and storage statements, and the commitment and ongoing program, rebased from ICH Q1A(R2) principles to ICH Q1. Fictitious Labs adopts ICH Q1 ahead of FDA implementation; 21 CFR 211.166 is unchanged.",
+   "change_note": "Added Dec 2, 2026: the governance half of SOP-QC-002 v1.0, issued as its own SOP when the stability program was split into governance (this SOP) and execution (SOP-QC-002 v2.0) on the adoption of the consolidated ICH Q1 (Step 4, November 17, 2026). Carries protocol design and approval, design standards (storage conditions, testing intervals, batch selection), reduced designs (bracketing and matrixing), supportive studies, evaluation and establishment of retest periods, shelf lives, and storage statements, and the commitment and ongoing program, rebased from ICH Q1A(R2) principles to ICH Q1. Fictitious Labs adopts ICH Q1 ahead of FDA implementation; 21 CFR 211.166 is unchanged. Revision 1.1, Dec 2, 2026 (cold read of the issued SOP): the Analyst responsibility moved to SOP-QC-002, where the testing it describes is performed; the Quality Assurance responsibilities are set out as separate duties; the significant-change step now names the review of results trended under SOP-QC-002; the stress-testing step is set out in sub-parts; the water-loss threshold paragraph and a humidity cross-reference were corrected. No requirement changed.",
    "effective_date": "2026-12-02",
    "file": "docs/sop-qc-016.md",
    "number": "SOP-QC-016",
@@ -802,7 +802,7 @@
    "status": "Effective",
    "title": "Stability Program",
    "type": "SOP",
-   "version": "1.0"
+   "version": "1.1"
   },
   {
    "change_note": "Adopted Nov 21, 2026: built with the Procedure Machine in established mode (Mode 1) from the public text of 21 CFR 600.80, 600.81, and 600.14, and resolved to Fictitious Labs specifics (AE numbering in FL-EDMS, same-business-day intake and complaint handoff, weekly literature monitoring, QA Manager reportability determinations, electronic submission to CBER as the biologics license holder, FDA-3486 deviation reporting, FL-EDMS reporting calendar). No Genesis topic exists for this procedure. Discussion Draft appendix removed. Editorial remediation 2026-11-21: steps split to one action per step; role terms clarified (QA/QC).",
