@@ -1,6 +1,6 @@
 # SOP-QA-048 — Second-Person Verification Rules
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -44,21 +44,19 @@ It sits under SOP-QA-001, Good Documentation Practices. The verifier is a second
 
 ## 5. Respond when a check disagrees
 
-1. Stop when a check fails or when your result disagrees with the performer's result.
+1. When a check fails or your result disagrees with the performer's result, contact the person who made the entry first.
 
-2. Notify your supervisor of the failure or disagreement.
+2. Have the performer correct the entry under SOP-QA-001, Good Documentation Practices, adding a comment when the reason for the correction is not obvious.
 
-3. Have the performer also notify the supervisor.
+3. A corrected entry error does not by itself hold up approval of the record.
 
-4. Do not approve the record while the discrepancy remains unresolved.
+4. Raise a deviation under SOP-QA-010, Handling of Deviations, only when the discrepancy warrants one: when it is not a simple entry error, or when the underlying result is in question.
 
-5. Investigate a discrepancy found in review under SOP-QA-010, Handling of Deviations.
-
-6. Complete the investigation before the record is approved.
+5. Where a deviation is raised, complete the investigation before the record is approved.
 
 ## 6. Control of this procedure
 
-1. Quality Assurance and the Quality Assurance Supervisor approve this procedure and each revision of it.
+1. Quality Assurance and QA Management approve this procedure and each revision of it.
 
 2. Make each revision through SOP-QA-004, Change Control.
 

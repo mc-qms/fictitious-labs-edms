@@ -1,6 +1,6 @@
 # SOP-QC-014 — Bench Instrument Operation and Daily Checks
 
-**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.4 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -73,7 +73,7 @@ State the routine checks for balances, pH meters, pipettes, and biological safet
 
 ## 7. Control of this procedure
 
-1. Quality Assurance and the Quality Control Supervisor approve this procedure and each revision of it.
+1. Quality Assurance and QC Management approve this procedure and each revision of it.
 2. Make each revision through SOP-QA-004, Change Control.
 
 ## 8. References

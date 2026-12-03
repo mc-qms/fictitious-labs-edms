@@ -1,6 +1,6 @@
 # SPEC-113 — Single-Use Bulk Container, 500 mL
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Material
 
@@ -13,7 +13,7 @@ Single-use container, nominal capacity 500 mL, into which FL-101 drug substance 
 | Identity | Part number and drawing revision verified against the qualified designation | Part number and nominal capacity (500 mL) match the qualified designation |
 | Appearance | Visual examination | No visible damage, deformation, or foreign matter |
 | Packaging integrity | Visual examination | Sterile barrier intact; no damage to packaging |
-| Sterility assurance | Supplier certificate of conformance | Gamma irradiation stated on the certificate, with a sterility assurance level of 10⁻⁶ |
+| Sterility assurance | Supplier certificate of conformance | Gamma irradiation and sterility assurance level stated on the certificate |
 | Bacterial endotoxin | Supplier certificate of conformance | < 0.25 EU/mL, container rinse |
 | Low-temperature suitability | Supplier data, on file | Container film rated by the supplier for storage at −20 °C or below |
 | Extractables | Supplier data package, on file under SOP-QA-032 | Extractables profile for the qualified container on file |

@@ -1,6 +1,6 @@
 # SOP-QA-047 — Electronic System Downtime and Paper Backup
 
-**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.4 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -62,7 +62,7 @@ Downtime forms are issued under SOP-QA-003, Document Control.
 
 ## 6. Control of this procedure
 
-1. Quality Assurance and the Quality Assurance Supervisor approve this procedure and each revision of it.
+1. Quality Assurance and QA Management approve this procedure and each revision of it.
 2. Make each revision through SOP-QA-004, Change Control.
 
 ## 7. Records

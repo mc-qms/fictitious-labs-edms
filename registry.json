@@ -563,7 +563,7 @@
    "version": "1.1"
   },
   {
-   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): Records section added (downtime forms, paper originals, and the reconciliation retained under SOP-QA-001); References heading numbered.",
+   "change_note": "Revision 1.4, Dec 3, 2026 (per Manuel's disposition of the cold-read pass): procedure approval rests with Quality Assurance and QA Management; the Quality Assurance Supervisor title is no longer used.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-047.md",
    "number": "SOP-QA-047",
@@ -571,10 +571,10 @@
    "status": "Effective",
    "title": "Electronic System Downtime and Paper Backup",
    "type": "SOP",
-   "version": "1.3"
+   "version": "1.4"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): verifier defined in section 1; section 3 routing step cites SOP-QA-006 alone.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (per Manuel's disposition of the cold-read pass): section 5 rewritten: the verifier contacts the performer first, the performer corrects the entry under SOP-QA-001 with a comment when the reason is not obvious, a corrected entry error does not by itself hold approval, and a deviation is raised only when the discrepancy warrants one; procedure approval rests with Quality Assurance and QA Management.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-048.md",
    "number": "SOP-QA-048",
@@ -582,10 +582,10 @@
    "status": "Effective",
    "title": "Second-Person Verification Rules",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): unescorted-person steps extended to visitors or contractors.",
+   "change_note": "Revision 1.3, Dec 3, 2026 (per Manuel's disposition of the cold-read pass): procedure approval rests with Quality Assurance and QA Management; the Quality Assurance Supervisor title is no longer used.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-049.md",
    "number": "SOP-QA-049",
@@ -593,7 +593,7 @@
    "status": "Effective",
    "title": "Visitor/Contractor Escort and Clock Change Adjustment",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
    "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): section 4.3 step 3 gains the unavailable-maker correction path under SOP-QA-001; SOP-QA-018 and SOP-QA-027 added to References.",
@@ -662,7 +662,7 @@
    "version": "1.3"
   },
   {
-   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): section 4.5 step 1 points to section 4.2 for storage conditions; the 24-month viability cycle surfaced as its own step in section 4.5; uninvoked SOP-QA-025 dropped from References.",
+   "change_note": "Revision 1.4, Dec 3, 2026 (per Manuel's disposition of the cold-read pass): the bank qualification, banking, WCB, and bank testing protocols are one document; every reference now names the qualification protocol.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qc-004.md",
    "number": "SOP-QC-004",
@@ -670,7 +670,7 @@
    "status": "Effective",
    "title": "Cell Bank Management",
    "type": "SOP",
-   "version": "1.3"
+   "version": "1.4"
   },
   {
    "change_note": "Revision 1.1, Dec 2, 2026 (library cold-read pass, tranche 2): retention-period retest-date attribution corrected to SOP-QC-016, Stability Program, and SOP-QC-016 added to References.",
@@ -772,7 +772,7 @@
    "version": "1.3"
   },
   {
-   "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): Responsibilities section added (Analyst performs the daily checks; Laboratory Supervisor reviews the check records); sections renumbered; pipette interval source named (as set under SOP-QA-020).",
+   "change_note": "Revision 1.4, Dec 3, 2026 (per Manuel's disposition of the cold-read pass): procedure approval rests with Quality Assurance and QC Management; the Quality Control Supervisor title is no longer used.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qc-014.md",
    "number": "SOP-QC-014",
@@ -780,10 +780,10 @@
    "status": "Effective",
    "title": "Bench Instrument Operation and Daily Checks",
    "type": "SOP",
-   "version": "1.3"
+   "version": "1.4"
   },
   {
-   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, observation round): Responsibilities section added; sections renumbered; duplicate freeze-thaw statement deleted.",
+   "change_note": "Revision 1.2, Dec 3, 2026 (per Manuel's disposition of the cold-read pass): procedure approval rests with Quality Assurance and QC Management; the Quality Control Supervisor title is no longer used.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qc-015.md",
    "number": "SOP-QC-015",
@@ -791,7 +791,7 @@
    "status": "Effective",
    "title": "QC Sample Accessioning, Thaw-Cycle Limits, and Expired Reagent Purge",
    "type": "SOP",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
    "change_note": "Added Dec 2, 2026: the governance half of SOP-QC-002 v1.0, issued as its own SOP when the stability program was split into governance (this SOP) and execution (SOP-QC-002 v2.0) on the adoption of the consolidated ICH Q1 (Step 4, November 17, 2026). Carries protocol design and approval, design standards (storage conditions, testing intervals, batch selection), reduced designs (bracketing and matrixing), supportive studies, evaluation and establishment of retest periods, shelf lives, and storage statements, and the commitment and ongoing program, rebased from ICH Q1A(R2) principles to ICH Q1. Fictitious Labs adopts ICH Q1 ahead of FDA implementation; 21 CFR 211.166 is unchanged. Revision 1.1, Dec 2, 2026 (cold read of the issued SOP): the Analyst responsibility moved to SOP-QC-002, where the testing it describes is performed; the Quality Assurance responsibilities are set out as separate duties; the significant-change step now names the review of results trended under SOP-QC-002; the stress-testing step is set out in sub-parts; the water-loss threshold paragraph and a humidity cross-reference were corrected. No requirement changed.",
@@ -882,7 +882,7 @@
    "version": "1.1"
   },
   {
-   "change_note": "Revision 1.1, Dec 3, 2026 (library cold-read pass, observation round): uncited SPEC-101 dropped from References.",
+   "change_note": "Revision 1.2, Dec 3, 2026 (per Manuel's disposition of the cold-read pass): the sterility assurance row follows SPEC-112: gamma irradiation and the sterility assurance level stated on the certificate; the pinned 10-6 value is removed.",
    "effective_date": "2026-12-03",
    "file": "docs/spec-113-v1.0.md",
    "number": "SPEC-113",
@@ -890,7 +890,7 @@
    "status": "Effective",
    "title": "Single-Use Bulk Container, 500 mL",
    "type": "Specification",
-   "version": "1.1"
+   "version": "1.2"
   },
   {
    "change_note": "Dilution changed from 1:5 to 1:10. Superseded by v3.0 on 2026-09-14. Editorial remediation 2026-11-21: steps split to one action per step; role terms clarified (QA/QC). Renumbered 2.1 \u2192 3.0 on 2026-11-21 under the whole-revision convention (effective revisions are whole numbers; draft revisions are decimals).",

@@ -1,6 +1,6 @@
 # SOP-QC-015 — QC Sample Accessioning, Thaw-Cycle Limits, and Expired Reagent Purge
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -67,7 +67,7 @@ This procedure does not govern retention samples, which are governed by SOP-QC-0
 
 ## 6. Control of this procedure
 
-1. Quality Assurance and the Quality Control Supervisor approve this procedure and each revision of it.
+1. Quality Assurance and QC Management approve this procedure and each revision of it.
 2. Make each revision through SOP-QA-004, Change Control.
 
 ## 7. References
