@@ -1,6 +1,6 @@
 # SOP-QA-048 — Second-Person Verification Rules
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -20,11 +20,7 @@ It sits under SOP-QA-001, Good Documentation Practices.
 
 5. Compare your computed result with the performer's result.
 
-6. Check only work that you personally witness or check.
-
-7. Do not co-sign work that you did not witness or check.
-
-8. Treat co-signing unwitnessed work as prohibited.
+6. Do not co-sign work that you did not personally witness or check.
 
 ## 3. Record the verification
 
@@ -38,33 +34,29 @@ It sits under SOP-QA-001, Good Documentation Practices.
 
 5. Use your initials with the meaning defined in SOP-QA-001, Good Documentation Practices.
 
-6. Understand that initials in a record mean performed, checked, or approved, as defined in that procedure.
+## 4. Route the completed QC laboratory record
 
-7. Route the completed QC laboratory record in the following order.
+1. Have the analyst complete the record first.
 
-8. Have the analyst complete the record first.
+2. Have the QC reviewer perform second-person verification second.
 
-9. Have the QC reviewer perform second-person verification second.
+3. Route the record to Quality Assurance for review and approval before batch release, per SOP-QA-001, Good Documentation Practices, and SOP-QA-006, Batch Record Review and Product Release.
 
-10. Route the record to Quality Assurance for review and approval before batch release, per SOP-QA-001, Good Documentation Practices, and SOP-QA-006, Batch Record Review and Product Release.
+## 5. Respond when a check disagrees
 
-## 4. Respond when a check disagrees
+1. Stop when a check fails or when your result disagrees with the performer's result.
 
-1. Stop when a check fails.
+2. Notify your supervisor of the failure or disagreement.
 
-2. Stop when your result disagrees with the performer's result.
+3. Have the performer also notify the supervisor.
 
-3. Notify your supervisor of the failure or disagreement.
+4. Do not approve the record while the discrepancy remains unresolved.
 
-4. Have the performer also notify the supervisor.
+5. Investigate a discrepancy found in review under SOP-QA-010, Handling of Deviations.
 
-5. Do not approve the record while the discrepancy remains unresolved.
+6. Complete the investigation before the record is approved.
 
-6. Investigate a discrepancy found in review under SOP-QA-010, Handling of Deviations.
-
-7. Complete the investigation before the record is approved.
-
-## 5. Control of this procedure
+## 6. Control of this procedure
 
 1. Quality Assurance and the Quality Assurance Supervisor approve this procedure and each revision of it.
 

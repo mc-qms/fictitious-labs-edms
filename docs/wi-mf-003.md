@@ -1,6 +1,6 @@
 # WI-MF-003 — Clean/Dirty Hold Time and Equipment Status Tagging
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Manufacturing
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Manufacturing
 
 ## 1. Purpose
 
@@ -9,42 +9,40 @@ This instruction describes how to tag equipment status and how to apply clean an
 ## 2. Tag cleaned equipment
 
 1. Apply the validated clean hold time established under SOP-QA-017, Cleaning Validation.
-2. Use no clean hold time value other than the validated value established under SOP-QA-017, Cleaning Validation.
-3. Complete a status tag when cleaning of the equipment is finished.
-4. Write CLEAN on the status tag.
-5. Write the cleaning date on the status tag.
-6. Write the cleaning time on the status tag.
-7. Write the clean hold time expiry on the status tag.
-8. Attach the completed status tag to the equipment.
-9. Check that the tag status agrees with the equipment register in FL-EDMS.
-10. Check that the cleaning date and time on the tag agree with the equipment register in FL-EDMS.
-11. Check that the clean hold time expiry on the tag agrees with the equipment register in FL-EDMS.
-12. Make each tag entry under SOP-QA-001, Good Documentation Practices.
-13. Do not use the equipment if the tag status and the equipment register in FL-EDMS disagree.
-14. Refer a disagreement between the tag status and the equipment register in FL-EDMS to Quality Assurance.
-15. Wait for Quality Assurance to resolve the difference before using the equipment.
-16. Write IN USE on the status tag when the equipment is in use.
-17. Attach the IN USE status tag to the equipment in use.
-18. Check that an IN USE tag agrees with the equipment register in FL-EDMS.
+2. Complete a status tag when cleaning of the equipment is finished.
+3. Write CLEAN on the status tag.
+4. Write the cleaning date on the status tag.
+5. Write the cleaning time on the status tag.
+6. Write the clean hold time expiry on the status tag.
+7. Attach the completed status tag to the equipment.
+8. Check that the tag status agrees with the equipment register in FL-EDMS.
+9. Check that the cleaning date and time on the tag agree with the equipment register in FL-EDMS.
+10. Check that the clean hold time expiry on the tag agrees with the equipment register in FL-EDMS.
+11. Make each tag entry under SOP-QA-001, Good Documentation Practices.
+12. Do not use the equipment if the tag status and the equipment register in FL-EDMS disagree.
+13. Refer a disagreement between the tag status and the equipment register in FL-EDMS to Quality Assurance.
+14. Wait for Quality Assurance to resolve the difference before using the equipment.
+15. Write IN USE on the status tag when the equipment is in use.
+16. Attach the IN USE status tag to the equipment in use.
+17. Check that an IN USE tag agrees with the equipment register in FL-EDMS.
 
 ## 3. Tag soiled equipment
 
 1. Apply the validated dirty hold time established under SOP-QA-017, Cleaning Validation.
-2. Use no dirty hold time value other than the validated value established under SOP-QA-017, Cleaning Validation.
-3. Complete a status tag when equipment is soiled.
-4. Write DIRTY on the status tag.
-5. Write the time soiling began on the status tag.
-6. Write the time soiling was found on the status tag if the time soiling began is not known.
-7. Attach the completed status tag to the soiled equipment.
-8. Check that the tag status agrees with the equipment register in FL-EDMS.
-9. Check that the time on the tag agrees with the equipment register in FL-EDMS.
-10. Make each tag entry under SOP-QA-001, Good Documentation Practices.
-11. Do not use the equipment if the tag status and the equipment register in FL-EDMS disagree.
-12. Refer a disagreement between the tag status and the equipment register in FL-EDMS to Quality Assurance.
-13. Wait for Quality Assurance to resolve the difference before using the equipment.
-14. Write OUT OF SERVICE on the status tag for equipment that is out of service.
-15. Attach the OUT OF SERVICE status tag to the equipment.
-16. Apply SOP-QA-020, Calibration and Preventive Maintenance, for defective equipment tagging.
+2. Complete a status tag when equipment is soiled.
+3. Write DIRTY on the status tag.
+4. Write the time soiling began on the status tag.
+5. Write the time soiling was found on the status tag if the time soiling began is not known.
+6. Attach the completed status tag to the soiled equipment.
+7. Check that the tag status agrees with the equipment register in FL-EDMS.
+8. Check that the time on the tag agrees with the equipment register in FL-EDMS.
+9. Make each tag entry under SOP-QA-001, Good Documentation Practices.
+10. Do not use the equipment if the tag status and the equipment register in FL-EDMS disagree.
+11. Refer a disagreement between the tag status and the equipment register in FL-EDMS to Quality Assurance.
+12. Wait for Quality Assurance to resolve the difference before using the equipment.
+13. Write OUT OF SERVICE on the status tag for equipment that is out of service.
+14. Attach the OUT OF SERVICE status tag to the equipment.
+15. Apply SOP-QA-020, Calibration and Preventive Maintenance, for defective equipment tagging.
 
 ## 4. Respond to an expired hold time
 

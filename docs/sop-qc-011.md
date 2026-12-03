@@ -1,6 +1,6 @@
 # SOP-QC-011 — Microbiological Media Preparation, Growth Promotion Testing, and Laboratory Autoclaves
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -59,21 +59,20 @@ Does not cover the requirements that invoke growth promotion testing in other pr
 ### 4.2 Perform growth promotion testing
 
 1. Confirm that every batch of media prepared in the laboratory receives growth promotion testing before the batch is used.
-2. Test the batch with the designated organism panel.
-3. Use the designated organism panel as the designated group of reference microorganisms including representative local isolates, per SOP-QC-001, Environmental Monitoring.
-4. Perform a sterility check of uninoculated units for the batch.
-5. Record the growth promotion results in the media record.
-6. Record the sterility check results in the media record.
-7. Compare the results against the acceptance stated in the media record.
-8. Mark the batch as accepted in the media record when the results meet the acceptance stated in the media record.
-9. Release an accepted batch for laboratory use.
-10. Test each lot of purchased ready-to-use media for growth promotion on receipt.
-11. Check whether Quality Assurance has approved reliance on the supplier's certification under SOP-QA-015, Supplier Quality, for a lot of purchased ready-to-use media.
-12. Omit receipt growth promotion testing only for a lot covered by that approved reliance.
-13. Record the basis for receipt testing or approved reliance in the media record.
-14. Note that APS media acceptance (growth promotion with the designated panel) is required by SOP-QA-024, Aseptic Processing and Media Fills.
-15. Hold media from use until its growth promotion testing is complete.
-16. Report any growth promotion failure as described in Section 4.4.
+2. Test the batch with the designated organism panel defined in SOP-QC-001, Environmental Monitoring.
+3. Perform a sterility check of uninoculated units for the batch.
+4. Record the growth promotion results in the media record.
+5. Record the sterility check results in the media record.
+6. Compare the results against the acceptance stated in the media record.
+7. Mark the batch as accepted in the media record when the results meet the acceptance stated in the media record.
+8. Release an accepted batch for laboratory use.
+9. Test each lot of purchased ready-to-use media for growth promotion on receipt.
+10. Check whether Quality Assurance has approved reliance on the supplier's certification under SOP-QA-015, Supplier Quality, for a lot of purchased ready-to-use media.
+11. Omit receipt growth promotion testing only for a lot covered by that approved reliance.
+12. Record the basis for receipt testing or approved reliance in the media record.
+Note: APS media acceptance (growth promotion with the designated panel) is required by SOP-QA-024, Aseptic Processing and Media Fills.
+13. Hold media from use until its growth promotion testing is complete.
+14. Report any growth promotion failure as described in Section 4.4.
 
 ### 4.3 Operate laboratory autoclaves
 
@@ -89,10 +88,10 @@ Does not cover the requirements that invoke growth promotion testing in other pr
 10. Record the completed cycle in the autoclave record.
 11. Perform biological-indicator testing of the cycle weekly.
 12. Record the biological-indicator result in the autoclave record.
-13. Note that weekly biological-indicator testing is the same convention as the biohazard-waste kill cycle in SOP-QA-031, Biosafety, Biohazard Waste, and Spill Response.
-14. Refer autoclave maintenance needs under SOP-QA-020, Calibration and Preventive Maintenance.
-15. Hold the sterilized media or items from use until the load record is complete.
-16. Report any biological-indicator failure as described in Section 4.4.
+Note: weekly biological-indicator testing is the same convention as the biohazard-waste kill cycle in SOP-QA-031, Biosafety, Biohazard Waste, and Spill Response.
+13. Refer autoclave maintenance needs under SOP-QA-020, Calibration and Preventive Maintenance.
+14. Hold the sterilized media or items from use until the load record is complete.
+15. Report any biological-indicator failure as described in Section 4.4.
 
 ### 4.4 Respond to a failure
 

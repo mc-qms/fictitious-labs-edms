@@ -1,6 +1,6 @@
 # SOP-QC-007 — Analytical Method Transfer and Compendial Verification
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -70,8 +70,7 @@ Compendial procedures are cited by chapter number and title only, for example US
 13. Record the acceptance criteria in the protocol before any testing begins.
 14. Prepare the transfer or verification protocol.
 15. Submit the protocol to Quality Assurance for approval.
-16. Record the Quality Assurance approval of the protocol in FL-EDMS.
-17. Confirm that the protocol approval is recorded before testing begins.
+16. Record the Quality Assurance approval of the protocol in FL-EDMS before testing begins.
 
 For a compendial verification, the protocol states the actual conditions of use at Fictitious Labs.
 Those conditions cover the laboratory's samples, matrices, equipment, and analysts.
@@ -118,13 +117,12 @@ Verification does not apply to procedures validated under SOP-QC-003, Analytical
 2. Approve the report when the acceptance criteria recorded in the protocol are met.
 3. Refer the report to the QA Manager for final Quality Assurance disposition when the acceptance criteria recorded in the protocol are not met.
 4. Record the Quality Assurance approval of the report in FL-EDMS.
-5. Confirm that the report approval is recorded in FL-EDMS.
-6. Notify the receiving laboratory of the report approval.
-7. Authorize the receiving laboratory to use the procedure for GMP testing only after the report approval is recorded.
-8. File the approved protocol in FL-EDMS.
-9. File the approved report in FL-EDMS.
-10. Refer any proposed change to the transferred or verified procedure for handling under SOP-QA-004, Change Control.
-11. Refer any proposed change to a related specification for handling under SOP-QA-028, Specification Management.
+5. Notify the receiving laboratory of the report approval.
+6. Authorize the receiving laboratory to use the procedure for GMP testing only after the report approval is recorded.
+7. File the approved protocol in FL-EDMS.
+8. File the approved report in FL-EDMS.
+9. Refer any proposed change to the transferred or verified procedure for handling under SOP-QA-004, Change Control.
+10. Refer any proposed change to a related specification for handling under SOP-QA-028, Specification Management.
 
 ## 5. Records
 

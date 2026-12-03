@@ -1,6 +1,6 @@
 # SOP-QA-021 — Annual Product Quality Review
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -72,10 +72,12 @@ For the review period defined in section 4.1, the Report Author compiles the fol
 
 1. Assess the information to determine whether the process remains consistent and whether current specifications for starting materials and finished product remain appropriate.
 2. Identify trends and opportunities for product or process improvement.
-3. The Report Author selects and interprets trend results using the information available for the product, applying the trend methods appropriate to the data — control charts and run rules where the data allow. A trend is identified for escalation when it crosses an established alert or action level or shows a sustained adverse direction. Statistical tools may support data assessment and decisions.
-4. Quality Assurance determines when statistical tools are appropriate.
-5. The methods, criteria, and assessments are documented in the report.
-6. Base risk assessments on relevant evidence, scientific knowledge, and product and process knowledge, under SOP-QA-009, Quality Risk Management. Match the effort and documentation of the assessment to the uncertainty, importance, and complexity of the issue.
+3. The Report Author selects and interprets trend results using the information available for the product, applying the trend methods appropriate to the data — control charts and run rules where the data allow.
+4. A trend is identified for escalation when it crosses an established alert or action level or shows a sustained adverse direction.
+5. Statistical tools may support data assessment and decisions.
+6. Quality Assurance determines when statistical tools are appropriate.
+7. The methods, criteria, and assessments are documented in the report.
+8. Base risk assessments on relevant evidence, scientific knowledge, and product and process knowledge, under SOP-QA-009, Quality Risk Management. Match the effort and documentation of the assessment to the uncertainty, importance, and complexity of the issue.
 
 ### 4.4 Evaluate and follow up
 

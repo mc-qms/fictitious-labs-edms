@@ -1,6 +1,6 @@
 # SOP-QA-039 — Batch and Lot Numbering and Expiration Dating
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -88,18 +88,18 @@ Does not cover batch number assignment or batch record issuance. Batch number as
 3. Assign a retest date to FL-101.
 4. Assign the retest date under SOP-QC-016, Stability Program.
 5. Base the retest date on stability data.
-6. Do not take a fixed retest period from SPEC-101, FL-101 Drug Substance Specification.
-7. Note that the specification deliberately does not fix the retest period.
-8. Record the retest date in FL-EDMS.
-9. Record the retest date on the lot record.
-10. Determine whether an expiration date is required for the lot.
-11. Calculate the expiration date from the date of manufacture where an expiration date is required.
-12. Calculate the expiration date consistent with 21 CFR 610.50.
-13. Record the expiration date in FL-EDMS.
-14. Record the expiration date on the lot record.
-15. Verify that the dating on the label matches the dating in FL-EDMS.
-16. Report any dating mismatch to Quality Assurance.
-17. Handle a dating error discovered on a record or label under SOP-QA-010, Handling of Deviations.
+
+Note: SPEC-101, FL-101 Drug Substance Specification, deliberately does not fix a retest period; do not take a fixed retest period from it.
+6. Record the retest date in FL-EDMS.
+7. Record the retest date on the lot record.
+8. Determine whether an expiration date is required for the lot.
+9. Calculate the expiration date from the date of manufacture where an expiration date is required.
+10. Calculate the expiration date consistent with 21 CFR 610.50.
+11. Record the expiration date in FL-EDMS.
+12. Record the expiration date on the lot record.
+13. Verify that the dating on the label matches the dating in FL-EDMS.
+14. Report any dating mismatch to Quality Assurance.
+15. Handle a dating error discovered on a record or label under SOP-QA-010, Handling of Deviations.
 
 ### 4.4 Control raw-material dating
 
@@ -113,16 +113,15 @@ Does not cover batch number assignment or batch record issuance. Batch number as
 8. Enter <NNNN> as the sample sequence for that year.
 9. Record the QC sample ID on the sample label.
 10. Record the QC sample ID in the laboratory record.
-11. Assign a raw-material retest date for each material lot.
-12. Have Quality Control assign the raw-material retest date.
-13. Base the raw-material retest date on the supplier's dating.
-14. Base the raw-material retest date on the material specification.
-15. Record the raw-material retest date in FL-EDMS.
-16. Record the raw-material retest date on the material record.
-17. Check the retest date before a material is issued for use.
-18. Do not use material past its retest date.
-19. Retest material past its retest date under SOP-QC-008, Raw Material Sampling, Testing, and TSE/BSE Control.
-20. Release the material for use only after retesting is complete.
+11. Quality Control assigns a raw-material retest date for each material lot.
+12. Base the raw-material retest date on the supplier's dating.
+13. Base the raw-material retest date on the material specification.
+14. Record the raw-material retest date in FL-EDMS.
+15. Record the raw-material retest date on the material record.
+16. Check the retest date before a material is issued for use.
+17. Do not use material past its retest date.
+18. Retest material past its retest date under SOP-QC-008, Raw Material Sampling, Testing, and TSE/BSE Control.
+19. Release the material for use only after retesting is complete.
 
 ## 5. Records
 

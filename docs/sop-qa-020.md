@@ -1,6 +1,6 @@
 # SOP-QA-020 — Calibration and Preventive Maintenance
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Engineering and Maintenance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Engineering and Maintenance
 
 ## 1. Purpose
 
@@ -60,7 +60,9 @@ Personnel performing qualification activities must be suitably trained and follo
 4. Quality Assurance approves the intervals for GMP-critical instruments.
 5. Calibrate by the manufacturer's method or another approved method, against standards traceable to national standards. Acceptance is the manufacturer's tolerance or the process requirement, whichever is tighter.
 6. Document a failed or out-of-tolerance result with its as-found values.
-7. The Equipment Owner, with Quality Assurance, assesses the impact on results produced since the last acceptable calibration; where product impact is possible, the result is handled under SOP-QA-010, Handling of Deviations. Quality Assurance owns the impact decision. The instrument is not returned to GMP use until it is recalibrated acceptably and the impact assessment is complete.
+7. The Equipment Owner, with Quality Assurance, assesses the impact on results produced since the last acceptable calibration.
+8. Where product impact is possible, the result is handled under SOP-QA-010, Handling of Deviations. Quality Assurance owns the impact decision.
+9. The instrument is not returned to GMP use until it is recalibrated acceptably and the impact assessment is complete.
 
 ### 4.3 Preventive maintenance
 
@@ -82,35 +84,46 @@ Personnel performing qualification activities must be suitably trained and follo
 8. Use the qualification stages determined for the equipment and its qualification plan.
 9. Which stages apply is determined by the Validation Engineer with the Equipment Owner against the criteria in PLN-001, and the determination is documented in the qualification plan.
 
-   1. **User requirements and design qualification**
-      - Define equipment requirements in a user requirements specification (URS) and/or functional specification. Include essential quality requirements and address GMP risks.
-      - Verify that the design meets the requirements.
-      - Document that the design meets the requirements.
-   2. **Factory or site acceptance testing**
-      - For novel or complex equipment, evaluate the equipment at the vendor before delivery when applicable.
-      - Before installation, confirm at the vendor site, when applicable, that the equipment meets the URS or functional specification.
-      - Where justified, complete documentation review or testing during factory acceptance testing (FAT) without repeating it at installation or operational qualification (IQ/OQ) only when transport and installation do not affect the tested functionality. Site acceptance testing (SAT) may follow receipt when appropriate.
-   3. **Installation qualification**
-      - Verify installation of components, instrumentation, equipment, pipework, and services against engineering drawings and specifications.
-      - Verify installation against predefined criteria.
-      - Collect supplier operating and working instructions and maintenance requirements.
-      - Calibrate instrumentation.
-      - Verify materials of construction.
-   4. **Operational qualification**
-      - Perform operational qualification (OQ) after IQ, or combine IQ and OQ as an installation/operation qualification (IOQ) when appropriate for equipment complexity.
-      - Test that the equipment operates as designed, including upper and lower operating limits and worst-case conditions.
-      - Following successful OQ, finalize applicable operating and cleaning procedures, operator training, and preventive maintenance requirements.
-   5. **Performance qualification**
-      - Normally perform performance qualification (PQ) after successful IQ and OQ. PQ may be performed with OQ or process validation when appropriate.
-      - Use production materials, qualified substitutes, or simulated product shown to behave equivalently under normal operating conditions and worst-case batch sizes.
-      - Justify sampling frequency used to confirm process control.
-      - Cover the intended process operating range unless documented development evidence confirms the operating ranges.
 10. Before proceeding to the next qualification stage, obtain formal authorization from Quality Assurance. Conditional authorization may be given when some acceptance criteria or deviations remain unresolved only if a documented assessment — by the Validation Engineer, accepted by Quality Assurance — finds no significant impact on the next activity.
 11. The assessment and authorization are documented in the qualification report.
 12. Record results that fail predefined acceptance criteria as deviations under SOP-QA-010, Handling of Deviations, following the qualification pathway of SOP-QA-026, Equipment, Facilities, Utilities, and Systems Qualification.
 13. Investigate results that fail predefined acceptance criteria fully under SOP-QA-010, Handling of Deviations, following the qualification pathway of SOP-QA-026, Equipment, Facilities, Utilities, and Systems Qualification. Discuss any implications for qualification in the report.
 14. Summarize results against acceptance criteria, and document the review and conclusions.
 15. Make a final recommendation on the qualification outcome.
+
+#### 4.4.1 User requirements and design qualification
+
+1. Define equipment requirements in a user requirements specification (URS) and/or functional specification. Include essential quality requirements and address GMP risks.
+2. Verify that the design meets the requirements.
+3. Document that the design meets the requirements.
+
+#### 4.4.2 Factory or site acceptance testing
+
+1. For novel or complex equipment, evaluate the equipment at the vendor before delivery when applicable.
+2. Before installation, confirm at the vendor site, when applicable, that the equipment meets the URS or functional specification.
+3. Where justified, complete documentation review or testing during factory acceptance testing (FAT) without repeating it at installation or operational qualification (IQ/OQ) only when transport and installation do not affect the tested functionality. Site acceptance testing (SAT) may follow receipt when appropriate.
+
+#### 4.4.3 Installation qualification
+
+1. Verify installation of components, instrumentation, equipment, pipework, and services against engineering drawings and specifications.
+2. Verify installation against predefined criteria.
+3. Collect supplier operating and working instructions and maintenance requirements.
+4. Calibrate instrumentation.
+5. Verify materials of construction.
+
+#### 4.4.4 Operational qualification
+
+1. Perform operational qualification (OQ) after IQ, or combine IQ and OQ as an installation/operation qualification (IOQ) when appropriate for equipment complexity.
+2. Test that the equipment operates as designed, including upper and lower operating limits and worst-case conditions.
+3. Following successful OQ, finalize applicable operating and cleaning procedures, operator training, and preventive maintenance requirements.
+
+#### 4.4.5 Performance qualification
+
+1. Normally perform performance qualification (PQ) after successful IQ and OQ. PQ may be performed with OQ or process validation when appropriate.
+2. Use production materials, qualified substitutes, or simulated product shown to behave equivalently under normal operating conditions and worst-case batch sizes.
+3. Justify sampling frequency used to confirm process control.
+4. Cover the intended process operating range unless documented development evidence confirms the operating ranges.
+
 
 ### 4.5 Requalification and changes
 

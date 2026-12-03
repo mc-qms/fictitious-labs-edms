@@ -1,6 +1,6 @@
 # SOP-QC-012 — Glassware Washing, Depyrogenation, and Endotoxin-Free Consumables
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -36,6 +36,7 @@ and consumables only.
 **Laboratory Supervisor**
 
 - Oversee washing and depyrogenation activities in the laboratory.
+- Review certificates for certified endotoxin-free consumables on receipt.
 - Review the laboratory's glassware record in FL-EDMS.
 - Confirm that glassware failing visual inspection is rewashed or removed
   from service.
@@ -93,8 +94,8 @@ and consumables only.
 2. Confirm that the delivered items are the certified endotoxin-free
    consumables purchased as such.
 3. Obtain the certificate for the delivered consumables.
-4. Provide the certificate to Quality Control for review on receipt.
-5. Complete the Quality Control review of the certificate on receipt.
+4. Provide the certificate to the Laboratory Supervisor for review on receipt.
+5. The Laboratory Supervisor completes the review of the certificate on receipt.
 6. Place the received consumables in storage after the certificate review.
 7. Record the receipt in FL-EDMS.
 

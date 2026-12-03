@@ -1,6 +1,6 @@
 # SOP-QA-009 — Quality Risk Management
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -38,6 +38,9 @@ Does not cover occupational safety risk assessments or business and financial ri
   - Approve every formal assessment.
   - Accept residual risk (with the QA Manager, where the residual risk is rated high).
 
+- **QA Manager**
+  - Approve the acceptance of residual risk rated high.
+
 ## 4. Procedure
 
 ### 4.1 Initiate and identify risks
@@ -72,8 +75,10 @@ Does not cover occupational safety risk assessments or business and financial ri
 
 ### 4.5 Review risks
 
-1. The Risk Owner reviews the assessment when a trigger occurs — a relevant change, a deviation or complaint trend, an incident, or new scientific or process knowledge — and, for product risks, at least at the annual product quality review under SOP-QA-021. Updates are versioned in FL-EDMS and re-approved by Quality Assurance; the review outcome is documented in the assessment record.
-2. When an investigation leads to corrective or preventive actions, the CAPA Owner, with Quality Assurance, assesses their effectiveness using quality risk management principles; the assessment is documented in the CAPA record under SOP-QA-011.
+1. The Risk Owner reviews the assessment when a trigger occurs — a relevant change, a deviation or complaint trend, an incident, or new scientific or process knowledge.
+2. For product risks, the Risk Owner also reviews the assessment at least at the annual product quality review under SOP-QA-021.
+3. Updates are versioned in FL-EDMS and re-approved by Quality Assurance; the review outcome is documented in the assessment record.
+4. When an investigation leads to corrective or preventive actions, the CAPA Owner, with Quality Assurance, assesses their effectiveness using quality risk management principles; the assessment is documented in the CAPA record under SOP-QA-011.
 
 ## 5. Records
 

@@ -1,6 +1,6 @@
 # SOP-QA-036 — Reprocessing, Reworking, and Returned Goods
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -53,7 +53,7 @@ Does not cover recall returns, which are handled under SOP-QA-014, Product Recal
 2. Perform the reprocessing step exactly as written when the step appears in FRM-MF-101, Master Batch Record, FL-101 Drug Substance.
 3. Record the performance of the step in the batch record.
 4. Stop the batch when a needed reprocessing step does not appear in FRM-MF-101, Master Batch Record, FL-101 Drug Substance.
-5. Raise a deviation under SOP-QA-010, Handling of Deviations for any reprocessing not written into the approved master batch record.
+5. Raise a deviation under SOP-QA-010, Handling of Deviations, for any reprocessing not written into the approved master batch record.
 6. Submit the deviation to Quality Assurance for review.
 7. Obtain prior written approval from Quality Assurance before performing the reprocessing.
 8. Perform the approved reprocessing only after the written approval is received.

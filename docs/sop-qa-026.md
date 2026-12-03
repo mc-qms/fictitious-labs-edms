@@ -1,6 +1,6 @@
 # SOP-QA-026 — Equipment, Facilities, Utilities, and Systems Qualification
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -82,14 +82,15 @@ Personnel performing qualification work follow approved procedures and are suita
 
 1. Normally perform PQ after successful IQ and OQ. PQ may be performed with OQ or with process validation where the performance evidence is generated under a representative operating load, including where qualification batches under SOP-QA-016, Process Validation, provide the performance evidence.
 2. The Validation Engineer and Quality Assurance approve a combined or differently sequenced approach, and the justification is recorded in the protocol.
-3. Select and execute PQ tests for each equipment item, facility, utility, and system in scope. For tests to which production materials apply, use production materials, qualified substitutes, or simulated product shown to behave equivalently under normal operating conditions. Include worst-case batch sizes where applicable. For facilities, utilities, or systems to which production materials or batch sizes do not apply, run the tests under simulated or actual operating loads representative of intended use — for example, utility demand conditions, or facility performance verified with environmental monitoring data under SOP-QC-001, Environmental Monitoring — as defined in the protocol from the user requirements.
-4. Justify the sampling frequency used to confirm process control, and cover the intended operating range unless documented development evidence supports a narrower range.
-5. The Validation Engineer documents the justification in the protocol, based on the risk assessment under SOP-QA-009 and on development and vendor evidence.
-6. Quality Assurance approves it with the protocol.
-7. Summarize the results against the acceptance criteria, document the review and conclusions.
-8. Make a recommendation on the qualification outcome.
-9. Before proceeding to the next qualification stage, obtain formal Quality Assurance authorization. Conditional authorization may be given only when unresolved criteria or deviations have a documented assessment, prepared by the Validation Engineer and accepted by Quality Assurance, showing no significant impact on the next activity.
-10. Document the assessment and authorization in the qualification report.
+3. Select and execute PQ tests for each equipment item, facility, utility, and system in scope. For tests to which production materials apply, use production materials, qualified substitutes, or simulated product shown to behave equivalently under normal operating conditions. Include worst-case batch sizes where applicable.
+4. For facilities, utilities, or systems to which production materials or batch sizes do not apply, run the tests under simulated or actual operating loads representative of intended use — for example, utility demand conditions, or facility performance verified with environmental monitoring data under SOP-QC-001, Environmental Monitoring — as defined in the protocol from the user requirements.
+5. Justify the sampling frequency used to confirm process control, and cover the intended operating range unless documented development evidence supports a narrower range.
+6. The Validation Engineer documents the justification in the protocol, based on the risk assessment under SOP-QA-009 and on development and vendor evidence.
+7. Quality Assurance approves it with the protocol.
+8. Summarize the results against the acceptance criteria, document the review and conclusions.
+9. Make a recommendation on the qualification outcome.
+10. Before proceeding to the next qualification stage, obtain formal Quality Assurance authorization. Conditional authorization may be given only when unresolved criteria or deviations have a documented assessment, prepared by the Validation Engineer and accepted by Quality Assurance, showing no significant impact on the next activity.
+11. Document the assessment and authorization in the qualification report.
 
 ### 4.7 Requalification and changes
 

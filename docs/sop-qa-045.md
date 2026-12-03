@@ -1,6 +1,6 @@
 # SOP-QA-045 — User Access Administration, Audit Trail Review, and Backup/Restore Verification
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -10,7 +10,7 @@ This procedure is the operational companion to the policy in SOP-QA-018, Compute
 
 Applies to computerized systems recorded in the system inventory in FL-EDMS at Fictitious Labs Inc., a US-based biologics organization manufacturing monoclonal antibody drug substance in the United States, in the following functions: Quality Assurance, Document Control. It also applies in the functions that own systems, where the System Owner for each system carries out the steps assigned to that role in this procedure.
 
-Does not cover system validation, criticality categorization, or the policy requirements themselves, which are governed by SOP-QA-018, Computer System Validation and Data Integrity; this procedure sets the operating cadence and mechanics only. Downtime working is governed by SOP-QA-047, Electronic System Downtime and Paper Backup.
+Does not cover system validation, criticality categorization, or the policy requirements themselves, which are governed by SOP-QA-018, Computer System Validation and Data Integrity; this procedure sets the operating cadence and mechanics only. Downtime working is governed by SOP-QA-047, Electronic System Downtime and Paper Backup. Laboratory record audit trails are reviewed together with the record under SOP-QA-018, Computer System Validation and Data Integrity, and are not reviewed under this procedure.
 
 ## 3. Responsibilities
 
@@ -88,7 +88,6 @@ Does not cover system validation, criticality categorization, or the policy requ
 7. Record the outcome of the review in FL-EDMS.
 8. Handle any finding from the review under SOP-QA-010, Handling of Deviations.
 9. Raise a corrective or preventive action where required under SOP-QA-011, Corrective and Preventive Action (CAPA).
-10. Note that laboratory record audit trails are reviewed together with the record and are not reviewed under this procedure.
 
 ### 4.4 Verify backups and test restoration
 

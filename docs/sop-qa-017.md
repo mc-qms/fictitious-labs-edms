@@ -1,6 +1,6 @@
 # SOP-QA-017 — Cleaning Validation
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -55,20 +55,24 @@ Does not cover routine cleaning operations themselves, which follow equipment-sp
 1. Assess carryover risks for residues of the previous product, cleaning agents, and microorganisms or endotoxins.
 2. Set product-residue carryover limits using a toxicological evaluation of the previous product where the available data allow. Use a health-based exposure limit, generally a substance-specific Permitted Daily Exposure (PDE), rather than a customary fraction of a dose.
 3. Document the limit rationale and supporting references in the risk assessment.
-4. When deriving a PDE, review available human and animal data, identify critical effects, and justify the selected point of departure and adjustment factors. If more than one PDE is derived, justify the selected value; the lowest is usually used. Account for a different route of administration when route-specific bioavailability differs and the available data support a correction. If data are unavailable and the new route may increase systemic exposure, assume 100% contaminant bioavailability.
-5. For therapeutic macromolecules and peptides, assess whether exposure to pH extremes or heat during cleaning is expected to degrade or denature the product. A PDE based on active, intact product may not be applicable in these circumstances.
-6. Where a PDE based on active, intact product is not applicable, set the limit in the risk assessment from the validated analytical capability and a documented safety factor.
-7. Assess other potential routes of cross-contamination case by case.
-8. For a genotoxic active substance with no discernible threshold, a limit dose of 1.5 µg/person/day may be applied. Use a compound-specific acceptable intake when sufficient carcinogenicity data exist, and the PDE approach when a threshold-related mechanism is sufficiently supported.
-9. Apply the product-residue limit as a maximum allowable carryover allocated across the equipment train in proportion to product-contact surface area, and consider the potential cumulative effect of residues across multiple items of equipment in the train.
-10. Establish acceptance criteria for cleaning-agent residues from the agent manufacturer's toxicological data or a PDE, applied the same way.
-11. Consider microbial and endotoxin contamination risks when developing the protocol. The company-set criteria for cleaned product-contact surfaces are: microbial recovery not more than 10 CFU/100 cm² by swab and not more than 10 CFU/100 mL by rinse, and rinse endotoxin not more than 0.25 EU/mL.
-12. Select the worst-case product, equipment location, and operating condition for the study. The worst case must represent the hardest-to-clean product, location, and condition for the group. Consider factors such as solubility, cleanability, toxicity, and potency when selecting products.
-13. Document the scientific rationale for each selection.
-14. Assess the impact of new products on the selection.
-15. For campaign manufacture, assess the effect of campaign length on cleanability.
-16. Base the study on the maximum campaign length, expressed in time and/or number of batches.
-17. Define dirty and clean hold times based on the effects of the time between manufacture and cleaning and the time between cleaning and use.
+4. When deriving a PDE, review available human and animal data and identify critical effects.
+5. Justify the selected point of departure and adjustment factors.
+6. If more than one PDE is derived, justify the selected value; the lowest is usually used.
+7. Account for a different route of administration when route-specific bioavailability differs and the available data support a correction.
+8. If data are unavailable and the new route may increase systemic exposure, assume 100% contaminant bioavailability.
+9. For therapeutic macromolecules and peptides, assess whether exposure to pH extremes or heat during cleaning is expected to degrade or denature the product. A PDE based on active, intact product may not be applicable in these circumstances.
+10. Where a PDE based on active, intact product is not applicable, set the limit in the risk assessment from the validated analytical capability and a documented safety factor.
+11. Assess other potential routes of cross-contamination case by case.
+12. For a genotoxic active substance with no discernible threshold, a limit dose of 1.5 µg/person/day may be applied. Use a compound-specific acceptable intake when sufficient carcinogenicity data exist, and the PDE approach when a threshold-related mechanism is sufficiently supported.
+13. Apply the product-residue limit as a maximum allowable carryover allocated across the equipment train in proportion to product-contact surface area, and consider the potential cumulative effect of residues across multiple items of equipment in the train.
+14. Establish acceptance criteria for cleaning-agent residues from the agent manufacturer's toxicological data or a PDE, applied the same way.
+15. Consider microbial and endotoxin contamination risks when developing the protocol. The company-set criteria for cleaned product-contact surfaces are: microbial recovery not more than 10 CFU/100 cm² by swab and not more than 10 CFU/100 mL by rinse, and rinse endotoxin not more than 0.25 EU/mL.
+16. Select the worst-case product, equipment location, and operating condition for the study. The worst case must represent the hardest-to-clean product, location, and condition for the group. Consider factors such as solubility, cleanability, toxicity, and potency when selecting products.
+17. Document the scientific rationale for each selection.
+18. Assess the impact of new products on the selection.
+19. For campaign manufacture, assess the effect of campaign length on cleanability.
+20. Base the study on the maximum campaign length, expressed in time and/or number of batches.
+21. Define dirty and clean hold times based on the effects of the time between manufacture and cleaning and the time between cleaning and use.
 
 ### 4.3 Define sampling and analytical methods
 
@@ -101,7 +105,7 @@ Does not cover routine cleaning operations themselves, which follow equipment-sp
 17. The change is approved before implementation.
 18. After implementation, evaluate the change's effectiveness where appropriate.
 19. Assess the effect of a significant protocol change on the validation.
-20. Document the assessment in the report. Do not change acceptance criteria without a documented scientific justification. Do not implement a protocol change before it is authorized.
+20. Document the assessment in the report.
 
 ### 4.5 Report, verify, and maintain the validated state
 

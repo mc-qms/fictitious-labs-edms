@@ -1,6 +1,6 @@
 # SOP-QA-042 — Chromatography Resin and Ultrafiltration Membrane Lifecycle Management
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Manufacturing
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Manufacturing
 
 ## 1. Purpose
 
@@ -86,7 +86,7 @@ Does not cover the manufacture of FL-101 itself, which is recorded in FRM-MF-101
 1. Review the cycle count in the lifecycle record before each use.
 2. Record the cycle count for each use in FRM-MF-101, Master Batch Record, FL-101 Drug Substance.
 3. Update the cycle count in the lifecycle record after each use.
-4. Measure column performance at first use.
+4. Measure column performance at first use, under section 4.1.
 5. Measure column performance at least every 10 cycles.
 6. Measure HETP as part of each column performance measurement.
 7. Measure asymmetry as part of each column performance measurement.
@@ -112,9 +112,8 @@ Does not cover the manufacture of FL-101 itself, which is recorded in FRM-MF-101
 10. Raise a change through SOP-QA-004, Change Control, to request a lifecycle extension beyond the approved maximum.
 11. State the requested extension in the change record.
 12. Obtain Quality Assurance approval for the extension before any further use.
-13. Update the lifecycle record with the approved maximum reuse cycles after an approved extension.
-14. Record the approved extension in the lifecycle record.
-15. Close the lifecycle record when the resin or membrane is permanently removed from service.
+13. Update the lifecycle record with the approved maximum reuse cycles after an approved extension, and record the approved extension in the lifecycle record.
+14. Close the lifecycle record when the resin or membrane is permanently removed from service.
 
 ## 5. Records
 

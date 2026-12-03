@@ -1,6 +1,6 @@
 # SOP-QC-004 — Cell Bank Management
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -28,10 +28,11 @@ Does not cover cell line development and clone selection research before banking
 ### 4.1 Plan the banking strategy
 
 1. Describe the banking strategy, anticipated production use, qualification criteria for each bank, and intervals for generating new banks.
-2. The banking strategy, qualification criteria, and bank-generation intervals for each bank are defined in the bank qualification protocol approved by Quality Assurance before banking; a new working cell bank is generated when projected inventory falls below two years of production supply or as the protocol directs.
-3. Use a two-tier system in which the master cell bank (MCB) supplies working cell banks (WCBs), and WCBs supply production. Fictitious Labs uses the two-tier system; a single-tier MCB system is not used.
-4. Define the in vitro cell-age limit for production and how cell age will be measured from thaw of the MCB container or containers through harvest of the production vessel.
-5. The cell-age limit, the measurement method, and any senescence limit are established in the qualification protocol. The FL-101 production line is a CHO-derived line and is not a diploid line, so no senescence limit applies to it; for any diploid line, the population-doubling level at which senescence occurs is established in the protocol before use.
+2. The banking strategy, qualification criteria, and bank-generation intervals for each bank are defined in the bank qualification protocol approved by Quality Assurance before banking.
+3. A new working cell bank is generated when projected inventory falls below two years of production supply or as the protocol directs.
+4. Use a two-tier system in which the master cell bank (MCB) supplies working cell banks (WCBs), and WCBs supply production. Fictitious Labs uses the two-tier system; a single-tier MCB system is not used.
+5. Define the in vitro cell-age limit for production and how cell age will be measured from thaw of the MCB container or containers through harvest of the production vessel.
+6. The cell-age limit, the measurement method, and any senescence limit are established in the qualification protocol. The FL-101 production line is a CHO-derived line and is not a diploid line, so no senescence limit applies to it; for any diploid line, the population-doubling level at which senescence occurs is established in the protocol before use.
 
 ### 4.2 Prepare the MCB
 
@@ -61,28 +62,27 @@ Does not cover cell line development and clone selection research before banking
 1. Test each MCB for identity and purity.
 2. Test cell stability during cultivation once for each product.
 3. Characterize each WCB for purity and limited identity. Methods and acceptance criteria are the qualified methods and criteria listed in the bank testing protocol approved by Quality Assurance.
-4. For banks of metazoan cells, test individual containers for bacteria and fungi using 1% of the total container count, but test at least two containers.
-5. Test for mycoplasma. Where 1% of the total container count is fractional, the count is rounded up to the next whole container.
+4. For banks of metazoan cells, test individual containers for bacteria and fungi using 1% of the total container count, but test at least two containers. Where 1% of the total container count is fractional, the count is rounded up to the next whole container.
+5. Test for mycoplasma.
 6. Establish a virus-testing strategy based on assessment of cell-line origin and history, materials used to generate, bank, and culture the cells, and relevant virus risks. Include broad and specific assays as warranted by that assessment. Consider assay sensitivity, specificity, and possible matrix interference.
-7. The risk assessment, selected assays, and acceptance criteria are documented in the qualification protocol by Quality Control.
-8. Approved by Quality Assurance.
-9. Test the MCB for endogenous and adventitious viruses. Virus testing is performed on the MCB; the alternative of completing testing on the WCB instead of the MCB is not used.
-10. Test WCBs for adventitious viruses.
-11. Test production cells at the limit of in vitro cell age (LIVCA) for viruses.
-12. Expand LIVCA cells from the MCB or WCB using a representative production-cell model, at small scale and/or at pilot-plant or commercial scale, to the proposed age or beyond.
-13. Test these cells once for viruses that may not have been detected in the banks. The LIVCA study design and representative production-cell model are defined in the qualification protocol.
-14. Characterize cell lines for retroviruses using testing appropriate to the line and its risk assessment. Testing may include infectivity, reverse-transcriptase activity, and transmission electron microscopy. For lines with unknown retrovirus-producing status, assess cells and clarified supernatant.
-15. Investigate positive findings with infectivity testing in relevant permissive cells. The applicable tests, methods, and criteria for interpreting results are those of the bank testing protocol.
-16. For in vitro infectivity testing, select indicator cells based on risk assessment, including cells from the species of origin, human diploid cells, and monkey kidney cells.
-17. For MCB, WCB, and LIVCA qualification, test for 28 days with at least one sub-passage at two weeks, and monitor for cytopathic, hemadsorbing, and hemagglutinating viruses. Any additional indicator cells, test methods, and acceptance criteria are those of the bank testing protocol.
-18. Select in vivo testing based on risk assessment. Where residual risk remains, retain the test or consider replacing it with non-targeted next-generation sequencing (NGS).
-19. The decision to select or replace an in vivo test is made by Quality Assurance with the Laboratory Supervisor and documented in the qualification protocol.
-20. If testing detects an adventitious virus at LIVCA, investigate the finding, including testing the MCB and WCB, to determine its source.
-21. Quality Assurance assesses the investigation findings, and the MCB and WCB are placed on QA hold in FL-EDMS until the source is determined.
-22. Assess production stability at a minimum of two points: minimal subcultivation and at or beyond the proposed in vitro cell-age limit.
-23. Use production cells expanded under pilot-plant or commercial-scale conditions.
-24. At or beyond that limit, verify relevant coding-sequence or product consistency.
-25. Support any increase to the limit with data through the proposed new limit. The product-specific study design, methods, and acceptance criteria are those of the qualification protocol.
+7. The risk assessment, selected assays, and acceptance criteria are documented in the qualification protocol by Quality Control and approved by Quality Assurance.
+8. Test the MCB for endogenous and adventitious viruses. Virus testing is performed on the MCB; the alternative of completing testing on the WCB instead of the MCB is not used.
+9. Test WCBs for adventitious viruses.
+10. Test production cells at the limit of in vitro cell age (LIVCA) for viruses.
+11. Expand LIVCA cells from the MCB or WCB using a representative production-cell model, at small scale and/or at pilot-plant or commercial scale, to the proposed age or beyond.
+12. Test these cells once for viruses that may not have been detected in the banks. The LIVCA study design and representative production-cell model are defined in the qualification protocol.
+13. Characterize cell lines for retroviruses using testing appropriate to the line and its risk assessment. Testing may include infectivity, reverse-transcriptase activity, and transmission electron microscopy. For lines with unknown retrovirus-producing status, assess cells and clarified supernatant.
+14. Investigate positive findings with infectivity testing in relevant permissive cells. The applicable tests, methods, and criteria for interpreting results are those of the bank testing protocol.
+15. For in vitro infectivity testing, select indicator cells based on risk assessment, including cells from the species of origin, human diploid cells, and monkey kidney cells.
+16. For MCB, WCB, and LIVCA qualification, test for 28 days with at least one sub-passage at two weeks, and monitor for cytopathic, hemadsorbing, and hemagglutinating viruses. Any additional indicator cells, test methods, and acceptance criteria are those of the bank testing protocol.
+17. Select in vivo testing based on risk assessment. Where residual risk remains, retain the test or consider replacing it with non-targeted next-generation sequencing (NGS).
+18. The decision to select or replace an in vivo test is made by Quality Assurance with the Laboratory Supervisor and documented in the qualification protocol.
+19. If testing detects an adventitious virus at LIVCA, investigate the finding, including testing the MCB and WCB, to determine its source.
+20. Quality Assurance assesses the investigation findings, and the MCB and WCB are placed on QA hold in FL-EDMS until the source is determined.
+21. Assess production stability at a minimum of two points: minimal subcultivation and at or beyond the proposed in vitro cell-age limit.
+22. Use production cells expanded under pilot-plant or commercial-scale conditions.
+23. At or beyond that limit, verify relevant coding-sequence or product consistency.
+24. Support any increase to the limit with data through the proposed new limit. The product-specific study design, methods, and acceptance criteria are those of the qualification protocol.
 
 ### 4.5 Store and monitor banks
 

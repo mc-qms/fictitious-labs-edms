@@ -1,6 +1,6 @@
 # SOP-QA-050 — Bound Logbook Issuance, Use, and Review
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -38,7 +38,7 @@ Does not cover batch records, which follow SOP-QA-027, Batch Record Content and 
 
 1. Make each entry in indelible ink, at the time the activity occurs, following SOP-QA-001, Good Documentation Practices.
 2. Record the date, the activity performed, the result or observation, and your initials for each entry.
-3. Correct an error with a single line through the error that leaves the original entry readable, and initial and date the correction.
+3. Correct an error under SOP-QA-001, Good Documentation Practices.
 4. Mark a page that will not be used with the word VOID written across its face. The page remains in the logbook.
 5. Rule a single diagonal line through any blank space remaining after the last entry on a page.
 6. Do not remove, tear out, or obscure any page of a logbook.

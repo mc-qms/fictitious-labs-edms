@@ -1,6 +1,6 @@
 # SOP-QA-024 — Aseptic Processing and Media Fills
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Manufacturing
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Manufacturing
 
 ## 1. Purpose
 
@@ -58,24 +58,25 @@ Does not cover terminal sterilization processes, which are validated under SOP-Q
 7. Maintain positive pressure or airflow toward lower-grade backgrounds. The guidance value for the pressure difference between adjacent grades is at least 10 Pascals.
 8. Continuously monitor critical pressure differences.
 9. Continuously record critical pressure differences.
-10. Alarm instantly on supply failure or pressure below critical set limits. Assess and justify any alarm delay; do not override a warning without assessment. Critical set limits are those established in each area's qualification.
-11. On a pressure or supply alarm the operator and the Manufacturing Supervisor respond.
-12. On a pressure or supply alarm Quality Assurance assesses product impact with SOP-QC-001, Environmental Monitoring.
-13. Any alarm-delay assessment is recorded in FL-EDMS.
-14. Assess transfers for contamination risk.
-15. Transfer items into Grade A/B unidirectionally, preferably through double-ended equipment after sterilization.
-16. If that approach is not practicable, validate a process that achieves the same objective.
-17. Transfer only approved, validated items into Grade A/B.
-18. Pre-approve exceptions, and assess their risks and mitigations before transfer. Use a QA-approved disinfection and monitoring programme for exceptions.
-19. Record the risks and mitigations for exceptions before transfer.
-20. Quality Assurance approves each exception and its risk assessment before transfer.
-21. The exception is recorded in FL-EDMS.
-22. Do not open airlock entry and exit doors at the same time.
-23. Maintain equipment, air handling, and water systems under qualification, monitoring, and planned maintenance.
-24. Sterilize direct and indirect product-contact parts used in aseptic processes.
-25. The Microbiologist assesses the potential sterility impact of unplanned maintenance on equipment critical to product sterility.
-26. The Microbiologist records the potential sterility impact of unplanned maintenance on equipment critical to product sterility.
-27. Quality Assurance approves equipment return to use after maintenance, on the assessment recorded under steps 25 and 26.
+10. Critical set limits are those established in each area's qualification.
+11. Alarm instantly on supply failure or pressure below critical set limits. Assess and justify any alarm delay; do not override a warning without assessment.
+12. On a pressure or supply alarm the operator and the Manufacturing Supervisor respond.
+13. On a pressure or supply alarm Quality Assurance assesses product impact with SOP-QC-001, Environmental Monitoring.
+14. Any alarm-delay assessment is recorded in FL-EDMS.
+15. Assess transfers for contamination risk.
+16. Transfer items into Grade A/B unidirectionally, preferably through double-ended equipment after sterilization.
+17. If that approach is not practicable, validate a process that achieves the same objective.
+18. Transfer only approved, validated items into Grade A/B.
+19. Pre-approve exceptions, and assess their risks and mitigations before transfer. Use a QA-approved disinfection and monitoring programme for exceptions.
+20. Record the risks and mitigations for exceptions before transfer.
+21. Quality Assurance approves each exception and its risk assessment before transfer.
+22. The exception is recorded in FL-EDMS.
+23. Do not open airlock entry and exit doors at the same time.
+24. Maintain equipment, air handling, and water systems under qualification, monitoring, and planned maintenance.
+25. Sterilize direct and indirect product-contact parts used in aseptic processes.
+26. The Microbiologist assesses the potential sterility impact of unplanned maintenance on equipment critical to product sterility.
+27. The Microbiologist records the potential sterility impact of unplanned maintenance on equipment critical to product sterility.
+28. Quality Assurance approves equipment return to use after maintenance, on the assessment recorded under steps 25 and 26.
 
 ### 4.3 Personnel and aseptic practices
 
@@ -172,43 +173,47 @@ Does not cover terminal sterilization processes, which are validated under SOP-Q
 1. Use APS periodically to verify aseptic controls; do not use APS as the primary means of validation. A media fill represents the process at its worst credible case.
 2. Include routine interventions, the maximum number of personnel, and the maximum process duration in the simulation; do not edit these conditions out of the simulation.
 3. Use sterile nutrient medium or a surrogate that represents relevant product-risk characteristics and does not inhibit growth.
-4. Before use, test APS media for growth promotion using a scientifically justified, designated group of reference microorganisms, including suitable representative local isolates. Testing should normally be performed by the end user. APS media are accepted for use only when growth-promotion testing passes with the designated organism panel under SOP-QC-001.
-5. Justify outsourced or supplier testing and consider transport and shipping conditions.
-6. Simulate all critical steps from sterilization or decontamination through sealing, including interventions and additional aseptic steps that cannot be performed through a filter.
-7. Substitute air for inert gas unless the simulation is intended to represent anaerobic conditions.
-8. Avoid separate unit-operation simulations unless justified and the simulations collectively cover the process.
-9. Plan each APS to cover worst-case variables, container/closure combinations, maximum holding times, suitable fill volume and headspace, media and reference organisms, local isolates, detection method, duration, shifts, interruptions, monitoring throughout the simulation, and campaign start/end risks.
-10. For sterile active substances, use a batch size representative of routine operations and include worst-case interventions and all product-contact surfaces.
-11. Evaluate all simulation materials.
-12. For initial validation, perform at least three consecutive satisfactory APS covering all shifts.
-13. Repeat APS after significant changes assessed to affect sterility assurance.
-14. Revalidate twice a year (approximately every six months) for each aseptic process, filling line, and shift.
-15. Each operator must participate in at least one successful APS annually.
-16. For manual operations, initially validate each container, closure, and equipment train; each operator must pass at least three consecutive APS, followed by one APS approximately every six months per operator.
-17. Use an APS batch size that mimics routine operation. Fill typically at least 5,000 to 10,000 units. For production batches under 5,000 units, fill at least the production-batch size.
-18. Justify the unit count in the CCS.
-19. Agitate, swirl, or invert units before incubation.
-20. Incubate all integral units.
-21. Evaluate all integral units. Exclude discarded units only under the same clearly specified circumstances used for routine filling, and never exclude more units than routine production would discard.
-22. Simulate and incubate discarded product-contact flushes unless it has been demonstrated that they do not affect sterility.
-23. Incubate units promptly in clear containers under the conditions and for the duration validated in the APS protocol approved by Quality Assurance.
-24. Trained, qualified personnel must inspect units.
-25. Use suitable reference organisms and local isolates for positive controls.
-26. Target zero growth. Any contaminated unit fails the APS.
-27. Investigate the root cause of an APS failure.
-28. Implement corrections for an APS failure.
-29. Normally perform at least three successful consecutive repeat APS after an APS failure.
-30. Review production records since the last successful APS.
-31. Assess batch sterile-breach risk since the last successful APS.
-32. Quarantine products made on the line after an APS failure until successful resolution.
-33. Quality Assurance decides the disposition of quarantined product under SOP-QA-006, Batch Record Review and Product Release, and SOP-QA-010, with QA Manager approval for release of any affected batch; successful resolution means the root cause is identified, corrections are implemented, and the required repeat APS are successful.
-34. Restrict an implicated operator until retrained and requalified.
-35. Resume production only after successful revalidation, on QA Manager authorization.
-36. Document the reconciliation of processed, incubated, and non-incubated units and the reasons for any exclusions.
-37. Record all interventions with start and end times and personnel.
-38. Record monitoring and testing data.
-39. Abort an APS only when written procedures require commercial lots to be handled similarly, and document the investigation.
-40. Repeat initial validation after extended inactivity or changes to the process, equipment, procedures, environment, or container/closure combinations that may affect asepsis.
+4. Before use, test APS media for growth promotion using a scientifically justified, designated group of reference microorganisms, including suitable representative local isolates.
+5. Testing should normally be performed by the end user.
+6. APS media are accepted for use only when growth-promotion testing passes with the designated organism panel under SOP-QC-001.
+7. Justify outsourced or supplier testing and consider transport and shipping conditions.
+8. Simulate all critical steps from sterilization or decontamination through sealing, including interventions and additional aseptic steps that cannot be performed through a filter.
+9. Substitute air for inert gas unless the simulation is intended to represent anaerobic conditions.
+10. Avoid separate unit-operation simulations unless justified and the simulations collectively cover the process.
+11. Plan each APS to cover worst-case variables, container/closure combinations, maximum holding times, suitable fill volume and headspace, media and reference organisms, local isolates, detection method, duration, shifts, interruptions, monitoring throughout the simulation, and campaign start/end risks.
+12. For sterile active substances, use a batch size representative of routine operations and include worst-case interventions and all product-contact surfaces.
+13. Evaluate all simulation materials.
+14. For initial validation, perform at least three consecutive satisfactory APS covering all shifts.
+15. Repeat APS after significant changes assessed to affect sterility assurance.
+16. Revalidate twice a year (approximately every six months) for each aseptic process, filling line, and shift.
+17. Each operator must participate in at least one successful APS annually.
+18. For manual operations, initially validate each container, closure, and equipment train; each operator must pass at least three consecutive APS, followed by one APS approximately every six months per operator.
+19. Use an APS batch size that mimics routine operation. Fill typically at least 5,000 to 10,000 units. For production batches under 5,000 units, fill at least the production-batch size.
+20. Justify the unit count in the CCS.
+21. Agitate, swirl, or invert units before incubation.
+22. Incubate all integral units.
+23. Evaluate all integral units. Exclude discarded units only under the same clearly specified circumstances used for routine filling, and never exclude more units than routine production would discard.
+24. Simulate and incubate discarded product-contact flushes unless it has been demonstrated that they do not affect sterility.
+25. Incubate units promptly in clear containers under the conditions and for the duration validated in the APS protocol approved by Quality Assurance.
+26. Trained, qualified personnel must inspect units.
+27. Use suitable reference organisms and local isolates for positive controls.
+28. Target zero growth. Any contaminated unit fails the APS.
+29. Investigate the root cause of an APS failure.
+30. Implement corrections for an APS failure.
+31. Normally perform at least three successful consecutive repeat APS after an APS failure.
+32. Review production records since the last successful APS.
+33. Assess batch sterile-breach risk since the last successful APS.
+34. Successful resolution means the root cause is identified, corrections are implemented, and the required repeat APS are successful.
+35. Quarantine products made on the line after an APS failure until successful resolution.
+36. Quality Assurance decides the disposition of quarantined product under SOP-QA-006, Batch Record Review and Product Release, and SOP-QA-010.
+37. Release of any affected batch requires QA Manager approval.
+38. Restrict an implicated operator until retrained and requalified.
+39. Resume production only after successful revalidation, on QA Manager authorization.
+40. Document the reconciliation of processed, incubated, and non-incubated units and the reasons for any exclusions.
+41. Record all interventions with start and end times and personnel.
+42. Record monitoring and testing data.
+43. Abort an APS only when written procedures require commercial lots to be handled similarly, and document the investigation.
+44. Repeat initial validation after extended inactivity or changes to the process, equipment, procedures, environment, or container/closure combinations that may affect asepsis.
 
 ### 4.8 Review, deviations, and changes
 

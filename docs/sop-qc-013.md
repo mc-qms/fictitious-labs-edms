@@ -1,10 +1,12 @@
 # SOP-QC-013 — Freezer Alarm and Power Outage Response
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Engineering and Maintenance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Engineering and Maintenance
 
 ## 1. Purpose
 
 Provide the response to a building monitoring system alarm for storage units holding cell banks, FL-101 drug substance, stability samples, and retention samples, with the assessment of the excursion governed by SOP-QA-035, Cold Chain Management and Temperature Excursion Evaluation.
+
+Storage locations: cell banks are stored in vapor-phase liquid nitrogen in the LN2 freezers; FL-101 drug substance is stored in the −20 °C ± 5 °C storage; stability samples are stored in the stability chambers and in the −20 °C ± 5 °C storage; retention samples are stored in the −20 °C ± 5 °C storage.
 
 ## 2. Responsibilities
 
@@ -36,19 +38,15 @@ Provide the response to a building monitoring system alarm for storage units hol
 9. Check the temperature of the alarmed unit.
 10. For an LN2 freezer, check the temperature against ≤ −130 °C.
 11. For a −20 °C storage unit, check the temperature against −20 °C ± 5 °C.
-12. Note that cell banks are stored in vapor-phase liquid nitrogen in the LN2 freezers.
-13. Note that FL-101 drug substance is stored in the −20 °C ± 5 °C storage.
-14. Note that stability samples are stored in the stability chambers and in the −20 °C ± 5 °C storage.
-15. Note that retention samples are stored in the −20 °C ± 5 °C storage.
-16. Determine whether the temperature can be restored within the unit's qualified holdover.
-17. Notify Quality Assurance the same business day when an excursion has occurred.
-18. Assess the excursion under SOP-QA-035, Cold Chain Management and Temperature Excursion Evaluation.
-19. Follow SOP-QC-004, Cell Bank Management, for a cell bank freezer failure.
-20. Follow SOP-QC-002, Stability Testing, for stability storage.
-21. Follow SOP-QC-005, Retention (Reserve) Samples, for retention samples.
-22. Follow SOP-QA-023, Warehouse and Distribution Control, for warehouse product storage.
-23. Record the alarm response in FL-EDMS.
-24. Record the response in accordance with SOP-QA-001, Good Documentation Practices.
+12. Determine whether the temperature can be restored within the unit's qualified holdover.
+13. Notify Quality Assurance the same business day when an excursion has occurred.
+14. Assess the excursion under SOP-QA-035, Cold Chain Management and Temperature Excursion Evaluation.
+15. Follow SOP-QC-004, Cell Bank Management, for a cell bank freezer failure.
+16. Follow SOP-QC-002, Stability Testing, for stability storage.
+17. Follow SOP-QC-005, Retention (Reserve) Samples, for retention samples.
+18. Follow SOP-QA-023, Warehouse and Distribution Control, for warehouse product storage.
+19. Record the alarm response in FL-EDMS.
+20. Record the response in accordance with SOP-QA-001, Good Documentation Practices.
 
 ## 4. Move contents to a backup unit
 
@@ -70,8 +68,7 @@ Provide the response to a building monitoring system alarm for storage units hol
 16. Record the unit the contents were moved from in FL-EDMS.
 17. Record the qualified backup unit the contents were moved to in FL-EDMS.
 18. Record the transfer in accordance with SOP-QA-001, Good Documentation Practices.
-19. Notify Quality Assurance the same business day.
-20. Assess the excursion under SOP-QA-035, Cold Chain Management and Temperature Excursion Evaluation.
+19. Notify Quality Assurance and assess the excursion as in section 3, steps 13 and 14.
 
 ## 5. Control of this procedure
 

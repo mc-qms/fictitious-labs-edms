@@ -1,6 +1,6 @@
 # SOP-QA-032 — Single-Use Systems and Extractables/Leachables
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -10,7 +10,7 @@ This procedure defines how single-use systems in product contact are qualified, 
 
 Applies to single-use components in product contact for FL-101 manufacture at Fictitious Labs Inc., a US-based biologics organization manufacturing monoclonal antibody drug substance in the United States, in the following functions: Quality Assurance, Quality Control laboratory, Manufacturing. FL-101 is a monoclonal antibody drug substance. The components in scope are bioreactor and transfer bags, tubing sets, sterile connectors, and single-use filter assemblies.
 
-Does not cover sterilizing-grade filters themselves, which are governed by SOP-QA-024, Aseptic Processing and Media Fills; this procedure governs the single-use assemblies around them. Sterilizing-grade filters remain governed by SOP-QA-024, Aseptic Processing and Media Fills, including the 0.2 µm maximum nominal pore size and integrity testing after use and before use after sterilization where the contamination control strategy requires it.
+Does not cover sterilizing-grade filters themselves, which are governed by SOP-QA-024, Aseptic Processing and Media Fills; this procedure governs the single-use assemblies around them.
 
 ## 3. Responsibilities
 

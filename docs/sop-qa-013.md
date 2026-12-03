@@ -1,6 +1,6 @@
 # SOP-QA-013 — Complaint Handling
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -96,7 +96,15 @@ Does not cover adverse-event intake and reporting for pharmacovigilance, which f
 
 ## 5. Records
 
-Complaint records (COMP-<year>-<number>) in FL-EDMS, the file designated for product complaints, including the product name and strength, lot number, complainant's name, nature of the complaint, and any reply to the complainant; where an investigation is conducted, its findings, conclusions, and follow-up; and where no investigation is conducted, the reason it was considered unnecessary and the name of the person responsible for that determination. The investigation record, or a copy, is kept at the establishment where the investigation occurred, in accordance with 21 CFR § 211.180(c). Complaint records are retained until at least 1 year after the product's expiration date or 1 year after receipt of the complaint, whichever is longer, under the retention requirements of SOP-QA-001, Good Documentation Practices.
+Complaint records (COMP-<year>-<number>) are kept in FL-EDMS, the file designated for product complaints. Each record includes:
+
+- The product name and strength, lot number, complainant's name, nature of the complaint, and any reply to the complainant.
+- Where an investigation is conducted, its findings, conclusions, and follow-up.
+- Where no investigation is conducted, the reason it was considered unnecessary and the name of the person responsible for that determination.
+
+The investigation record, or a copy, is kept at the establishment where the investigation occurred, in accordance with 21 CFR § 211.180(c).
+
+Complaint records are retained until at least 1 year after the product's expiration date or 1 year after receipt of the complaint, whichever is longer, under the retention requirements of SOP-QA-001, Good Documentation Practices.
 
 ## 6. References
 

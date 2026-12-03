@@ -1,6 +1,6 @@
 # SOP-QA-043 — HVAC, HEPA Integrity, and Differential Pressure Excursion Response
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Engineering and Maintenance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Engineering and Maintenance
 
 ## 1. Purpose
 
@@ -81,16 +81,15 @@ Does not cover facility and HVAC qualification itself, which is governed by SOP-
 
 ### 4.3 Respond to a pressure excursion
 
-1. Note the pressure alarm or reversal when it occurs.
-2. Record the pressure alarm or reversal.
-3. Notify the Manufacturing Supervisor of the alarm or reversal.
-4. Respond to the affected area as the operator and Manufacturing Supervisor.
-5. Pause production in the affected area where the excursion is sustained.
-6. Notify Quality Assurance of the excursion.
-7. Record the area affected by the excursion.
-8. Record whether production in the affected area was paused.
-9. Assess product impact together with data under SOP-QC-001, Environmental Monitoring.
-10. Handle the excursion under SOP-QA-010, Handling of Deviations.
+1. Record the pressure alarm or reversal when it occurs.
+2. Notify the Manufacturing Supervisor of the alarm or reversal.
+3. The operator and the Manufacturing Supervisor respond to the affected area.
+4. Pause production in the affected area where the excursion is sustained.
+5. Notify Quality Assurance of the excursion.
+6. Record the area affected by the excursion.
+7. Record whether production in the affected area was paused.
+8. Assess product impact together with data under SOP-QC-001, Environmental Monitoring.
+9. Handle the excursion under SOP-QA-010, Handling of Deviations.
 
 ### 4.4 Return an area to service
 
@@ -98,9 +97,6 @@ Does not cover facility and HVAC qualification itself, which is governed by SOP-
 2. Confirm product impact has been assessed together with data under SOP-QC-001, Environmental Monitoring.
 3. Obtain Quality Assurance authorization before resuming production.
 4. Resume production in the affected area only after Quality Assurance authorization.
-5. Confirm a HEPA filter removed from service for a failed test has been repaired or replaced.
-6. Confirm the repaired or replaced HEPA filter has been re-tested.
-7. Confirm Quality Assurance has approved the re-test results before returning the filter to service.
 
 ## 5. Records
 

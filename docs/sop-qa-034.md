@@ -1,10 +1,10 @@
 # SOP-QA-034 — Routine Facility Cleaning, Sanitization, and Sporicidal Rotation
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
-This procedure describes the routine cleaning, sanitization, and sporicidal rotation of classified production areas at Fictitious Labs Inc. It provides the floor-level execution steps for the cleaning and disinfection program described in Section 4.
+This procedure describes the routine cleaning, sanitization, and sporicidal rotation of classified production areas at Fictitious Labs Inc. It provides the floor-level execution steps for the cleaning and disinfection program described in SOP-QA-024, Aseptic Processing and Media Fills.
 
 ## 2. Scope
 
@@ -72,24 +72,21 @@ Complete each preparation step before starting work in the area.
 
 ### 4.2 Clean and disinfect by grade
 
-Clean each surface before disinfection, because residues and soil are removed before a disinfectant is applied.
+Clean each surface before disinfection, because residues and soil are removed before a disinfectant is applied. Disinfection frequencies: Grade B surfaces are disinfected before each production session; Grade C areas on each day of operation; Grade D areas weekly.
 
-1. Disinfect Grade B surfaces before each production session.
-2. Disinfect Grade C areas on each day of operation.
-3. Disinfect Grade D areas weekly.
-4. Remove visible residues from the surface.
-5. Remove soil from the surface.
-6. Apply the cleaning agent specified in the program to the surface.
-7. Wipe the surface with a cleaning tool dedicated to the grade of the area.
-8. Remove the cleaning agent residue from the surface.
-9. Inspect the cleaned surface.
-10. Repeat the cleaning steps for a surface with remaining visible residue.
-11. Apply the disinfectant specified in the program to the cleaned surface.
-12. Hold the disinfectant on the surface for the wet contact time stated in the program.
-13. Keep the surface wet throughout the stated wet contact time.
-14. Leave Grade A critical zones to personnel qualified for work in those zones under SOP-QA-024, Aseptic Processing and Media Fills.
-15. Keep cleaning tools dedicated to one grade within that grade.
-16. Prohibit movement of a cleaning tool to a cleaner grade.
+1. Remove visible residues from the surface.
+2. Remove soil from the surface.
+3. Apply the cleaning agent specified in the program to the surface.
+4. Wipe the surface with a cleaning tool dedicated to the grade of the area.
+5. Remove the cleaning agent residue from the surface.
+6. Inspect the cleaned surface.
+7. Repeat the cleaning steps for a surface with remaining visible residue.
+8. Apply the disinfectant specified in the program to the cleaned surface.
+9. Hold the disinfectant on the surface for the wet contact time stated in the program.
+10. Keep the surface wet throughout the stated wet contact time.
+11. Leave Grade A critical zones to personnel qualified for work in those zones under SOP-QA-024, Aseptic Processing and Media Fills.
+12. Keep cleaning tools dedicated to one grade within that grade.
+13. Prohibit movement of a cleaning tool to a cleaner grade.
 
 ### 4.3 Apply the sporicidal rotation
 

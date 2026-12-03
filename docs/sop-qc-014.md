@@ -1,6 +1,6 @@
 # SOP-QC-014 — Bench Instrument Operation and Daily Checks
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -15,12 +15,11 @@ State the routine checks for balances, pH meters, pipettes, and biological safet
 5. Use the balance only after the daily check has been performed.
 6. Record the check in the instrument record in FL-EDMS.
 7. Record the check in accordance with SOP-QA-001, Good Documentation Practices.
-8. Identify a balance that has failed its check.
-9. Take a balance that has failed its check out of service.
-10. Take the balance out of service under SOP-QA-020, Calibration and Preventive Maintenance.
+8. Record the balance checked in the instrument record in FL-EDMS.
+9. Identify a balance that has failed its check.
+10. Take a balance that has failed its check out of service under SOP-QA-020, Calibration and Preventive Maintenance.
 11. Record the failed check in the instrument record in FL-EDMS.
 12. Record the out-of-service status in the instrument record in FL-EDMS.
-13. Record the balance checked in the instrument record in FL-EDMS.
 
 ## 3. pH meters
 
@@ -57,13 +56,11 @@ State the routine checks for balances, pH meters, pipettes, and biological safet
 3. Allow the cabinet to stabilize after start-up.
 4. Use the cabinet only after it has stabilized.
 5. Select a disinfecting agent from the cleaning program in SOP-QA-034, Routine Facility Cleaning, Sanitization, and Sporicidal Rotation.
-6. Disinfect the cabinet before use with the selected agent.
-7. Complete the disinfection before use.
-8. Disinfect the cabinet after use with the selected agent.
-9. Complete the disinfection after use.
-10. Record the disinfection in the instrument record in FL-EDMS.
-11. Record the disinfection in accordance with SOP-QA-001, Good Documentation Practices.
-12. Record the agent used in the instrument record in FL-EDMS.
+6. Complete the disinfection of the cabinet with the selected agent before use.
+7. Complete the disinfection of the cabinet with the selected agent after use.
+8. Record the disinfection in the instrument record in FL-EDMS.
+9. Record the disinfection in accordance with SOP-QA-001, Good Documentation Practices.
+10. Record the agent used in the instrument record in FL-EDMS.
 
 ## 6. Control of this procedure
 

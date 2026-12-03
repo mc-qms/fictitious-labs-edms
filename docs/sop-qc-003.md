@@ -1,6 +1,6 @@
 # SOP-QC-003 — Analytical Procedure Validation
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -67,9 +67,10 @@ Examples of ranges include:
 - **Assay:** 80% of declared content, or 80% of the lower specification acceptance criterion, to 120% of declared content, or 120% of the upper specification acceptance criterion.
 - **Potency:** 20% below the lowest specification acceptance criterion to 20% above the highest specification acceptance criterion.
 - **Impurity:** the reporting threshold to 120% of the specification acceptance criterion.
-- When assay and impurity are measured in one test using one standard, demonstrate linearity from the impurity reporting level to 120% of the assay specification acceptance criterion.
 
 These are examples; select and justify the procedure-specific range in the protocol.
+
+7. When assay and impurity are measured in one test using one standard, demonstrate linearity from the impurity reporting level to 120% of the assay specification acceptance criterion.
 
 ### 4.4 Assess specificity and selectivity
 

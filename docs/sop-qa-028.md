@@ -1,6 +1,6 @@
 # SOP-QA-028 — Specification Management
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -37,7 +37,7 @@ Does not cover the validation of the analytical procedures that execute specific
 1. Identify each test the specification must contain, from the quality attributes of the product or material and the expectations of the governing regulations.
 2. Reference the analytical procedure that performs each test, including:
    - The test method number, where a numbered test method exists.
-   - The validated procedure approved under SOP-QC-003, Analytical Procedure Validation, where it does not.
+   - The validated procedure approved under SOP-QC-003, Analytical Procedure Validation, where no numbered test method exists.
 3. Propose an acceptance criterion for each test.
 4. Justify each proposed criterion in a rationale record, using the applicable data, including:
    - Process capability data from validation and routine manufacture.

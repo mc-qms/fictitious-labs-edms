@@ -1,6 +1,6 @@
 # SOP-QA-047 — Electronic System Downtime and Paper Backup
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -42,13 +42,11 @@ Downtime forms are issued under SOP-QA-003, Document Control.
 1. Take a numbered downtime form for the record to be made.
 2. Enter the record on the downtime form.
 3. Make each paper entry following SOP-QA-001, Good Documentation Practices.
-4. Correct a paper entry with a single line-through correction.
-5. Apply the N/A convention where an entry does not apply.
-6. Complete each required entry on the downtime form.
-7. Keep each completed downtime form as a paper original.
-8. Keep the paper originals together for transcription after restoration.
-9. Handle a downtime that causes a data loss under SOP-QA-010, Handling of Deviations.
-10. Handle a downtime that causes a missed GMP record under SOP-QA-010, Handling of Deviations.
+4. Complete each required entry on the downtime form.
+5. Keep each completed downtime form as a paper original.
+6. Keep the paper originals together for transcription after restoration.
+7. Handle a downtime that causes a data loss under SOP-QA-010, Handling of Deviations.
+8. Handle a downtime that causes a missed GMP record under SOP-QA-010, Handling of Deviations.
 
 ## 5. Transcribe and reconcile after restoration
 

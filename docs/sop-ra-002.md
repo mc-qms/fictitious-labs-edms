@@ -1,6 +1,6 @@
 # SOP-RA-002 — Biological Product Deviation Reporting
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Regulatory Affairs
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Regulatory Affairs
 
 ## 1. Purpose
 
@@ -10,7 +10,7 @@ This procedure describes how Regulatory Affairs reports biological product devia
 
 Applies to biological product deviation reporting for FL-101 at Fictitious Labs Inc., a US-based biologics organization manufacturing monoclonal antibody drug substance in the United States, in the following functions: Regulatory Affairs, Quality Assurance.
 
-Does not cover the assessment of whether an event is a biological product deviation requiring a report. The assessment of whether an event is a biological product deviation requiring a report is made under SOP-RA-001, Adverse Event Intake and Reporting (and SOP-QA-014, Product Recall, for recall events) and is NOT repeated here; this procedure covers the reporting mechanics only. It also does not disposition product; the underlying deviation remains governed by SOP-QA-010, Handling of Deviations.
+Does not cover the assessment of whether an event is a biological product deviation requiring a report, which is made under SOP-RA-001, Adverse Event Intake and Reporting (and SOP-QA-014, Product Recall, for recall events) and is NOT repeated here; this procedure covers the reporting mechanics only. It also does not disposition product; the underlying deviation remains governed by SOP-QA-010, Handling of Deviations.
 
 Fictitious Labs Inc. is the biologics license applicant and holder for FL-101.
 
@@ -53,15 +53,14 @@ The safety function sits in Regulatory Affairs.
 2. Confirm the record identifies the source process.
 3. Confirm the QA Manager has made the final reportability determination under SOP-RA-001, Adverse Event Intake and Reporting (or, for a recall event, under SOP-QA-014, Product Recall).
 4. Confirm the determination states the event is reportable.
-5. Stop the intake check if the determination is not present.
-6. Return the record to the referring function if the determination is not present.
-7. Record the date Fictitious Labs Inc. acquired information reasonably suggesting that a reportable event occurred.
-8. Treat that date as the start of the reporting clock.
-9. Calculate the submission deadline as 45 calendar days from that date.
-10. Assign a case reference to the report.
-11. Enter the case reference in the reporting calendar in FL-EDMS.
-12. Enter the submission deadline in the reporting calendar in FL-EDMS.
-13. Record the source process in the reporting calendar in FL-EDMS.
+5. Stop the intake check and return the record to the referring function if the determination is not present.
+6. Record the date Fictitious Labs Inc. acquired information reasonably suggesting that a reportable event occurred.
+7. Treat that date as the start of the reporting clock.
+8. Calculate the submission deadline as 45 calendar days from that date.
+9. Assign a case reference to the report.
+10. Enter the case reference in the reporting calendar in FL-EDMS.
+11. Enter the submission deadline in the reporting calendar in FL-EDMS.
+12. Record the source process in the reporting calendar in FL-EDMS.
 
 ### 4.2 Prepare Form FDA 3486
 

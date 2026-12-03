@@ -1,6 +1,6 @@
 # SOP-QA-029 — Contamination Control Strategy
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Manufacturing
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Manufacturing
 
 ## 1. Purpose
 
@@ -9,6 +9,8 @@ State the contamination control strategy for aseptic manufacture of FL-101 drug 
 ## 2. Basis
 
 Sterility is built into the process; it is not created by testing. Contamination risks are identified, evaluated, and controlled by quality risk management under SOP-QA-009, Quality Risk Management, considering personnel, materials, equipment, utilities, premises, and process activities as sources of microbial, particulate, and endotoxin contamination.
+
+Manufacturing maintains this strategy, with input from QC Microbiology; Quality Assurance approves it and reviews it at least annually, under SOP-QA-024, Aseptic Processing and Media Fills.
 
 ## 3. Strategy elements
 

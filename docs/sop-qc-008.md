@@ -1,6 +1,6 @@
 # SOP-QC-008 — Raw Material Sampling, Testing, and TSE/BSE Control
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -113,19 +113,18 @@ Does not cover the creation or approval of specifications, which follows SOP-QA-
 3. Maintain the animal-derived materials register in FL-EDMS.
 4. Treat the cell culture media used for the FL-101 CHO-derived production cell line as a principal animal-origin concern.
 5. Treat the supplements used for the FL-101 CHO-derived production cell line as a principal animal-origin concern.
-6. Confirm FL-101 is a monoclonal antibody drug substance expressed in a CHO-derived cell line.
-7. Retrieve the supplier TSE/BSE certification for the material.
-8. File the supplier TSE/BSE certification under SOP-QA-015, Supplier Quality.
-9. Prepare a TSE/BSE risk assessment for the material.
-10. Follow the risk categorization approach of EMA/410/01 in the assessment.
-11. Submit the TSE/BSE risk assessment to Quality Assurance.
-12. Obtain Quality Assurance approval of the TSE/BSE risk assessment.
-13. Withhold the material from use until Quality Assurance has approved the assessment.
-14. Withhold the material from use until the supplier TSE/BSE certification is on file.
-15. Release the material for use only after each condition in this section is met.
-16. Update the animal-derived materials register when a new material of animal origin is introduced.
-17. Update the animal-derived materials register when a supplier of a listed material changes.
-18. Reassess the TSE/BSE risk when a supplier of a listed material changes.
+6. Retrieve the supplier TSE/BSE certification for the material.
+7. File the supplier TSE/BSE certification under SOP-QA-015, Supplier Quality.
+8. Prepare a TSE/BSE risk assessment for the material.
+9. Follow the risk categorization approach of EMA/410/01 in the assessment.
+10. Submit the TSE/BSE risk assessment to Quality Assurance.
+11. Obtain Quality Assurance approval of the TSE/BSE risk assessment.
+12. Withhold the material from use until Quality Assurance has approved the assessment.
+13. Withhold the material from use until the supplier TSE/BSE certification is on file.
+14. Release the material for use only after each condition in this section is met.
+15. Update the animal-derived materials register when a new material of animal origin is introduced.
+16. Update the animal-derived materials register when a supplier of a listed material changes.
+17. Reassess the TSE/BSE risk when a supplier of a listed material changes.
 
 ## 5. Records
 

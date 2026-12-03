@@ -1,6 +1,6 @@
 # SOP-QA-038 — Signature Log, Authorized Signatories, and Delegation of Authority
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -51,12 +51,13 @@ Does not cover electronic signatures. Electronic signatures in FL-EDMS follow SO
 4. Document Control records the person's initials in the entry.
 5. Document Control records the person's function in the entry.
 6. Document Control records the period the entry is effective in the entry.
-7. The function supervisor confirms the person's training under SOP-QA-005, Training and Qualification, qualifies the person for the records the person will sign.
-8. Document Control adds the person to the log only after the confirmation in step 7 is received.
-9. Document Control removes the entry when the person leaves the company.
-10. Document Control removes the entry when the person changes function.
-11. Document Control records a new entry when a person changes function and is qualified to sign in the new function.
-12. Document Control keeps superseded entries retrievable in FL-EDMS for verification of records signed during the period the entry was effective.
+7. The function supervisor confirms the person's training under SOP-QA-005, Training and Qualification.
+8. The function supervisor qualifies the person for the records the person will sign.
+9. Document Control adds the person to the log only after the confirmation in step 7 is received.
+10. Document Control removes the entry when the person leaves the company.
+11. Document Control removes the entry when the person changes function.
+12. Document Control records a new entry when a person changes function and is qualified to sign in the new function.
+13. Document Control keeps superseded entries retrievable in FL-EDMS for verification of records signed during the period the entry was effective.
 
 ### 4.2 Sign and approve records
 
@@ -69,9 +70,8 @@ Does not cover electronic signatures. Electronic signatures in FL-EDMS follow SO
 7. A reviewer compares the signature or initials on the record to the specimen in the log.
 8. A reviewer confirms the log entry was effective on the date the record was signed.
 9. An approver gives an approval only when the approver holds the approval authority for that record.
-10. An approver who does not hold the approval authority does not approve the record.
-11. A delegate approves a record only within the scope of a delegation recorded under section 4.3.
-12. The signer dates each signature or initials entry at the time of signing.
+10. A delegate approves a record only within the scope of a delegation recorded under section 4.3.
+11. The signer dates each signature or initials entry at the time of signing.
 
 ### 4.3 Delegate approval authority
 

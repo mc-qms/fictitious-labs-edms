@@ -1,6 +1,6 @@
 # SOP-QA-015 — Supplier Quality
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -59,14 +59,14 @@ Does not cover purchasing of indirect goods and services that cannot affect prod
 
 ### 4.3 Audit suppliers and contractors
 
-1. Evaluate contract manufacturers, including laboratories, for GMP compliance for the specific operations performed at the contract site.
-2. Audit manufacturers and distributors of active substances to assess applicable GMP and good distribution practice compliance. Audit Critical suppliers before approval and at least every 3 years.
+1. The Supplier Quality Auditor evaluates contract manufacturers, including laboratories, for GMP compliance for the specific operations performed at the contract site.
+2. The Supplier Quality Auditor audits manufacturers and distributors of active substances to assess applicable GMP and good distribution practice compliance. The Supplier Quality Auditor audits Critical suppliers before approval and at least every 3 years.
 3. Set further audit intervals through the quality risk management process under SOP-QA-009.
 4. For other suppliers, use the documented risk assessment to determine whether an audit is needed and, if so, its scope and timing. Quality Assurance owns the audit decision.
-5. Document audit activities and findings.
-6. Identify deficiencies in the audit report.
+5. The Supplier Quality Auditor documents audit activities and findings.
+6. The Supplier Quality Auditor identifies deficiencies in the audit report.
 7. Quality Assurance approves the audit report.
-8. Track required corrective and preventive actions to completion.
+8. The Supplier Quality Auditor tracks required corrective and preventive actions to completion.
 9. Quality Assurance reviews the supplier's responses.
 10. Quality Assurance closes the actions.
 
@@ -95,12 +95,12 @@ Does not cover purchasing of indirect goods and services that cannot affect prod
 3. Monitor supplier performance.
 4. Maintain current knowledge of suppliers, supply chains, and associated risks.
 5. Quality Assurance reviews each approved supplier's performance annually, covering quality events, certificate-of-analysis failures, delivery and service issues, and audit status.
-6. Before accepting received materials, examine each container or group of containers for correct labelling, damage, broken seals, and signs of tampering or contamination.
-7. Keep materials quarantined until the applicable examination, sampling, or testing is complete and the materials are released for use. Warehouse receives materials under SOP-QA-023, Warehouse and Distribution Control.
+6. Before accepting received materials, Warehouse examines each container or group of containers for correct labelling, damage, broken seals, and signs of tampering or contamination.
+7. Warehouse keeps materials quarantined until the applicable examination, sampling, or testing is complete and the materials are released for use. Warehouse receives materials under SOP-QA-023, Warehouse and Distribution Control.
 8. Quality Control determines the sampling and testing for each material from its approved specification.
 9. Quality Assurance releases the material for use.
-10. Investigate damage or other receipt problems that may adversely affect material quality.
-11. Record damage or other receipt problems that may adversely affect material quality.
+10. Warehouse investigates damage or other receipt problems that may adversely affect material quality.
+11. Warehouse records damage or other receipt problems that may adversely affect material quality.
 12. Report them to the Quality Control Department the same day; nonconforming material is handled under SOP-QA-010, Handling of Deviations.
 13. Review proposed changes to outsourced activities and changes to critical material sources for potential quality impact.
 14. Submit each change as a change request under SOP-QA-004, Change Control.

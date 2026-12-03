@@ -1,6 +1,6 @@
 # SOP-QA-025 — Viral Clearance
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -41,12 +41,17 @@ Viral safety relies on three complementary elements: controlled starting materia
 
 ### 4.2 Select viruses and assays
 
-1. Select and justify viruses that represent likely contaminants and a range of physical and chemical properties. Use relevant viruses when available and suitable. Use specific model viruses when relevant viruses are unavailable or unsuitable, and non-specific model viruses to characterize process robustness. The Study Director decides whether a virus is suitable and which model-virus path applies, with Quality Assurance approval; the selected path and rationale are recorded in the protocol.
-2. Generally evaluate at least three viruses with differing characteristics. Include non-enveloped viruses in the study design and, where feasible, select viruses resistant to physical or chemical treatments.
-3. When a virus or virus-like particle is identified in cells or unprocessed bulk, apply the pathway that matches the virus finding. If the virus is known and there is no evidence of human infectivity, use the identified virus for clearance studies. If it cannot be used, use relevant or specific model viruses; obtain time-dependent inactivation data for the identified virus or the selected model viruses at critical inactivation steps, and test purified bulk with suitable methods specific and sensitive for the virus. If a virus infectious to humans is identified, treat its use as an exceptional circumstance, not a routine pathway. Use the identified virus for clearance studies and specific methods with high specificity and sensitivity for its detection. If the identified virus cannot be used, use relevant and/or specific model viruses, and demonstrate removal and inactivation during downstream processing, including time-dependent inactivation data for critical inactivation steps. Test purified bulk with suitable specific and sensitive methods. If a detected virus cannot be classified by available methods, the product is usually considered unacceptable; in the rare case of well-justified reasons for production, discuss the case with the appropriate regulatory authorities before proceeding further. When the identified virus cannot be used, the Study Director documents the reason for selecting an alternative, with Quality Assurance approval, in the protocol or study report.
-4. When a production virus is used, evaluate its clearance or use a specific model virus if the production virus cannot be used. Determine the production-virus level in unprocessed bulk using at least three cell-culture lots or batches. Test purified bulk for residual production virus unless robust excess clearance justifies not testing each purified bulk.
-5. Quality Assurance decides whether robust excess clearance justifies this exception, on the Study Director's justification recorded in the study report. When the exception is used, confirm absence in at least three purified-bulk batches.
-6. Use reliable, sensitive, reproducible quantitative infectivity assays for each virus and process stage assessed. Use a non-infectivity assay only when justified. Include appropriate virus controls and assess sample toxicity or assay interference.
+1. Select and justify viruses that represent likely contaminants and a range of physical and chemical properties. Use relevant viruses when available and suitable. Use specific model viruses when relevant viruses are unavailable or unsuitable, and non-specific model viruses to characterize process robustness.
+2. The Study Director decides whether a virus is suitable and which model-virus path applies, with Quality Assurance approval; the selected path and rationale are recorded in the protocol.
+3. Generally evaluate at least three viruses with differing characteristics. Include non-enveloped viruses in the study design and, where feasible, select viruses resistant to physical or chemical treatments.
+4. When a virus or virus-like particle is identified in cells or unprocessed bulk, apply the pathway that matches the virus finding:
+   - (a) If the virus is known and there is no evidence of human infectivity, use the identified virus for clearance studies. If it cannot be used, use relevant or specific model viruses; obtain time-dependent inactivation data for the identified virus or the selected model viruses at critical inactivation steps, and test purified bulk with suitable methods specific and sensitive for the virus.
+   - (b) If a virus infectious to humans is identified, treat its use as an exceptional circumstance, not a routine pathway. Use the identified virus for clearance studies and specific methods with high specificity and sensitivity for its detection. If the identified virus cannot be used, use relevant and/or specific model viruses, and demonstrate removal and inactivation during downstream processing, including time-dependent inactivation data for critical inactivation steps. Test purified bulk with suitable specific and sensitive methods.
+   - (c) If a detected virus cannot be classified by available methods, the product is usually considered unacceptable; in the rare case of well-justified reasons for production, discuss the case with the appropriate regulatory authorities before proceeding further.
+   - (d) When the identified virus cannot be used, the Study Director documents the reason for selecting an alternative, with Quality Assurance approval, in the protocol or study report.
+5. When a production virus is used, evaluate its clearance or use a specific model virus if the production virus cannot be used. Determine the production-virus level in unprocessed bulk using at least three cell-culture lots or batches. Test purified bulk for residual production virus unless robust excess clearance justifies not testing each purified bulk.
+6. Quality Assurance decides whether robust excess clearance justifies this exception, on the Study Director's justification recorded in the study report. When the exception is used, confirm absence in at least three purified-bulk batches.
+7. Use reliable, sensitive, reproducible quantitative infectivity assays for each virus and process stage assessed. Use a non-infectivity assay only when justified. Include appropriate virus controls and assess sample toxicity or assay interference.
 
 ### 4.3 Establish the scale-down model
 
@@ -77,12 +82,14 @@ Viral safety relies on three complementary elements: controlled starting materia
 1. Calculate each step's reduction factor from the ratio of pre-step and post-step virus loads, using titres and volumes: the reduction factor is the total virus load (titre × volume) before the step divided by the total virus load after it, expressed in log10.
 2. Calculate the overall reduction factor as the sum of the individual step reduction factors expressed as log values.
 3. Use an individual reduction factor in the overall reduction only when the reduction is at least 1 log10; calculate the overall reduction factor as the sum of the logarithms of the individual step reduction factors. Do not sum reductions that are not significant. Disregard reductions below 1 log10 unless justified. Reductions of 1 to 3 log10 may contribute to overall reduction. An effective step generally provides reproducible reduction in the order of 4 log10 or more in at least two independent studies.
-4. For relevant and specific model viruses, calculate 95% confidence limits for observed reduction factors wherever possible. Within-assay 95% confidence limits normally should be on the order of ±0.5 log10 of the mean. For between-assay variation, include a reference preparation; its potency estimate should be within approximately 0.5 log10 of the laboratory mean for the assay to be acceptable.
-5. Document justification for lower-precision assays. Confidence limits, reference-preparation potency, and justifications are recorded in the study report.
-6. Quality Assurance, with the Study Director, decides how to handle results that do not meet this guidance.
-7. If only part of a sample is tested and the result is negative, calculate the virus amount that would be present in the total sample to achieve a positive result and account for it in the reduction factor.
-8. Assess whether the results support the proposed clearance strategy. Prefer two distinct, complementary clearance steps where feasible and where they do not adversely affect the product; include a step effective against non-enveloped virus. Justify the acceptability of reduction factors.
-9. Where resin reuse is proposed, support reuse with clearance studies or justified equivalent prior knowledge. Ensure retained virus is removed or inactivated before reuse.
+4. For relevant and specific model viruses, calculate 95% confidence limits for observed reduction factors wherever possible.
+5. Within-assay 95% confidence limits normally should be on the order of ±0.5 log10 of the mean.
+6. For between-assay variation, include a reference preparation; its potency estimate should be within approximately 0.5 log10 of the laboratory mean for the assay to be acceptable.
+7. Document justification for lower-precision assays. Confidence limits, reference-preparation potency, and justifications are recorded in the study report.
+8. Quality Assurance, with the Study Director, decides how to handle results that do not meet this guidance.
+9. If only part of a sample is tested and the result is negative, calculate the virus amount that would be present in the total sample to achieve a positive result and account for it in the reduction factor.
+10. Assess whether the results support the proposed clearance strategy. Prefer two distinct, complementary clearance steps where feasible and where they do not adversely affect the product; include a step effective against non-enveloped virus. Justify the acceptability of reduction factors.
+11. Where resin reuse is proposed, support reuse with clearance studies or justified equivalent prior knowledge. Ensure retained virus is removed or inactivated before reuse.
 
 ### 4.6 Apply prior knowledge and maintain the assessment
 

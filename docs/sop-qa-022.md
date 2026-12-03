@@ -1,6 +1,6 @@
 # SOP-QA-022 — Labeling and Packaging Control
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Manufacturing
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Manufacturing
 
 ## 1. Purpose
 
@@ -110,21 +110,22 @@ Does not cover artwork design and regulatory approval of label content, which fo
 9. Each device is challenged with known correct and incorrect samples before use.
 10. The result of each device challenge is recorded in the batch packaging record.
 11. During packaging, check the general appearance and completeness of packages, correct product and packaging materials, correctness of overprinting, and proper functioning of line monitors.
-12. Record these in-process results in the batch packaging record. Do not return samples removed from the packaging line to the line.
-13. During finishing operations, examine packaged and labeled products to confirm that containers and packages in the lot have the correct label.
-14. At completion of finishing operations, collect a representative sample of units and visually examine it for correct labeling.
-15. Record the results of these examinations in the batch production or control records.
-16. If cut labeling is used for immediate-container labels or cartons, apply one of these controls:
+12. Record these in-process results in the batch packaging record.
+13. Do not return samples removed from the packaging line to the line.
+14. During finishing operations, examine packaged and labeled products to confirm that containers and packages in the lot have the correct label.
+15. At completion of finishing operations, collect a representative sample of units and visually examine it for correct labeling.
+16. Record the results of these examinations in the batch production or control records.
+17. If cut labeling is used for immediate-container labels or cartons, apply one of these controls:
    - dedicate the labeling and packaging line to each product and strength;
    - use appropriate electronic or electromechanical equipment for a 100-percent examination of correct labeling;
    - for hand-applied labels, use a 100-percent visual examination by one person with an independent check by another person; or
    - use an automated technique that physically prevents incorrect labeling from being processed.
 
-   The control selected for Fictitious Labs operations is 100-percent electronic examination where the line is fitted for it and, for hand-applied labels, 100-percent visual examination by one person with an independent check by a second person; the control in use is recorded in the batch's Packaging Instructions.
-17. On an incorrect label, printing error, failed line monitor, or other failed in-process check: stop packaging.
-18. On an incorrect label, printing error, failed line monitor, or other failed in-process check: segregate product back to the last acceptable check.
-19. On an incorrect label, printing error, failed line monitor, or other failed in-process check: notify the Packaging Supervisor and Quality Assurance.
-20. Quality Assurance dispositions the affected product, and restart requires the authorization recorded under section 4.6.
+18. The control selected for Fictitious Labs operations is 100-percent electronic examination where the line is fitted for it and, for hand-applied labels, 100-percent visual examination by one person with an independent check by a second person; the control in use is recorded in the batch's Packaging Instructions.
+19. On an incorrect label, printing error, failed line monitor, or other failed in-process check: stop packaging.
+20. On an incorrect label, printing error, failed line monitor, or other failed in-process check: segregate product back to the last acceptable check.
+21. On an incorrect label, printing error, failed line monitor, or other failed in-process check: notify the Packaging Supervisor and Quality Assurance.
+22. Quality Assurance dispositions the affected product, and restart requires the authorization recorded under section 4.6.
 
 ### 4.6 Reconcile labeling and packaging materials
 
@@ -147,12 +148,13 @@ Does not cover artwork design and regulatory approval of label content, which fo
 ### 4.7 Complete and review the batch record
 
 1. Complete a batch packaging record for each batch or part-batch.
-2. Record the product name and batch number; packaging dates and times; operator and checker identities for significant steps; identity and conformity checks and in-process results; packaging operations and equipment or line used; and, when available, samples of printed materials, including batch coding, expiry dating, or other overprinting. Operator and checker identities are recorded for label and printing setup, code verification, line clearance, and reconciliation; a checker identity is required for printing and code verification and for reconciliation.
-3. Record special problems and unusual events.
-4. Document and obtain signed authorization for deviations from the Packaging Instructions.
-5. Record the quantities and identities of printed packaging materials and bulk product issued, used, destroyed, or returned to stock, and the quantity of product obtained.
-6. Have the person responsible for packaging operations approve the completed batch packaging record. The Packaging Supervisor is the person responsible for packaging operations. The review sequence is operator completion, Label Reviewer check, Packaging Supervisor approval, then Quality Assurance review under SOP-QA-006; the record is held in FL-EDMS.
-7. Do not release a batch with an unresolved significant or unusual reconciliation discrepancy. The release decision is made by Quality Assurance under SOP-QA-006, Batch Record Review and Product Release.
+2. Record the product name and batch number; packaging dates and times; operator and checker identities for significant steps; identity and conformity checks and in-process results; packaging operations and equipment or line used; and, when available, samples of printed materials, including batch coding, expiry dating, or other overprinting.
+3. Operator and checker identities are recorded for label and printing setup, code verification, line clearance, and reconciliation; a checker identity is required for printing and code verification and for reconciliation.
+4. Record special problems and unusual events.
+5. Document and obtain signed authorization for deviations from the Packaging Instructions.
+6. Record the quantities and identities of printed packaging materials and bulk product issued, used, destroyed, or returned to stock, and the quantity of product obtained.
+7. Have the person responsible for packaging operations approve the completed batch packaging record. The Packaging Supervisor is the person responsible for packaging operations. The review sequence is operator completion, Label Reviewer check, Packaging Supervisor approval, then Quality Assurance review under SOP-QA-006; the record is held in FL-EDMS.
+8. Do not release a batch with an unresolved significant or unusual reconciliation discrepancy. The release decision is made by Quality Assurance under SOP-QA-006, Batch Record Review and Product Release.
 
 ## 5. Records
 

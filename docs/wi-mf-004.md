@@ -1,6 +1,6 @@
 # WI-MF-004 — Airlock Pass-Through and Material Transfer
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Manufacturing
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Manufacturing
 
 ## 1. Purpose
 
@@ -31,8 +31,6 @@ This instruction describes how to prepare an item and pass it through an airlock
 21. Check that the item has been wiped with the selected disinfectant.
 22. Check that the item has been held for the wet contact time.
 23. Confirm that personnel handling the item remain gowned under SOP-QA-024, Aseptic Processing and Media Fills.
-24. Confirm that the transfer follows SOP-QA-029, Contamination Control Strategy.
-25. Record the transfer in accordance with SOP-QA-001, Good Documentation Practices.
 
 ## 3. Pass the item through the airlock
 

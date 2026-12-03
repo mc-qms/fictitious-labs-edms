@@ -1,6 +1,6 @@
 # TM-QC-104 — Purity by CE-SDS (Reduced), FL-101 Drug Substance
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -42,14 +42,15 @@ reportable result.
 5.1 Equilibrate the sample and the reference standard to room
 temperature.
 
-5.2 Add SDS sample buffer containing 2-mercaptoethanol and the
+5.2 Prepare the reference standard three times by the steps that
+follow, and the sample once.
+
+5.3 Add SDS sample buffer containing 2-mercaptoethanol and the
 internal standard to each.
 
-5.3 Heat each preparation at 100 °C for 3 minutes.
+5.4 Heat each preparation at 100 °C for 3 minutes.
 
-5.4 Cool each preparation to room temperature.
-
-5.5 Prepare the reference standard three times by the same steps.
+5.5 Cool each preparation to room temperature.
 
 5.6 Inject the reference standard preparations.
 

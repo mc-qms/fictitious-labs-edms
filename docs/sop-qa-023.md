@@ -1,6 +1,6 @@
 # SOP-QA-023 — Warehouse and Distribution Control
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Manufacturing
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Manufacturing
 
 ## 1. Purpose
 
@@ -76,9 +76,10 @@ Does not cover transport qualification of specific shipping lanes, which is asse
 10. Store printed packaging materials securely, in the access-controlled labeling storage area under SOP-QA-022, Labeling and Packaging Control.
 11. Prevent unauthorised entry to storage areas. Access is restricted to the authorized personnel list maintained by the Warehouse Supervisor, and storage areas are not used as passageways.
 12. Keep storage-area lighting, temperature, humidity, and ventilation appropriate so they do not adversely affect products or equipment.
-13. Maintain storage premises so repair and maintenance work does not create a hazard to product quality. Area cleaning follows the facility cleaning schedule maintained by Warehouse.
-14. Personnel report area or equipment defects to the Warehouse Supervisor.
-15. Equipment defects are raised as work orders in FL-EDMS under SOP-QA-020, Calibration and Preventive Maintenance.
+13. Maintain storage premises so repair and maintenance work does not create a hazard to product quality.
+14. Area cleaning follows the facility cleaning schedule maintained by Warehouse.
+15. Personnel report area or equipment defects to the Warehouse Supervisor.
+16. Equipment defects are raised as work orders in FL-EDMS under SOP-QA-020, Calibration and Preventive Maintenance.
 
 ### 4.4 Pick materials and finished products
 
@@ -97,7 +98,7 @@ Does not cover transport qualification of specific shipping lanes, which is asse
 3. The Warehouse Supervisor confirms the checks are complete.
 4. Record the results and the distribution record — consignee, lot, quantity, and date — in FL-EDMS; distribution records support recall traceability under SOP-QA-014, Product Recall.
 5. A dispatch discrepancy, or evidence that required storage conditions were not maintained, stops the dispatch: hold the affected product.
-6. Escalate a dispatch discrepancy, or evidence that required storage conditions were not maintained, to the Warehouse Supervisor and Quality Assurance the same day for disposition under SOP-QA-010. Transport qualification of specific shipping lanes is outside this procedure's scope.
+6. Escalate a dispatch discrepancy, or evidence that required storage conditions were not maintained, to the Warehouse Supervisor and Quality Assurance the same day for disposition under SOP-QA-010.
 
 ## 5. Records
 

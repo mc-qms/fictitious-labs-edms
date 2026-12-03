@@ -1,6 +1,6 @@
 # SOP-QA-041 — Sterilizing-Grade Filter Integrity Testing
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Manufacturing
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Manufacturing
 
 ## 1. Purpose
 
@@ -12,17 +12,7 @@ Applies to sterilizing-grade filter integrity testing at Fictitious Labs Inc., a
 
 Does not cover filter selection or the filtration step itself. Filter selection and the filtration step itself are governed by SOP-QA-024, Aseptic Processing and Media Fills, and single-use filter assemblies are governed by SOP-QA-032, Single-Use Systems and Extractables/Leachables; this procedure governs integrity testing only.
 
-Sterilizing-grade filters are 0.2 µm maximum nominal pore size, per SOP-QA-024, Aseptic Processing and Media Fills.
-
-Every sterilizing-grade filter is integrity-tested after use.
-
-A filter is also tested before use, after sterilization (PUPSIT), where the contamination control strategy requires it.
-
-SOP-QA-029, Contamination Control Strategy, states the policy at strategy level.
-
-SOP-QA-024, Aseptic Processing and Media Fills, requires integrity testing after use and before use after sterilization where the CCS requires it.
-
-This procedure is the testing procedure itself.
+Sterilizing-grade filters are 0.2 µm maximum nominal pore size, per SOP-QA-024, Aseptic Processing and Media Fills. Every sterilizing-grade filter is integrity-tested after use, and a filter is also tested before use, after sterilization (PUPSIT), where the contamination control strategy requires it; SOP-QA-029, Contamination Control Strategy, states the policy at strategy level.
 
 ## 3. Responsibilities
 
@@ -54,14 +44,6 @@ This procedure is the testing procedure itself.
 - Confirm that the deviation handling under SOP-QA-010, Handling of Deviations, is complete.
 
 ## 4. Procedure
-
-Testing is by bubble point or diffusive flow.
-
-Testing is performed against the limit validated for the filter in its qualification under SOP-QA-026, Equipment, Facilities, Utilities, and Systems Qualification.
-
-Integrity test apparatus is calibrated under SOP-QA-020, Calibration and Preventive Maintenance.
-
-Testers are trained under SOP-QA-005, Training and Qualification.
 
 ### 4.1 Test a filter before use (PUPSIT)
 
@@ -124,8 +106,6 @@ A filter that passes post-use testing supports release of the filtered batch und
 9. Determine disposition under SOP-QA-006, Batch Record Review and Product Release.
 
 10. Hold release of the batch until Quality Assurance completes its assessment.
-
-A batch filtered through a filter whose post-use test failed is not released until Quality Assurance completes its assessment.
 
 ### 4.4 Record the results
 

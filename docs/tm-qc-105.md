@@ -1,6 +1,6 @@
 # TM-QC-105 — Bacterial Endotoxins Test, FL-101 Drug Substance
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -44,10 +44,11 @@ reportable result.
 
 5.2 Prepare the endotoxin standard series in LAL reagent water.
 
-5.3 Dilute the sample in LAL reagent water.
+5.3 Dilute the sample in LAL reagent water and record the dilution
+factor used.
 
 5.4 Prepare the positive product control by spiking a sample aliquot
-with endotoxin.
+with endotoxin, and record the amount spiked.
 
 5.5 Prepare the negative control from LAL reagent water.
 

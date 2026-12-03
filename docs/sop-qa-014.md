@@ -1,6 +1,6 @@
 # SOP-QA-014 — Product Recall
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -86,7 +86,15 @@ Does not cover market withdrawals of product for purely commercial reasons with 
    - The method and level of effectiveness checks.
    - Instructions for affected accounts on stopping further distribution or use and handling affected product.
 3. Set the recall depth and communications based on the risk, distribution, how readily the product and defect can be identified, how much product may remain unused, and the continued availability of essential products.
-4. The Recall Coordinator proposes an effectiveness-check level for the recall strategy: Level A, 100 percent of consignees; Level B, a case-specific percentage greater than 10 percent and less than 100 percent; Level C, 10 percent; Level D, 2 percent; or Level E, no checks. The selection is based on the risk assessment, the recall depth, and the number of consignees; a Level B percentage is set case by case, proportionate to the risk, and documented in the strategy.
+4. The Recall Coordinator proposes an effectiveness-check level for the recall strategy. The selection is based on the risk assessment, the recall depth, and the number of consignees; a Level B percentage is set case by case, proportionate to the risk, and documented in the strategy.
+
+Effectiveness-check levels:
+
+- **Level A** — 100 percent of consignees.
+- **Level B** — a case-specific percentage greater than 10 percent and less than 100 percent.
+- **Level C** — 10 percent.
+- **Level D** — 2 percent.
+- **Level E** — no checks.
 5. The QA Manager approves the effectiveness-check level.
 6. Specify the method or methods to contact consignees.
 7. Use current distribution records to identify affected consignees, including their addresses, phone and/or fax numbers usable inside and outside working hours, batches, and quantities delivered.

@@ -1,6 +1,6 @@
 # SOP-QA-044 — GMP Spare Parts Control and Post-Maintenance Return-to-Service
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Engineering and Maintenance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Engineering and Maintenance
 
 ## 1. Purpose
 
@@ -11,9 +11,7 @@ It also describes how equipment is returned to service after maintenance.
 
 Applies to GMP spare parts control and the return of equipment to service after maintenance at Fictitious Labs Inc., a US-based biologics organization manufacturing monoclonal antibody drug substance in the United States, in the following functions: Engineering and Maintenance, Quality Assurance, Manufacturing, Quality Control laboratory.
 
-Does not cover calibration and preventive maintenance schedules or the equipment register itself.
 Calibration and preventive maintenance schedules and the equipment register itself are governed by SOP-QA-020, Calibration and Preventive Maintenance.
-This procedure covers spare parts control and the return of equipment to service after maintenance.
 
 ## 3. Responsibilities
 
@@ -38,10 +36,8 @@ This procedure covers spare parts control and the return of equipment to service
 
 **Manufacturing Supervisor**
 
-- Confirms equipment status before manufacturing use.
-- Removes out-of-service equipment from manufacturing use when it is tagged out of service.
-- Checks equipment status tagging before manufacturing use.
-- Stops manufacturing use when equipment is tagged out of service.
+- Checks equipment status and status tagging before manufacturing use.
+- Stops manufacturing use of equipment tagged out of service and removes it from manufacturing use.
 
 ## 4. Procedure
 
@@ -55,9 +51,7 @@ This procedure covers spare parts control and the return of equipment to service
 6. Return an unused spare part to its labeled storage location.
 7. Remove a damaged spare part from GMP storage.
 8. Tag defective equipment out of service in accordance with WI-MF-003, Clean/Dirty Hold Time and Equipment Status Tagging.
-9. Keep segregated storage in place for product-contact spare parts.
-10. Keep the equipment label with the stored product-contact spare part.
-11. Check stored product-contact spare parts for cleanliness before use.
+9. Check stored product-contact spare parts for cleanliness before use.
 
 ### 4.2 Replace a part
 
@@ -82,11 +76,10 @@ This procedure covers spare parts control and the return of equipment to service
 5. Verify the completed work as the Equipment Owner.
 6. Obtain Quality Assurance concurrence before returning GMP-critical equipment to service.
 7. Authorize return to use after repair as the Equipment Owner.
-8. Provide Quality Assurance concurrence for GMP-critical equipment before its return to service.
-9. Update the equipment status after authorization.
-10. Confirm the equipment status before manufacturing use as the Manufacturing Supervisor.
-11. Handle equipment returned to service without the required verification, discovered after the fact, under SOP-QA-010, Handling of Deviations.
-12. Handle equipment returned to service without the required concurrence, discovered after the fact, under SOP-QA-010, Handling of Deviations.
+8. Update the equipment status after authorization.
+9. Confirm the equipment status before manufacturing use as the Manufacturing Supervisor.
+10. Handle equipment returned to service without the required verification, discovered after the fact, under SOP-QA-010, Handling of Deviations.
+11. Handle equipment returned to service without the required concurrence, discovered after the fact, under SOP-QA-010, Handling of Deviations.
 
 ## 5. Records
 

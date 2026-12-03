@@ -1,6 +1,6 @@
 # SOP-QC-009 — Pharmaceutical Water and Clean Steam Operations
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -93,15 +93,13 @@ Does not cover qualification of the water and clean steam systems. Qualification
 11. Test WFI samples for bioburden.
 12. Compare the WFI bioburden result against the action limit of 10 CFU/100 mL.
 13. Test WFI samples for bacterial endotoxin.
-14. Compare the WFI endotoxin result against the action limit of 0.125 EU/mL.
-15. Note the compendial endotoxin limit of 0.25 EU/mL for comparison.
-16. Test water samples for total organic carbon.
-17. Compare the total organic carbon result against the action limit of 300 ppb.
-18. Note the compendial total organic carbon limit of 500 ppb for comparison.
-19. Test water samples for conductivity.
-20. Assess the conductivity result against USP <645> Stage 1 limits.
-21. Record each test result in FL-EDMS.
-22. Document each sampling and testing activity under SOP-QA-001, Good Documentation Practices.
+14. Compare the WFI endotoxin result against the action limit of 0.125 EU/mL (compendial limit 0.25 EU/mL).
+15. Test water samples for total organic carbon.
+16. Compare the total organic carbon result against the action limit of 300 ppb (compendial limit 500 ppb).
+17. Test water samples for conductivity.
+18. Assess the conductivity result against USP <645> Stage 1 limits.
+19. Record each test result in FL-EDMS.
+20. Document each sampling and testing activity under SOP-QA-001, Good Documentation Practices.
 
 ### 4.3 Respond to approaching and action results
 

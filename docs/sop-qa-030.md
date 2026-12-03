@@ -1,6 +1,6 @@
 # SOP-QA-030 — Pest Control and Facility Sanitation
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -61,22 +61,19 @@ Does not cover cleaning and disinfection of classified areas. Cleaning and disin
 3. The pest-control contractor performs service visits monthly.
 4. Quality Assurance holds the site map for monitoring devices and traps in FL-EDMS.
 5. The QA Manager approves the site map for monitoring devices and traps.
-6. The pest-control contractor places monitoring devices to the site map.
-7. The pest-control contractor places traps to the site map.
-8. The pest-control contractor inspects each monitoring device at each service visit.
-9. The pest-control contractor inspects each trap at each service visit.
-10. The pest-control contractor records the condition of each device inspected.
-11. The pest-control contractor records the condition of each trap inspected.
-12. The pest-control contractor records all findings from the service visit.
-13. The pest-control contractor submits a service report for each visit.
-14. Quality Assurance reviews each service report.
-15. Quality Assurance trends the contractor's findings.
-16. The QA Manager reviews the trends of contractor findings.
-17. Quality Assurance files each reviewed service report in FL-EDMS.
-18. The pest-control contractor applies no pesticide inside a classified production area.
-19. Quality Assurance reviews proposed changes to device locations against the site map.
-20. The QA Manager approves changes to the pest control program, including changes to device locations.
-21. Quality Assurance updates the site map in FL-EDMS after an approved change.
+6. The pest-control contractor places monitoring devices and traps to the site map.
+7. The pest-control contractor inspects each monitoring device and each trap at each service visit.
+8. The pest-control contractor records the condition of each device and trap inspected.
+9. The pest-control contractor records all findings from the service visit.
+10. The pest-control contractor submits a service report for each visit.
+11. Quality Assurance reviews each service report.
+12. Quality Assurance trends the contractor's findings.
+13. The QA Manager reviews the trends of contractor findings.
+14. Quality Assurance files each reviewed service report in FL-EDMS.
+15. The pest-control contractor applies no pesticide inside a classified production area.
+16. Quality Assurance reviews proposed changes to device locations against the site map.
+17. The QA Manager approves changes to the pest control program, including changes to device locations.
+18. Quality Assurance updates the site map in FL-EDMS after an approved change.
 
 ### 4.2 Respond to pest evidence
 
@@ -103,23 +100,19 @@ Does not cover cleaning and disinfection of classified areas. Cleaning and disin
 
 1. Each owning function maintains a sanitation schedule for its non-classified areas.
 2. Warehouse maintains the sanitation schedule for warehouse areas per SOP-QA-023, Warehouse and Distribution Control.
-3. The owning function lists warehouse areas on the applicable schedule.
-4. The owning function lists corridors on the applicable schedule.
-5. The owning function lists waste staging areas on the applicable schedule.
-6. The owning function lists locker areas on the applicable schedule.
-7. The owning function lists support areas on the applicable schedule.
-8. Assigned personnel perform sanitation at the frequency stated on the schedule.
-9. Assigned personnel record completion of each scheduled sanitation activity.
-10. The supervisor of the owning function reviews each completion record.
-11. The supervisor of the owning function reports a missed scheduled activity to Quality Assurance.
-12. Quality Assurance reviews reported missed activities.
-13. Assigned personnel remove waste from waste staging areas at the frequency stated on the schedule.
-14. Assigned personnel keep corridor areas clear of stored materials after sanitation.
-15. Assigned personnel keep locker areas clean after sanitation.
-16. The owning function updates its sanitation schedule when an area use changes.
-17. Quality Assurance reviews changes to sanitation schedules for non-classified areas.
-18. Personnel refer cleaning of classified production areas to SOP-QA-034, Routine Facility Cleaning, Sanitization, and Sporicidal Rotation.
-19. Personnel consider pest exclusion and sanitation requirements for classified areas under SOP-QA-029, Contamination Control Strategy.
+3. The owning function lists warehouse areas, corridors, waste staging areas, locker areas, and support areas on the applicable schedule.
+4. Assigned personnel perform sanitation at the frequency stated on the schedule.
+5. Assigned personnel record completion of each scheduled sanitation activity.
+6. The supervisor of the owning function reviews each completion record.
+7. The supervisor of the owning function reports a missed scheduled activity to Quality Assurance.
+8. Quality Assurance reviews reported missed activities.
+9. Assigned personnel remove waste from waste staging areas at the frequency stated on the schedule.
+10. Assigned personnel keep corridor areas clear of stored materials after sanitation.
+11. Assigned personnel keep locker areas clean after sanitation.
+12. The owning function updates its sanitation schedule when an area use changes.
+13. Quality Assurance reviews changes to sanitation schedules for non-classified areas.
+14. Personnel refer cleaning of classified production areas to SOP-QA-034, Routine Facility Cleaning, Sanitization, and Sporicidal Rotation.
+15. Personnel consider pest exclusion and sanitation requirements for classified areas under SOP-QA-029, Contamination Control Strategy.
 
 ## 5. Records
 

@@ -1,6 +1,6 @@
 # SOP-QA-037 — Site Master File and Quality Manual Maintenance
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -66,17 +66,16 @@ Document Control, a function within Quality Assurance, maintains the Site Master
 Document Control, a function within Quality Assurance, maintains the Quality Manual in FL-EDMS as a controlled reference document.
 
 1. State the quality policy.
-2. Describe the structure of the quality system.
-3. Describe the structure by reference to the SOP system.
-4. List the main elements of the quality system.
-5. Identify the SOP or SOP group that covers each element.
-6. Avoid duplicating the text of any SOP.
-7. Avoid restating requirements that are set in an SOP.
-8. Update the draft text when the quality policy changes.
-9. Update the draft text when the structure of the quality system changes.
-10. Confirm that each reference to the SOP system is current.
-11. Confirm that no section conflicts with the SOP it references.
-12. Hold the revised draft for review under Section 4.3.
+2. Describe the structure of the quality system by reference to the SOP system.
+3. List the main elements of the quality system.
+4. Identify the SOP or SOP group that covers each element.
+5. Avoid duplicating the text of any SOP.
+6. Avoid restating requirements that are set in an SOP.
+7. Update the draft text when the quality policy changes.
+8. Update the draft text when the structure of the quality system changes.
+9. Confirm that each reference to the SOP system is current.
+10. Confirm that no section conflicts with the SOP it references.
+11. Hold the revised draft for review under Section 4.3.
 
 ### 4.3 Review and approve revisions
 

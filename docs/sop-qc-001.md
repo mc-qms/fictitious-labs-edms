@@ -1,6 +1,6 @@
 # SOP-QC-001 — Environmental Monitoring
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -20,13 +20,18 @@ Does not cover monitoring of utilities such as water and compressed gases, which
   - Manufacturing personnel performing the critical processing being monitored. Decide, with the Microbiology Supervisor, whether critical processing pauses or stops on a Grade A alarm.
 
 - **QC Microbiology (Microbiologist)**
-  - Perform the monitoring, support design of the environmental monitoring program, and investigate microbiologically linked events, using appropriate microbiology and process knowledge.
+  - Perform the monitoring.
+  - Support design of the environmental monitoring program.
+  - Investigate microbiologically linked events, using appropriate microbiology and process knowledge.
 
 - **Microbiology Supervisor**
   - Own monitoring execution, first review of results, and escalation. Decide, with the operator, whether critical processing pauses or stops on a Grade A alarm, and set the approach where process contaminants could damage particle counters.
 
 - **Quality Assurance**
-  - Quality Assurance performs the Quality Unit responsibilities for this procedure: approve alert and action levels and program changes, review excursions, and make product-impact decisions together with Quality Control.
+  - Quality Assurance performs the Quality Unit responsibilities for this procedure:
+    - Approve alert and action levels and program changes.
+    - Review excursions.
+    - Make product-impact decisions together with Quality Control.
 
 ## 4. Procedure
 
@@ -41,13 +46,14 @@ Does not cover monitoring of utilities such as water and compressed gases, which
 7. Review alert levels periodically against trends.
 8. Set action limits that may be more stringent than the maximum values below.
 9. Alert and action levels are set by QC Microbiology.
-10. Approved by Quality Assurance; the approved level tables, by area, grade, monitoring method, and operating state, are held in FL-EDMS and are the only levels results are assessed against. Where no approved level yet exists for an area or method, results are trended and assessed by Quality Assurance until levels are established; a result is never assessed against an unapproved level.
-11. Monitor cleanrooms, clean-air equipment, and personnel during critical processing, including equipment setup.
-12. Include relevant monitoring during non-operational periods, such as after disinfection, before manufacturing, after batch completion, during shutdown, and in unused associated rooms.
-13. Control temperature, relative humidity, and other environmental characteristics within the ranges established in each area's qualification, which support the product, process, personnel, and cleanliness requirements. These characteristics are monitored continuously by the building monitoring system, with alarms.
-14. An excursion is assessed by QC Microbiology with Quality Assurance and handled under section 4.4.
-15. Distinguish routine environmental monitoring from cleanroom qualification.
-16. Use qualification data to inform the routine program.
+10. Approved by Quality Assurance; the approved level tables, by area, grade, monitoring method, and operating state, are held in FL-EDMS and are the only levels results are assessed against.
+11. Where no approved level yet exists for an area or method, results are trended and assessed by Quality Assurance until levels are established; a result is never assessed against an unapproved level.
+12. Monitor cleanrooms, clean-air equipment, and personnel during critical processing, including equipment setup.
+13. Include relevant monitoring during non-operational periods, such as after disinfection, before manufacturing, after batch completion, during shutdown, and in unused associated rooms.
+14. Control temperature, relative humidity, and other environmental characteristics within the ranges established in each area's qualification, which support the product, process, personnel, and cleanliness requirements. These characteristics are monitored continuously by the building monitoring system, with alarms.
+15. An excursion is assessed by QC Microbiology with Quality Assurance and handled under section 4.4.
+16. Distinguish routine environmental monitoring from cleanroom qualification.
+17. Use qualification data to inform the routine program.
 
 ### 4.2 Monitor airborne particles
 

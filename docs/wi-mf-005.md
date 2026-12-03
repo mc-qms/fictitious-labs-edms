@@ -1,6 +1,6 @@
 # WI-MF-005 — Physical Quarantine, Reject Cage, and Status Stickers
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Manufacturing
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Manufacturing
 
 ## 1. Purpose
 
@@ -39,12 +39,10 @@ This instruction describes how to apply and change status stickers, how to use t
 6. Hold recalled materials and product in the designated segregated area, under SOP-QA-014, Product Recall.
 7. Hold returned materials and product in the designated segregated area.
 8. Keep the reject cage locked.
-9. Allow access to the reject cage only to Quality Assurance.
-10. Allow access to the reject cage only to the Warehouse Supervisor, in addition to Quality Assurance.
-11. Do not allow access to the reject cage to any other person.
-12. Apply a red sticker to an item with the status Rejected before it is placed in the reject cage.
-13. Lock the reject cage after an item is placed in it.
-14. Lock the reject cage after an item is removed from it by Quality Assurance or the Warehouse Supervisor.
+9. Allow access to the reject cage only to Quality Assurance and the Warehouse Supervisor.
+10. Apply a red sticker to an item with the status Rejected before it is placed in the reject cage.
+11. Lock the reject cage after an item is placed in it.
+12. Lock the reject cage after an item is removed from it by Quality Assurance or the Warehouse Supervisor.
 
 ## 4. Resolve a sticker/status disagreement
 

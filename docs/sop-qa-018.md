@@ -1,6 +1,6 @@
 # SOP-QA-018 — Computer System Validation and Data Integrity
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -18,7 +18,12 @@ Does not cover business systems with no regulated records, or the validation of 
   - Maintain system availability and maintenance.
   - Protect the security of data residing on the system.
   - Ensure the system's regulated use and applicable responsibilities are defined.
-  - Own the system's entry in the system inventory, its risk assessment, its validation deliverables, its operation and periodic evaluation, and any request for its retirement.
+  - Own:
+    - The system's entry in the system inventory.
+    - Its risk assessment.
+    - Its validation deliverables.
+    - Its operation and periodic evaluation.
+    - Any request for its retirement.
 
 - **System Administrator**
   - Administer system access and settings. Keep system-administration rights separate from responsibility for record content.
@@ -99,32 +104,34 @@ Does not cover business systems with no regulated records, or the validation of 
 10. Generate accurate and complete copies of electronic records in human-readable and electronic form, suitable for review, inspection, and copying.
 11. For records supporting batch release, ensure printouts can indicate whether data changed after original entry.
 12. For systems within the scope of 21 CFR Part 11, determine whether each system is a closed system or an open system before regulated use. The QA Manager, with the System Owner, makes the classification and determines which Part 11 controls apply.
+13. Apply the Part 11 controls for the system's classification:
    - For closed systems, apply the applicable controls in 21 CFR Part 11 § 11.10, including the controls listed below.
    - For open systems, apply the applicable controls in § 11.10 and additional measures as needed to protect record authenticity, integrity, and, as appropriate, confidentiality from creation to receipt. Additional measures may include document encryption and appropriate digital signature standards.
    - Protect records so they can be accurately and readily retrieved throughout their retention period.
    - Use operational checks to enforce permitted sequencing of steps and events, and authority checks to ensure that only authorized individuals can perform system actions, as appropriate.
    - Use secure, computer-generated, time-stamped audit trails to record operator actions that create, modify, or delete records. Do not obscure previously recorded information. Retain audit-trail documentation at least as long as the related records.
-13. The determination is recorded in the system inventory.
-14. Review audit trails associated with regulated records as part of the review of those records. Where regulations specify a review frequency, apply that frequency to the audit trail.
-15. Otherwise, the QA Manager sets the frequency in the system inventory using process knowledge and a risk assessment that considers data criticality, controls, and product-quality impact.
-16. Laboratory record audit trails are reviewed together with the record by the record reviewer.
-17. Standalone system audit trails are reviewed by the System Owner.
-18. Each review is documented in FL-EDMS.
-19. Record the identity of operators who enter, change, confirm, or delete data, including the date and time.
-20. Record the creation, change, and cancellation of access authorizations.
-21. Restrict system access to authorized individuals. Do not use shared login credentials for actions that must be attributable to an individual.
-22. Document authorized personnel's access privileges.
-23. Where possible, use technical controls to restrict changes to specifications, process parameters, data, or manufacturing and testing methods.
-24. For electronic signatures used under 21 CFR Part 11:
+14. The determination is recorded in the system inventory.
+15. Review audit trails associated with regulated records as part of the review of those records. Where regulations specify a review frequency, apply that frequency to the audit trail.
+16. Otherwise, the QA Manager sets the frequency in the system inventory using process knowledge and a risk assessment that considers data criticality, controls, and product-quality impact.
+17. Laboratory record audit trails are reviewed together with the record by the record reviewer.
+18. Standalone system audit trails are reviewed by the System Owner.
+19. Each review is documented in FL-EDMS.
+20. Record the identity of operators who enter, change, confirm, or delete data, including the date and time.
+21. Record the creation, change, and cancellation of access authorizations.
+22. Restrict system access to authorized individuals. Do not use shared login credentials for actions that must be attributable to an individual.
+23. Document authorized personnel's access privileges.
+24. Where possible, use technical controls to restrict changes to specifications, process parameters, data, or manufacturing and testing methods.
+25. For electronic signatures used under 21 CFR Part 11:
     - Ensure each signature is unique to one individual, is not reused or reassigned, and is linked to its record. Include the signer's name, the date and time, and the meaning of the signature with the signed record.
     - Verify an individual's identity before establishing, assigning, certifying, or otherwise authorizing that individual's electronic signature.
     - For signatures not based on biometrics, require at least two distinct identification components, such as an identification code and password. For a series of signings during one continuous period of controlled system access, require all components for the first signing and at least one component for subsequent signings. For signings outside that period, require all components for each signing.
     - Ensure non-biometric signature components are used only by their genuine owners, and that attempts by anyone else to use them require collaboration by two or more individuals. Design biometric signatures so they cannot be used by anyone other than their genuine owners.
     - For identification codes and passwords, maintain unique combinations; periodically check, recall, or revise issuances; deauthorize potentially compromised tokens, cards, or other devices and issue replacements using suitable controls; use safeguards to prevent unauthorized use and to detect and report attempted unauthorized use promptly; and initially and periodically test devices that bear or generate identification-code or password information.
-    - For signatures used in place of handwritten signatures, certify to FDA, before or at the time of use, that the signatures are intended to be the legally binding equivalent of handwritten signatures. This certification applies to the electronic signatures used in FL-EDMS and is made before first use.
-25. Access to each system is approved by the System Owner (with Quality Assurance concurrence for GMP-critical systems) on a documented request recorded in FL-EDMS.
-26. The System Administrator and the System Owner review access authorizations at least annually; record, data, and audit-trail reviews are performed by the roles assigned in this section.
-27. Completion of each review is documented in FL-EDMS.
+    - For signatures used in place of handwritten signatures, certify to FDA, before or at the time of use, that the signatures are intended to be the legally binding equivalent of handwritten signatures.
+    - This certification applies to the electronic signatures used in FL-EDMS and is made before first use.
+26. Access to each system is approved by the System Owner (with Quality Assurance concurrence for GMP-critical systems) on a documented request recorded in FL-EDMS.
+27. The System Administrator and the System Owner review access authorizations at least annually; record, data, and audit-trail reviews are performed by the roles assigned in this section.
+28. Completion of each review is documented in FL-EDMS.
 
 ### 4.5 Backup, recovery, and continuity
 

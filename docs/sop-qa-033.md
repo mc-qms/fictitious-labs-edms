@@ -1,6 +1,6 @@
 # SOP-QA-033 — Regulatory Inspection Management
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -70,6 +70,7 @@ Does not cover internal audits or supplier audits. Internal audits follow SOP-QA
 12. The QA Manager briefs front room personnel on this procedure.
 13. The QA Manager briefs back room personnel on this procedure.
 14. The QA Manager briefs subject matter experts on this procedure.
+15. Personnel prepare documents in accordance with SOP-QA-001, Good Documentation Practices.
 
 ### 4.2 Host the inspection
 
@@ -100,7 +101,6 @@ Does not cover internal audits or supplier audits. Internal audits follow SOP-QA
 25. The QA Manager holds a daily review with back room personnel.
 26. The QA Manager records any observations raised by the inspectors in the inspection record.
 27. Quality Assurance files inspection notes in the inspection record in FL-EDMS.
-28. Personnel prepare documents in accordance with SOP-QA-001, Good Documentation Practices.
 
 ### 4.3 Respond to observations
 

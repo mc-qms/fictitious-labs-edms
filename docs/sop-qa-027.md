@@ -1,6 +1,6 @@
 # SOP-QA-027 — Batch Record Content and Control
 
-**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-02 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -68,11 +68,11 @@ Does not cover the review of completed batch records or the release, rejection, 
 ### 4.3 Issue the executed batch record
 
 1. Assign a unique batch number to the batch in FL-EDMS before manufacture begins.
-2. Reproduce the effective master batch record exactly to create the executed batch record for the batch.
-3. Verify the reproduction against the effective master batch record, including:
+2. Quality Assurance reproduces the effective master batch record exactly to create the executed batch record for the batch.
+3. Quality Assurance verifies the reproduction against the effective master batch record, including:
    - Every page is present and in sequence.
    - Every entry field, parameter, and limit matches the master batch record.
-4. Sign and date the verification on the executed batch record.
+4. Quality Assurance signs and dates the verification on the executed batch record.
 5. Record the issuance in FL-EDMS, stating the batch number, the master batch record version issued, the number of pages, and the date of issue.
 6. Print the batch number and the page number, stated as page X of Y, on every page of the executed batch record.
 

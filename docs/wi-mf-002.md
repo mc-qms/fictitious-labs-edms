@@ -1,10 +1,10 @@
 # WI-MF-002 — Line Clearance and Room/Equipment Turnaround
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-03-02 · Owner: Manufacturing
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-03 · Owner: Manufacturing
 
 ## 1. Purpose
 
-This instruction describes how to perform and verify line clearance in manufacturing rooms and on manufacturing equipment before a batch or campaign begins. It sits under SOP-QA-027, Batch Record Content and Control, and SOP-QA-024, Aseptic Processing and Media Fills.
+This instruction describes how to perform and verify line clearance in manufacturing rooms and on manufacturing equipment before a batch or campaign begins. It sits under SOP-QA-027, Batch Record Content and Control, and SOP-QA-024, Aseptic Processing and Media Fills. Use SOP-QA-022, Labeling and Packaging Control, for packaging line clearance. This instruction applies only to manufacturing rooms and equipment.
 
 ## 2. Perform line clearance
 
@@ -27,10 +27,7 @@ This instruction describes how to perform and verify line clearance in manufactu
 17. Record each completed checklist item in the batch record.
 18. Make each record entry under SOP-QA-001, Good Documentation Practices.
 19. Sign and date the completed checklist in the batch record.
-20. Present the completed checklist to the second person for verification.
-21. Stop the start of the batch if any checklist item fails.
-22. Notify the Manufacturing Supervisor if any checklist item fails.
-23. Notify Quality Assurance if any checklist item fails.
+20. If any checklist item fails, follow the failure path in section 3.
 
 ## 3. Verify and release the room for the next batch
 
@@ -51,8 +48,6 @@ This instruction describes how to perform and verify line clearance in manufactu
 15. Notify the Manufacturing Supervisor of a failed clearance.
 16. Notify Quality Assurance of a failed clearance.
 17. Handle a product impact from a failed clearance under SOP-QA-010, Handling of Deviations.
-18. Use SOP-QA-022, Labeling and Packaging Control, for packaging line clearance.
-19. Apply this instruction only to manufacturing rooms and equipment.
 
 ## 4. Control of this instruction
 
