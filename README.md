@@ -8,7 +8,7 @@ that stay findable, change notes — because that is what it is for.
 
 ## What's inside
 
-97 controlled documents: 71 SOPs (Good Documentation Practices, Document
+99 controlled documents: 72 SOPs (Good Documentation Practices, Document
 Control, Change Control, Deviations, CAPA, Batch Record Review and Product
 Release, Computerized Systems & Data Integrity, and the rest of a small
 quality system's backbone), 7 work instructions, a Validation Master Plan,
@@ -19,7 +19,10 @@ superseded — check the acceptance criteria before you trust an old
 result), plus peptide mapping, size-exclusion chromatography, CE-SDS,
 bacterial endotoxins, bioburden, and pH. Also the assay worksheet form,
 and the master batch record for FL-101 in two versions (v2.0 effective,
-v1.0 superseded).
+v1.0 superseded). Beyond the FL-101 set, the library carries the Waters
+Alliance HPLC platform's operating SOP and a reference impurity method
+(fluconazole, per the USP monograph) that the laboratory uses to
+demonstrate platform performance and train analysts.
 
 ## How it was made
 
