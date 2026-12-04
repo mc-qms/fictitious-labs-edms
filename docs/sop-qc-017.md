@@ -1,6 +1,6 @@
 # SOP-QC-017 — Operation of the Waters Alliance HPLC System with Empower
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-12-04 · Owner: Quality Control
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-04 · Owner: Quality Control
 
 ## 1. Purpose
 
@@ -52,9 +52,10 @@ Applies to the Waters Alliance separations modules and their detectors in the Qu
 
 1. Open the project for the work in Empower and confirm the instrument method matches the test method's stated conditions before building the run. A mismatch is corrected in the instrument method, never by editing the test method's conditions to match the system.
 2. Group the instrument method into a method set with the processing method the test method or the laboratory's processing convention specifies.
-3. Build the sample set in the order the test method states: suitability injections first, then standards and samples. Confirm vial positions in the sample set against the loaded carousels before starting.
-4. Start the run and confirm the first injection begins and pressure and baseline behave as expected before leaving the system unattended.
-5. Do not modify an instrument method, method set, or sample set while a run is in progress, except to stop the run.
+3. Load the prepared solutions into autosampler vials, cap and label each vial, and place the vials in the sample carousels. Record each vial's identity and carousel position in the run record.
+4. Build the sample set in the order the test method states: suitability injections first, then standards and samples, each drawn from its loaded vial. Confirm the vial positions in the sample set against the loaded carousels before starting.
+5. Start the run and confirm the first injection begins and pressure and baseline behave as expected before leaving the system unattended.
+6. Do not modify an instrument method, method set, or sample set while a run is in progress, except to stop the run.
 
 ### 5.5 Shutdown and storage
 
@@ -83,3 +84,4 @@ The run record for each analysis — sample set, instrument method identifier, c
 ## 8. Revision history
 
 - v1.0 (2026-12-04): Initial issue.
+- v1.1 (2026-12-04): Vial loading made an explicit step of the run sequence, ahead of sample-set construction.

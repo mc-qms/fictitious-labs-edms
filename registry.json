@@ -816,7 +816,7 @@
    "version": "1.1"
   },
   {
-    "change_note": "Added Dec 4, 2026: the operating procedure for the laboratory's Waters Alliance HPLC systems under Empower 3 control — startup and inspection, dry and wet priming, System Prep, column installation and conditioning, sample-set runs, shutdown and column storage, with maintenance handed to SOP-QA-020. Written from the manufacturer's operator documentation (Alliance e2695 Separations Module Operator's Guide, 715003794; Empower 3 Getting Started Guide, 715005480). Carries a Definitions section, per the Dec 3, 2026 convention for new documents.",
+    "change_note": "Added Dec 4, 2026: the operating procedure for the laboratory's Waters Alliance HPLC systems under Empower 3 control — startup and inspection, dry and wet priming, System Prep, column installation and conditioning, sample-set runs, shutdown and column storage, with maintenance handed to SOP-QA-020. Written from the manufacturer's operator documentation (Alliance e2695 Separations Module Operator's Guide, 715003794; Empower 3 Getting Started Guide, 715005480). Carries a Definitions section, per the Dec 3, 2026 convention for new documents. Revision 1.1, Dec 4, 2026: vial loading made an explicit step of the Empower run sequence, closing the seam the TM-QC-108 HFE pass exposed.",
     "effective_date": "2026-12-04",
     "file": "docs/sop-qc-017.md",
     "number": "SOP-QC-017",
@@ -824,7 +824,7 @@
     "status": "Effective",
     "title": "Operation of the Waters Alliance HPLC System with Empower",
     "type": "SOP",
-    "version": "1.0"
+    "version": "1.1"
   },
   {
    "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): divided-manufacturing forwarding rule stated once, in section 4.3; the bare CBER step deleted from section 4.2; monthly QA Manager status report given a step in section 4.3; uninvoked SOP-QA-014 dropped from References.",
@@ -1003,7 +1003,7 @@
    "version": "1.1"
   },
   {
-    "change_note": "Added Dec 4, 2026: the laboratory's reference HPLC method, executing the USP Fluconazole organic impurities test under the conditions published in Waters application note 720008254 (XSelect HSS T3, 80:20 water:acetonitrile, 0.5 mL/min, 260 nm). Maintained as the Alliance platform's reference method, used to demonstrate platform performance and to train analysts on impurity testing. The method states system suitability only; acceptance is per the current USP monograph.",
+    "change_note": "Added Dec 4, 2026: the laboratory's reference HPLC method, executing the USP Fluconazole organic impurities test under the conditions published in Waters application note 720008254 (XSelect HSS T3, 80:20 water:acetonitrile, 0.5 mL/min, 260 nm). Maintained as the Alliance platform's reference method, used to demonstrate platform performance and to train analysts on impurity testing. The method states system suitability only; acceptance is per the current USP monograph. Revision 1.1, Dec 4, 2026 (HFE pass on Manuel's cold read of the issued method): the summary procedure replaced with executable steps — solution preparations with quantities, vial loading, sample-set construction, a suitability failure path, and the result formula set out with its terms defined. No conditions or criteria changed.",
     "effective_date": "2026-12-04",
     "file": "docs/tm-qc-108.md",
     "number": "TM-QC-108",
@@ -1011,7 +1011,7 @@
     "status": "Effective",
     "title": "Organic Impurities in Fluconazole by HPLC",
     "type": "Test Method",
-    "version": "1.0"
+    "version": "1.1"
   },
   {
    "change_note": "Revision 1.1, Dec 2, 2026 (library cold-read pass, tranche 2): the label table retest-date source repointed from SOP-QC-002 to SOP-QC-016, Stability Program, and References updated.",
