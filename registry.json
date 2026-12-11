@@ -266,7 +266,7 @@
    "version": "1.0"
   },
   {
-   "change_note": "Revision 2.5, Dec 10, 2026 (author restructure): procedure reorganized into category sections, with Category B established before Category A (section 4.3 before 4.4), from lower to higher control; shared requirements consolidated in section 4.2. No control added or removed.",
+   "change_note": "Revision 2.6, Dec 10, 2026 (author revision): Category B controls reduced to the general requirements of section 4.2; Category B tools are no longer registered, individually assessed, approved, or reviewed as tools, and section 1 states that FDA requirements do not govern drafting or workflow assistance.",
    "effective_date": "2026-12-10",
    "file": "docs/sop-qa-019.md",
    "number": "SOP-QA-019",
@@ -274,7 +274,7 @@
    "status": "Effective",
    "title": "Use of Artificial Intelligence Tools in Regulated Activities (United States)",
    "type": "SOP",
-   "version": "2.5"
+   "version": "2.6"
   },
   {
    "change_note": "Revision 1.4, Dec 3, 2026 (per Manuel's disposition of the cold-read pass): the Validation Engineer role title is swept to Validation, the function, throughout.",
