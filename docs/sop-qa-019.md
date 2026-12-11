@@ -1,6 +1,6 @@
 # SOP-QA-019 — Use of Artificial Intelligence Tools in Regulated Activities (United States)
 
-**Fictitious Labs Inc.** · Version 2.9 · Effective 2026-12-10 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 2.10 · Effective 2026-12-10 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -78,7 +78,11 @@ A Category B tool is not registered, individually risk-assessed, or approved bef
 8. Assess risks to product quality and patient protection using the quality risk management process of SOP-QA-009, Quality Risk Management, which identifies hazards, analyzes and evaluates associated risks, and considers risk controls.
 9. Base the assessment on scientific knowledge and available evidence.
 10. Make the level of effort, formality, and documentation proportionate to the risk, uncertainty, importance, and complexity of the decision.
-11. Address the AI-specific assessment factors: the tool's autonomy (what it does without human direction); the sensitivity of the data it receives or produces; the criticality of the output to a record or decision; and how detectable the tool's failure modes are by a qualified reviewer. Consider the strength and limitations of the information used in the assessment.
+11. Consider the strength and limitations of the information used in the assessment. Address the AI-specific assessment factors:
+    - The tool's autonomy (what it does without human direction);
+    - The sensitivity of the data it receives or produces;
+    - The criticality of the output to a record or decision; and
+    - How detectable the tool's failure modes are by a qualified reviewer.
 12. Record relevant assumptions and uncertainty in the assessment record in FL-EDMS.
 13. Evaluate proposed controls to determine whether they reduce risk to an acceptable level. Consider whether a control could introduce new risks or increase existing risks.
 14. Reassess the risk with the controls in place, repeating steps 8 to 13.

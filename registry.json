@@ -266,7 +266,7 @@
    "version": "1.0"
   },
   {
-   "change_note": "Revision 2.9, Dec 10, 2026 (author cold read): purpose reduced to its single sentence, with the basis statements moved to section 2; scope tightened and examples added under each category; responsibilities corrected for unregistered Category B uses; long steps in sections 4.1 and 4.3 split; redundant category qualifiers removed within section 4.3; the record-error step moved to section 4.3; monitoring documentation and communication combined.",
+   "change_note": "Revision 2.10, Dec 10, 2026 (editorial): the four assessment factors in section 4.3 step 11 set out as sub-bullets, matching the selection criteria in step 1.",
    "effective_date": "2026-12-10",
    "file": "docs/sop-qa-019.md",
    "number": "SOP-QA-019",
@@ -274,7 +274,7 @@
    "status": "Effective",
    "title": "Use of Artificial Intelligence Tools in Regulated Activities (United States)",
    "type": "SOP",
-   "version": "2.9"
+   "version": "2.10"
   },
   {
    "change_note": "Revision 1.4, Dec 3, 2026 (per Manuel's disposition of the cold-read pass): the Validation Engineer role title is swept to Validation, the function, throughout.",
