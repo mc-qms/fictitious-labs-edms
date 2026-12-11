@@ -266,7 +266,7 @@
    "version": "1.0"
   },
   {
-   "change_note": "Revision 2.7, Dec 10, 2026 (editorial): section 4.3 reframed; the Category B exemptions moved out of the numbered steps into the section lead-in, leaving the steps as actions.",
+   "change_note": "Revision 2.8, Dec 10, 2026 (author restructure): selection moved into the Category A section; section 4 now runs general requirements (4.1), Category B (4.2), Category A (4.3), monitoring outcomes (4.4). No control added or removed.",
    "effective_date": "2026-12-10",
    "file": "docs/sop-qa-019.md",
    "number": "SOP-QA-019",
@@ -274,7 +274,7 @@
    "status": "Effective",
    "title": "Use of Artificial Intelligence Tools in Regulated Activities (United States)",
    "type": "SOP",
-   "version": "2.7"
+   "version": "2.8"
   },
   {
    "change_note": "Revision 1.4, Dec 3, 2026 (per Manuel's disposition of the cold-read pass): the Validation Engineer role title is swept to Validation, the function, throughout.",
