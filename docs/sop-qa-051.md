@@ -42,10 +42,10 @@ Before approval, each tool is classified by the criticality of its application: 
 ### 4.1 Selection
 
 1. Select an AI tool for a defined regulated use. Selection considers:
-   - Fit for the defined task;
-   - Data handling — no GMP or confidential data is sent to a service not approved for it;
-   - Sufficient transparency about the model and its limitations for the risk involved; and
-   - Whether the tool's output can be verified by a qualified reviewer.
+    - Fit for the defined task;
+    - Data handling — no GMP or confidential data is sent to a service not approved for it;
+    - Sufficient transparency about the model and its limitations for the risk involved; and
+    - Whether the tool's output can be verified by a qualified reviewer.
 2. The Requester submits the proposed tool and intended use to Quality Assurance.
 3. Before use, identify the intended use and the regulated records, submissions, or quality decisions the tool may affect.
 4. The intended use, the permitted use, and the tool's classification are documented in the tool's entry in the AI tool register in FL-EDMS, which is how users determine what a tool is approved for.

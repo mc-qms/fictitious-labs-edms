@@ -89,8 +89,8 @@ These are examples; select and justify the procedure-specific range in the proto
 1. When applicable, estimate the DL or QL by visual evaluation, signal-to-noise, or standard deviation and slope.
 2. For signal-to-noise estimates, a ratio of 3:1 is generally acceptable for the DL and at least 10:1 for the QL.
 3. When using standard deviation and slope, calculate:
-   - DL = 3.3σ/S
-   - QL = 10σ/S
+    - DL = 3.3σ/S
+    - QL = 10σ/S
    where σ is the standard deviation of response and S is the calibration-curve slope.
 4. Validate a calculated or extrapolated DL using suitable samples near or at the DL.
 5. Confirm an estimated QL using suitable samples near or at the QL. The QL may instead be validated through accuracy and precision.

@@ -80,11 +80,11 @@ Does not cover market withdrawals of product for purely commercial reasons with 
 
 1. The Recall Coordinator coordinates a recall strategy for the specific event.
 2. Document:
-   - The product and batches involved and the reason for the recall.
-   - The depth of the recall: user or consumer, retail, or wholesale level, as appropriate to the event.
-   - Whether a public warning is needed and, if so, its intended audience and distribution.
-   - The method and level of effectiveness checks.
-   - Instructions for affected accounts on stopping further distribution or use and handling affected product.
+    - The product and batches involved and the reason for the recall.
+    - The depth of the recall: user or consumer, retail, or wholesale level, as appropriate to the event.
+    - Whether a public warning is needed and, if so, its intended audience and distribution.
+    - The method and level of effectiveness checks.
+    - Instructions for affected accounts on stopping further distribution or use and handling affected product.
 3. Set the recall depth and communications based on the risk, distribution, how readily the product and defect can be identified, how much product may remain unused, and the continued availability of essential products.
 4. The Recall Coordinator proposes an effectiveness-check level for the recall strategy. The selection is based on the risk assessment, the recall depth, and the number of consignees; a Level B percentage is set case by case, proportionate to the risk, and documented in the strategy.
 

@@ -47,11 +47,11 @@ Does not cover product-specific quality reviews, which follow SOP-QA-021, Annual
 1. The review period is the preceding 12 months, or the period since the last review if shorter. Inputs are collected from the systems of record in FL-EDMS and verified by the process owners for their areas before the review.
 2. Assess progress toward quality-system objectives.
 3. Review the performance indicators used to monitor the effectiveness of quality-system processes, as defined in the management review template maintained by Quality Assurance in FL-EDMS. Consider indicators concerning:
-   - Complaints, deviations, corrective and preventive actions (CAPA), and change management.
-   - Feedback on outsourced activities and supplier performance.
-   - Self-assessments, including risk assessments, trending, and internal audits under SOP-QA-007.
-   - External assessments, including regulatory inspections and findings, and customer audits.
-   - The annual product quality review under SOP-QA-021, out-of-specification and complaint trends, training status, and overdue items of every kind.
+    - Complaints, deviations, corrective and preventive actions (CAPA), and change management.
+    - Feedback on outsourced activities and supplier performance.
+    - Self-assessments, including risk assessments, trending, and internal audits under SOP-QA-007.
+    - External assessments, including regulatory inspections and findings, and customer audits.
+    - The annual product quality review under SOP-QA-021, out-of-specification and complaint trends, training status, and overdue items of every kind.
 4. Consider internal and external factors that may affect the quality system. These may include emerging regulations, guidance and quality issues; relevant innovations; changes in the business environment or objectives; and changes in product ownership.
 
 ### 4.3 Evaluate the quality system

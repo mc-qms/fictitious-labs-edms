@@ -36,14 +36,14 @@ Does not cover the validation of the analytical procedures that execute specific
 
 1. Identify each test the specification must contain, from the quality attributes of the product or material and the expectations of the governing regulations.
 2. Reference the analytical procedure that performs each test, including:
-   - The test method number, where a numbered test method exists.
-   - The validated procedure approved under SOP-QC-003, Analytical Procedure Validation, where no numbered test method exists.
+    - The test method number, where a numbered test method exists.
+    - The validated procedure approved under SOP-QC-003, Analytical Procedure Validation, where no numbered test method exists.
 3. Propose an acceptance criterion for each test.
 4. Justify each proposed criterion in a rationale record, using the applicable data provided by the Process Owner, including:
-   - Process capability data from validation and routine manufacture.
-   - Stability data generated under SOP-QC-002, Stability Testing.
-   - The capability and variability of the analytical procedure.
-   - Any limit set by regulation or compendial requirement.
+    - Process capability data from validation and routine manufacture.
+    - Stability data generated under SOP-QC-002, Stability Testing.
+    - The capability and variability of the analytical procedure.
+    - Any limit set by regulation or compendial requirement.
 5. State the stage at which each test applies, as release, stability, in-process, or receipt.
 6. The Process Owner confirms that each proposed criterion is achievable by the process as validated.
 7. Submit the draft specification and its rationale record to Quality Assurance for approval.

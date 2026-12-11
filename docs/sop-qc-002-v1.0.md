@@ -125,9 +125,9 @@ FL-101 drug substance is stored frozen; its long-term condition is −20 °C ± 
 
 1. If primary-batch long-term data do not cover the approved shelf life or proposed retest period, continue stability testing after approval using production batches.
 2. When three production batches have long-term data covering the approved period, no additional commitment study is needed. Otherwise:
-   - If data are available for three production batches, continue those batches through the proposed period.
-   - If data are available for fewer than three production batches, continue those batches and add batches to reach at least three.
-   - If no production-batch data are available, place the first three production batches on long-term studies through the proposed period.
+    - If data are available for three production batches, continue those batches through the proposed period.
+    - If data are available for fewer than three production batches, continue those batches and add batches to reach at least three.
+    - If no production-batch data are available, place the first three production batches on long-term studies through the proposed period.
 3. Use the primary-batch protocol for commitment batches unless a different approach is scientifically justified.
 4. Apply the relevant accelerated or intermediate testing requirements.
 5. Conduct an ongoing stability study after a significant process or packaging change or significant deviation.

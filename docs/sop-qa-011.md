@@ -48,9 +48,9 @@ Does not cover the investigations that feed it, which follow SOP-QA-010, Handlin
 2. If the cause is not established or remains uncertain, the CAPA Owner, together with Quality Assurance, determines and documents that the cause is not established, recording the uncertainty.
 3. Quality Assurance routes the issue back to the owner of the source investigation (for a deviation, the Investigator under SOP-QA-010, Handling of Deviations) for follow-up. If follow-up cannot establish the cause, the CAPA proceeds against the most likely cause, with the uncertainty and its basis documented in the CAPA record.
 4. Distinguish the type of action:
-   - A corrective action addresses the cause of a problem that has occurred.
-   - A preventive action addresses the cause of a problem that could occur.
-   - Fixing the instance of the problem is neither a corrective action nor a preventive action.
+    - A corrective action addresses the cause of a problem that has occurred.
+    - A preventive action addresses the cause of a problem that could occur.
+    - Fixing the instance of the problem is neither a corrective action nor a preventive action.
 5. Define actions that address the identified cause. Consider whether the actions could introduce new risks or increase existing risks. Set the level of effort and documentation in proportion to the risk, uncertainty, importance, and complexity of the issue.
 6. Define the effectiveness check in the action plan before implementing the actions. Specify the evidence, the criteria for determining whether the check is effective, and how and when the evidence will be assessed. Every CAPA must close with the effectiveness check defined when the action is planned; do not define or change the check only after the actions are complete.
 7. The CAPA record states, for the effectiveness check: the evidence to be reviewed, the objective pass criteria, the check date (a defined period after implementation), and who performs the check.

@@ -50,9 +50,9 @@ Manufacturing maintains this strategy, with input from QC Microbiology; Quality 
 1. Quality Assurance approves this strategy and each revision of it.
 2. Review this strategy at least annually, as part of the review assigned by SOP-QA-024, Aseptic Processing and Media Fills.
 3. Review this strategy additionally whenever any of the following occurs:
-   - An aseptic process simulation failure.
-   - An adverse environmental monitoring trend.
-   - A change to the facility, equipment, process, or personnel model.
+    - An aseptic process simulation failure.
+    - An adverse environmental monitoring trend.
+    - A change to the facility, equipment, process, or personnel model.
 4. Make each revision through SOP-QA-004, Change Control.
 5. Include, in every revision, each element of section 3 of this strategy; an element may be marked not applicable only with a documented justification approved by Quality Assurance.
 

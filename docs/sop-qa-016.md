@@ -62,16 +62,16 @@ Does not cover cleaning validation, analytical procedure validation, or computer
 2. Quality Assurance approves the protocol.
 3. Authorization to execute the protocol is obtained under step 11 of this section.
 4. Include the following elements in every protocol; the batch-release element is included whenever validation batches may be released for distribution, as decided by Quality Assurance at protocol approval:
-   - A process description and reference to the applicable Master Batch Record.
-   - Responsibilities for protocol execution and review.
-   - CQAs, CPPs, their limits, and the basis for acceptance criteria.
-   - Other monitored attributes or parameters and the reason for monitoring them.
-   - Equipment, facilities, monitoring and recording equipment, and calibration status.
-   - Analytical methods and their validation status for the intended use.
-   - In-process controls, additional tests, and their criteria and rationale.
-   - The sampling plan and its rationale.
-   - How results will be recorded and evaluated.
-   - The batch-release or certification process, if applicable.
+    - A process description and reference to the applicable Master Batch Record.
+    - Responsibilities for protocol execution and review.
+    - CQAs, CPPs, their limits, and the basis for acceptance criteria.
+    - Other monitored attributes or parameters and the reason for monitoring them.
+    - Equipment, facilities, monitoring and recording equipment, and calibration status.
+    - Analytical methods and their validation status for the intended use.
+    - In-process controls, additional tests, and their criteria and rationale.
+    - The sampling plan and its rationale.
+    - How results will be recorded and evaluated.
+    - The batch-release or certification process, if applicable.
 5. Before validation batches begin, confirm that critical starting- and packaging-material suppliers are qualified.
 6. If this is not done, document the quality-risk-management justification.
 7. Confirm that the equipment, facilities, utilities, systems, and test methods needed for the process are qualified or validated for their intended use.

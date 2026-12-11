@@ -61,10 +61,10 @@ Complaint investigation, product recalls, and clinical trial safety reporting ar
 12. When information is incomplete or the assessment is uncertain, Regulatory Affairs pursues follow-up information promptly; uncertainty does not extend the 15-calendar-day deadline for a serious and unexpected experience, and the case is reported on the information available.
 13. Before applying the biological product deviation criteria below, determine whether the Company holds the biological product license and had control over the product when the deviation occurred. A manufacturing, holding, or distribution step performed by another person under contract is considered under the Company's control when the Company arranged for that step while the product was in its control. Fictitious Labs holds the biologics license for FL-101 and has control over the product through its manufacture and distribution, so this condition is met.
 14. If the Company meets this applicability condition, assess whether the event:
-   - Is associated with manufacturing, testing, processing, packing, labeling, storage, holding, or distribution;
-   - Represents a deviation or unexpected event that may affect product safety, purity, or potency;
-   - Occurs at the Company's facility or a contracted facility; and
-   - Involves distributed product.
+    - Is associated with manufacturing, testing, processing, packing, labeling, storage, holding, or distribution;
+    - Represents a deviation or unexpected event that may affect product safety, purity, or potency;
+    - Occurs at the Company's facility or a contracted facility; and
+    - Involves distributed product.
 15. Report as soon as possible and no later than 45 calendar days after the Company, its agent, or another person acting under its control obtains information reasonably suggesting that a reportable event occurred.
 16. Use Form FDA-3486.
 17. Send the completed form to the CBER Document Control Center or submit it through CBER's electronic web-based application.
@@ -77,11 +77,11 @@ Complaint investigation, product recalls, and clinical trial safety reporting ar
 3. The QA Manager authorizes submission.
 4. Regulatory Affairs submits electronically through FDA's electronic submissions gateway to CBER; the submission and FDA's receipt confirmation are documented in the case record in FL-EDMS. Paper submission is used only under a written FDA waiver.
 5. For nonvaccine biological product ICSRs, include:
-   - **Patient:** the applicable patient identification code, age or date of birth, gender, and weight.
-   - **Event:** the outcome, event and report dates, event description and medical narrative, adverse experience terms, relevant tests and dates, laboratory data, and relevant patient history.
-   - **Product:** the suspect product name, dose, frequency, route, therapy dates, indication, combination-product status, prescription or nonprescription status, whether the event abated after stopping or reducing the dose, whether it reappeared after reintroduction, lot number, expiration date, NDC number or other unique identifier, and concomitant medical products and therapy dates.
-   - **Reporter:** the initial reporter's name, address, telephone number, whether the reporter is a healthcare professional, and the reporter's occupation if applicable.
-   - **Applicant:** the applicant's name and contact office address, telephone number, report source, date received, application number and type, whether the ICSR is a 15-day Alert report, whether it is initial or follow-up, and a unique case identification number that remains the same for initial and subsequent follow-up reports.
+    - **Patient:** the applicable patient identification code, age or date of birth, gender, and weight.
+    - **Event:** the outcome, event and report dates, event description and medical narrative, adverse experience terms, relevant tests and dates, laboratory data, and relevant patient history.
+    - **Product:** the suspect product name, dose, frequency, route, therapy dates, indication, combination-product status, prescription or nonprescription status, whether the event abated after stopping or reducing the dose, whether it reappeared after reintroduction, lot number, expiration date, NDC number or other unique identifier, and concomitant medical products and therapy dates.
+    - **Reporter:** the initial reporter's name, address, telephone number, whether the reporter is a healthcare professional, and the reporter's occupation if applicable.
+    - **Applicant:** the applicant's name and contact office address, telephone number, report source, date received, application number and type, whether the ICSR is a 15-day Alert report, whether it is initial or follow-up, and a unique case identification number that remains the same for initial and subsequent follow-up reports.
 
    Do not include an individual patient's name or address; use a unique patient identification code. These fields apply to FL-101 reports; where a field's information is missing, Regulatory Affairs documents the follow-up attempts made to obtain it in the case record.
 6. Submit follow-up reports within 15 calendar days after receiving new information or as requested by FDA.
@@ -91,11 +91,11 @@ Complaint investigation, product recalls, and clinical trial safety reporting ar
 10. Regulatory Affairs assesses it against the initial report, and links it to the initial report by the same case identification number.
 11. Submit adverse experiences not reported as 15-day Alert reports at quarterly intervals for three years from the biologics license issuance date, then annually. Submit each quarterly report within 30 days after the quarter closes and each annual report within 60 days after the license anniversary date. The first quarter begins on the license issuance date. FDA may change these intervals by written notice.
 12. Include in each periodic report:
-   - A narrative summary and analysis;
-   - An analysis of 15-day Alert reports submitted during the interval;
-   - A history of actions taken because of adverse experiences;
-   - An index of ICSRs submitted in the report; and
-   - ICSRs for serious expected and nonserious adverse experiences not previously reported as 15-day Alert reports.
+    - A narrative summary and analysis;
+    - An analysis of 15-day Alert reports submitted during the interval;
+    - A history of actions taken because of adverse experiences;
+    - An index of ICSRs submitted in the report; and
+    - ICSRs for serious expected and nonserious adverse experiences not previously reported as 15-day Alert reports.
 13. Submit ICSRs to FDA once. Except for 15-day Alert information, periodic reporting does not apply to information from postmarketing studies, scientific literature, or foreign marketing experience.
 14. Regulatory Affairs maintains the reporting calendar in FL-EDMS covering 15-day, quarterly, annual, and distribution deadlines.
 15. Regulatory Affairs compiles and routes each periodic report for QA Manager review.
@@ -108,13 +108,13 @@ Complaint investigation, product recalls, and clinical trial safety reporting ar
 
 1. Submit distribution information to CBER at six-month intervals, unless FDA gives written notice requiring a different schedule.
 2. Include:
-   - The quantity distributed, including quantities distributed to distributors;
-   - Bulk lot number;
-   - Fill lot numbers and total dosage units distributed for each strength or potency;
-   - Label lot number if different from the fill lot number;
-   - Labeled expiration date;
-   - Number of doses in the fill lot or label lot; and
-   - The date the lot was released for distribution.
+    - The quantity distributed, including quantities distributed to distributors;
+    - Bulk lot number;
+    - Fill lot numbers and total dosage units distributed for each strength or potency;
+    - Label lot number if different from the fill lot number;
+    - Labeled expiration date;
+    - Number of doses in the fill lot or label lot; and
+    - The date the lot was released for distribution.
 3. Include significant returns of a fill lot or label lot. FDA may require more detailed distribution information.
 4. Submit reports electronically in a format FDA can process, review, and archive, unless FDA grants a written temporary waiver for good cause shown.
 5. FL-101 is a CBER-regulated product; the six-month interval runs from the biologics license issuance date and is tracked in the reporting calendar in FL-EDMS. Regulatory Affairs prepares each distribution report from the distribution records held under SOP-QA-023, Warehouse and Distribution Control.

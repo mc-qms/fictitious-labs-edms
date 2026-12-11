@@ -106,11 +106,11 @@ Note: Personnel assigned duties involving computerized systems must have appropr
 11. For records supporting batch release, ensure printouts can indicate whether data changed after original entry.
 12. For systems within the scope of 21 CFR Part 11, determine whether each system is a closed system or an open system before regulated use. The QA Manager, with the System Owner, makes the classification and determines which Part 11 controls apply.
 13. Apply the Part 11 controls for the system's classification:
-   - For closed systems, apply the applicable controls in 21 CFR Part 11 § 11.10, including the controls listed below.
-   - For open systems, apply the applicable controls in § 11.10 and additional measures as needed to protect record authenticity, integrity, and, as appropriate, confidentiality from creation to receipt. Additional measures may include document encryption and appropriate digital signature standards.
-   - Protect records so they can be accurately and readily retrieved throughout their retention period.
-   - Use operational checks to enforce permitted sequencing of steps and events, and authority checks to ensure that only authorized individuals can perform system actions, as appropriate.
-   - Use secure, computer-generated, time-stamped audit trails to record operator actions that create, modify, or delete records. Do not obscure previously recorded information. Retain audit-trail documentation at least as long as the related records.
+    - For closed systems, apply the applicable controls in 21 CFR Part 11 § 11.10, including the controls listed below.
+    - For open systems, apply the applicable controls in § 11.10 and additional measures as needed to protect record authenticity, integrity, and, as appropriate, confidentiality from creation to receipt. Additional measures may include document encryption and appropriate digital signature standards.
+    - Protect records so they can be accurately and readily retrieved throughout their retention period.
+    - Use operational checks to enforce permitted sequencing of steps and events, and authority checks to ensure that only authorized individuals can perform system actions, as appropriate.
+    - Use secure, computer-generated, time-stamped audit trails to record operator actions that create, modify, or delete records. Do not obscure previously recorded information. Retain audit-trail documentation at least as long as the related records.
 14. The determination is recorded in the system inventory.
 15. Review audit trails associated with regulated records as part of the review of those records. Where regulations specify a review frequency, apply that frequency to the audit trail.
 16. Otherwise, the QA Manager sets the frequency in the system inventory using process knowledge and a risk assessment that considers data criticality, controls, and product-quality impact.

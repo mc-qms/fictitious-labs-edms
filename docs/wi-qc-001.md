@@ -25,17 +25,17 @@ This instruction does not govern retention samples, which are governed by SOP-QC
 5. Open FL-EDMS, the company EDMS.
 6. Create an accessioning entry for the sample on receipt.
 7. Record the following in the accessioning entry:
-   - Sample identity.
-   - Sample source.
-   - Sample quantity.
-   - Sample storage condition.
-   - Receipt date.
+    - Sample identity.
+    - Sample source.
+    - Sample quantity.
+    - Sample storage condition.
+    - Receipt date.
 8. Check the accessioning entry records each of the following:
-   - Sample identity.
-   - Sample source.
-   - Sample quantity.
-   - Sample storage condition.
-   - Receipt date.
+    - Sample identity.
+    - Sample source.
+    - Sample quantity.
+    - Sample storage condition.
+    - Receipt date.
 9. Complete the accessioning entry following SOP-QA-001, Good Documentation Practices.
 10. Handle a sample problem that may affect results under SOP-QA-010, Handling of Deviations.
 

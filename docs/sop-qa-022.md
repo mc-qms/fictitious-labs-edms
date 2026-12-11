@@ -112,10 +112,10 @@ Does not cover artwork design and regulatory approval of label content, which fo
 15. At completion of finishing operations, collect a representative sample of units and visually examine it for correct labeling.
 16. Record the results of these examinations in the batch production or control records.
 17. If cut labeling is used for immediate-container labels or cartons, apply one of these controls:
-   - dedicate the labeling and packaging line to each product and strength;
-   - use appropriate electronic or electromechanical equipment for a 100-percent examination of correct labeling;
-   - for hand-applied labels, use a 100-percent visual examination by one person with an independent check by another person; or
-   - use an automated technique that physically prevents incorrect labeling from being processed.
+    - dedicate the labeling and packaging line to each product and strength;
+    - use appropriate electronic or electromechanical equipment for a 100-percent examination of correct labeling;
+    - for hand-applied labels, use a 100-percent visual examination by one person with an independent check by another person; or
+    - use an automated technique that physically prevents incorrect labeling from being processed.
 
 18. The control selected for Fictitious Labs operations is 100-percent electronic examination where the line is fitted for it and, for hand-applied labels, 100-percent visual examination by one person with an independent check by a second person; the control in use is recorded in the batch's Packaging Instructions.
 19. On an incorrect label, printing error, failed line monitor, or other failed in-process check: stop packaging.

@@ -42,12 +42,12 @@ Does not cover release of starting materials and components for use in productio
 1. Identify the approved written procedures and master production and control record that apply to the batch. The reviewer identifies them in FL-EDMS: the applicable versions are the versions effective on the batch's manufacturing dates.
 2. Compare the batch records with the applicable approved written procedures and master production and control record.
 3. Review the documented production and control information, including:
-   - Dates and identification of major equipment and lines used.
-   - Identification and quantities of components and in-process materials used.
-   - In-process and laboratory control results.
-   - Actual yield and percentage of theoretical yield at applicable processing stages.
-   - Labeling control records and records of packaging and labeling area inspections.
-   - Sampling performed; the people who performed, supervised, or checked significant steps; and any investigations.
+    - Dates and identification of major equipment and lines used.
+    - Identification and quantities of components and in-process materials used.
+    - In-process and laboratory control results.
+    - Actual yield and percentage of theoretical yield at applicable processing stages.
+    - Labeling control records and records of packaging and labeling area inspections.
+    - Sampling performed; the people who performed, supervised, or checked significant steps; and any investigations.
 4. Compare recorded yields with the applicable limits in the master production and control record.
 5. Refer any unexplained discrepancy, including a yield outside those limits, for investigation.
 6. Identify missing, incomplete, or unexplained entries. Do not treat an unexplained discrepancy or failure to meet a specification as resolved without a documented investigation and conclusion.
