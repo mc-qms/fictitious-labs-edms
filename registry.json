@@ -145,7 +145,7 @@
    "version": "1.2"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): Risk Owner duty tied to the section 4.5 review cadence; the section 4.2 template is maintained by Quality Assurance in FL-EDMS; section 4.5 step 4 reworded as method-lending to SOP-QA-011.",
+   "change_note": "Revision 1.3, Dec 11, 2026 (targeted review against SOP-QA-019): formal-assessment threshold defined in section 4.1; section 4.3 now considers risks introduced by controls and reassesses each risk with controls in place before the residual risk is stated; control selection assigned to the Risk Owner; SOP-QA-004 and SOP-QA-010 cited at the section 4.5 review triggers.",
    "effective_date": "2026-12-03",
    "file": "docs/sop-qa-009.md",
    "number": "SOP-QA-009",
@@ -153,7 +153,7 @@
    "status": "Effective",
    "title": "Quality Risk Management",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
    "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): section 3 Initiator entry trimmed to a role summary pointing at section 4.1.",
@@ -266,7 +266,7 @@
    "version": "1.0"
   },
   {
-   "change_note": "Revision 2.11, Dec 11, 2026 (author cold read): Reviewer added to section 3 — the role the general requirements rely on was used but never assigned — and used as the defined term in sections 4.1 and 4.2.",
+   "change_note": "Revision 2.12, Dec 11, 2026: Category A risk assessments are numbered and retained as quality risk assessment records under SOP-QA-009 (section 5).",
    "effective_date": "2026-12-10",
    "file": "docs/sop-qa-019.md",
    "number": "SOP-QA-019",
@@ -274,7 +274,7 @@
    "status": "Effective",
    "title": "Use of Artificial Intelligence Tools in Regulated Activities (United States)",
    "type": "SOP",
-   "version": "2.11"
+   "version": "2.12"
   },
   {
    "change_note": "Revision 1.4, Dec 3, 2026 (per Manuel's disposition of the cold-read pass): the Validation Engineer role title is swept to Validation, the function, throughout.",
