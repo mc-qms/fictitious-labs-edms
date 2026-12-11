@@ -266,15 +266,15 @@
    "version": "1.0"
   },
   {
-   "change_note": "Revision 2.2, Dec 3, 2026 (library cold-read pass, observation round): QA Manager section 3 entry added (high residual-risk acceptance); use log added to the System Owner entry; SOP-QA-018 cited at section 4.4 step 6 for the register and use log.",
-   "effective_date": "2026-12-03",
+   "change_note": "Revision 2.3, Dec 10, 2026 (AI governance audit follow-up): SOP-QA-006, Batch Record Review and Product Release, added to section 6 references; cited in section 3 (Quality Assurance Manager role) but omitted from the reference list.",
+   "effective_date": "2026-12-10",
    "file": "docs/sop-qa-019.md",
    "number": "SOP-QA-019",
    "owner": "Quality Assurance",
    "status": "Effective",
    "title": "Use of Artificial Intelligence Tools in Regulated Activities (United States)",
    "type": "SOP",
-   "version": "2.2"
+   "version": "2.3"
   },
   {
    "change_note": "Revision 1.4, Dec 3, 2026 (per Manuel's disposition of the cold-read pass): the Validation Engineer role title is swept to Validation, the function, throughout.",
@@ -618,15 +618,15 @@
    "version": "1.2"
   },
   {
-   "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): QA Manager section 3 entry added (high residual-risk acceptance).",
-   "effective_date": "2026-12-03",
+   "change_note": "Revision 1.3, Dec 10, 2026 (AI governance audit follow-up): SOP-QA-006, Batch Record Review and Product Release, added to section 6 references; cited in section 3 (Quality Assurance Manager role) but omitted from the reference list.",
+   "effective_date": "2026-12-10",
    "file": "docs/sop-qa-051.md",
    "number": "SOP-QA-051",
    "owner": "Quality Assurance",
    "status": "Effective",
    "title": "Use of Artificial Intelligence Tools in Regulated Activities (European Union)",
    "type": "SOP",
-   "version": "1.2"
+   "version": "1.3"
   },
   {
    "change_note": "Revision 1.3, Dec 3, 2026 (library cold-read pass, observation round): alarm rule stated once in section 4.2; section 3 aligned with section 4.2 step 9 (with Quality Assurance); the two annual reviews cross-pointed; section 4.4 step 11 actor named and sentence completed.",

@@ -1,6 +1,6 @@
 # SOP-QA-051 — Use of Artificial Intelligence Tools in Regulated Activities (European Union)
 
-**Fictitious Labs Inc.** · Version 1.2 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-10 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -93,6 +93,7 @@ AI use records, including the AI tool register, intended-use requests, classific
 - SOP-QA-001, Good Documentation Practices.
 - SOP-QA-004, Change Control.
 - SOP-QA-005, Training and Qualification.
+- SOP-QA-006, Batch Record Review and Product Release.
 - SOP-QA-008, Management Review.
 - SOP-QA-009, Quality Risk Management.
 - SOP-QA-010, Handling of Deviations.
