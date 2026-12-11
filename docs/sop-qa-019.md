@@ -1,6 +1,6 @@
 # SOP-QA-019 — Use of Artificial Intelligence Tools in Regulated Activities (United States)
 
-**Fictitious Labs Inc.** · Version 2.11 · Effective 2026-12-11 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 2.12 · Effective 2026-12-11 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -111,7 +111,7 @@ A Category B tool is not registered, individually risk-assessed, or approved bef
 
 ## 5. Records
 
-AI use records, including the AI tool register, intended-use requests, Category A risk assessments and residual-risk acceptances, approvals, use logs, reviewer qualification records, and monitoring and review records, retained in FL-EDMS under the retention requirements of SOP-QA-001, Good Documentation Practices.
+AI use records, including the AI tool register, intended-use requests, Category A risk assessments (numbered and retained as quality risk assessment records under SOP-QA-009, Quality Risk Management) and residual-risk acceptances, approvals, use logs, reviewer qualification records, and monitoring and review records, retained in FL-EDMS under the retention requirements of SOP-QA-001, Good Documentation Practices.
 
 ## 6. References
 
