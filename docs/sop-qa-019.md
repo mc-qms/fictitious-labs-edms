@@ -1,6 +1,6 @@
 # SOP-QA-019 — Use of Artificial Intelligence Tools in Regulated Activities (United States)
 
-**Fictitious Labs Inc.** · Version 2.3 · Effective 2026-12-10 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 2.4 · Effective 2026-12-10 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -10,7 +10,7 @@ Establish the requirements for the selection, assessment, approval, use, and mon
 
 Applies to all personnel at Fictitious Labs Inc., a US-based biologics organization manufacturing monoclonal antibody drug substance in the United States, who use, evaluate, approve, or oversee artificial intelligence tools that draft, check, summarize, or analyze content used in regulated records, submissions, or quality decisions, where the activity is governed by United States requirements, in the following functions: Quality Assurance, Quality Control laboratory.
 
-Does not cover artificial intelligence embedded in validated manufacturing or laboratory equipment under change control, or software features that do not touch regulated records or decisions.
+Does not cover artificial intelligence embedded in validated manufacturing or laboratory equipment, or analytical or predictive models whose output cannot be verified in full against primary source records. Such models are controlled under SOP-QA-018, Computer System Validation and Data Integrity. Does not cover software features that do not touch regulated records or decisions.
 
 Where an activity or a batch is also subject to European Union requirements, SOP-QA-051, Use of Artificial Intelligence Tools in Regulated Activities (European Union), takes precedence over this procedure for that activity or batch.
 

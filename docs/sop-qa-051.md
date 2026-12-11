@@ -1,6 +1,6 @@
 # SOP-QA-051 — Use of Artificial Intelligence Tools in Regulated Activities (European Union)
 
-**Fictitious Labs Inc.** · Version 1.4 · Effective 2026-12-10 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.5 · Effective 2026-12-10 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -10,11 +10,11 @@ Establish the requirements for the selection, classification, assessment, approv
 
 Applies to all personnel at Fictitious Labs Inc., a US-based biologics organization manufacturing monoclonal antibody drug substance in the United States, who use, evaluate, approve, or oversee artificial intelligence tools that draft, check, summarize, or analyze content used in regulated records, submissions, or quality decisions, where the activity or the batch is subject to European Union requirements, including activities and batches for product supplied to the European Union market, in the following functions: Quality Assurance, Quality Control laboratory.
 
-Does not cover artificial intelligence embedded in validated manufacturing or laboratory equipment under change control, or software features that do not touch regulated records or decisions.
+Does not cover artificial intelligence embedded in validated manufacturing or laboratory equipment, or analytical or predictive models whose output cannot be verified in full against primary source records. Such models are controlled under SOP-QA-018, Computer System Validation and Data Integrity. Does not cover software features that do not touch regulated records or decisions.
 
 Where both this procedure and SOP-QA-019, Use of Artificial Intelligence Tools in Regulated Activities (United States), apply to the same activity or batch, this procedure takes precedence.
 
-Before approval, each tool is classified by the criticality of its application: the effect its output can have on product quality, on a regulated record, or on a quality decision. A tool whose model behavior changes without change control, including a continuously learning system, is not approved for a use whose output affects product quality or a quality decision. A tool whose output is probabilistic or generative, including a large language model, is not approved for a use affecting product quality or a quality decision unless its output is verified in full against its sources by a qualified reviewer before it contributes to a record or decision.
+Before approval, each tool is classified by the criticality of its application: the effect its output can have on patient safety, product quality, a regulated record, or a quality decision. A tool whose model behavior changes without change control, including a continuously learning system, is not approved for a use whose output affects product quality or a quality decision. A tool whose output is probabilistic or generative, including a large language model, is not approved for a use affecting product quality or a quality decision unless its output is verified in full against its sources by a qualified reviewer before it contributes to a record or decision.
 
 ## 3. Responsibilities
 

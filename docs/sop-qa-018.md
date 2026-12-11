@@ -1,6 +1,6 @@
 # SOP-QA-018 — Computer System Validation and Data Integrity
 
-**Fictitious Labs Inc.** · Version 1.3 · Effective 2026-12-03 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.4 · Effective 2026-12-10 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -11,6 +11,8 @@ Establish how computerized systems used in regulated activities are validated an
 Applies to computerized systems that create, process, or store regulated records at Fictitious Labs Inc., a US-based biologics organization manufacturing monoclonal antibody drug substance in the United States, in the following functions: Quality Assurance, Quality Control laboratory, Engineering and maintenance.
 
 Does not cover business systems with no regulated records, or the validation of individual spreadsheets used outside regulated records.
+
+Artificial intelligence models used in regulated activities, including models embedded in manufacturing or laboratory equipment and analytical or predictive models whose output is not verified in full against primary source records, are within the scope of this procedure and are controlled under section 4.8.
 
 ## 3. Responsibilities
 
@@ -167,14 +169,35 @@ Note: Personnel assigned duties involving computerized systems must have appropr
 4. On retirement, Quality Assurance approves the retirement.
 5. Data are archived or migrated to the successor system with verification that values and meaning are not altered; archive responsibilities rest with the System Owner and Document Control, and archived records are retained under SOP-QA-001, Good Documentation Practices.
 
+### 4.8 Artificial intelligence models
+
+1. Apply this section to a system that uses an artificial intelligence model to produce output used in a regulated activity, where the output is not verified in full against primary source records before use. This includes models embedded in manufacturing or laboratory equipment, such as automated visual inspection and chromatographic peak integration, and analytical or predictive models, such as trend detection.
+2. Before use, document the question the model is used to answer and its context of use: the decision or record its output informs, and the other evidence used alongside the output.
+3. Assess the model's risk under section 4.1, considering the weight the decision places on the model's output and the consequence of an incorrect output for patient safety, product quality, and data integrity.
+4. Establish the model's credibility before use, in a plan and a report approved by Quality Assurance, with evidence proportionate to the assessed risk.
+5. Characterize the model's input domain, including rare and erroneous inputs and the subgroups across which performance is to be shown.
+6. Set the performance metrics and acceptance criteria before testing. Set them at least equivalent to the process the model replaces or supports.
+7. Test the model against data independent of the data used to develop or tune it. Control access to the test data. A person who develops or tunes the model does not control its final testing.
+8. Review the factors the model's outputs depend on, to confirm they are scientifically valid for the intended use.
+9. Set a confidence threshold for the model's output. Output below the threshold, and cases the model cannot decide, are routed to a qualified person for disposition.
+10. For a model supplied by a third party, review the supplier's development and validation documentation under section 4.2. Fictitious Labs remains responsible for the model's fitness for its intended use.
+11. Where a qualified person reviews the model's output as a control, demonstrate before use that reviewers detect representative model failures under realistic conditions. Reviewer qualification follows SOP-QA-005, Training and Qualification.
+12. Control the model and its version as configuration under section 4.6. Do not use a model whose behavior changes during use where its output affects patient safety, product quality, or a quality decision.
+13. Monitor the model's performance and the drift of its input data against the thresholds set at approval.
+14. Retest the model when a threshold is exceeded, when its input domain changes, or when its performance falls below the acceptance criteria.
+15. Where review of model output by a person is a control, monitor the consistency of that review.
+16. Record monitoring outcomes in the system's periodic evaluation under section 4.6.
+
 ## 5. Records
 
-Computerized-system records, including the system inventory, risk assessments, user requirements specifications, supplier assessments and agreements, validation plans, protocols, results, traceability records and reports, release authorizations, access requests and reviews, audit-trail reviews, backup and restoration records, periodic evaluations, and retirement records, retained in FL-EDMS under the retention requirements of SOP-QA-001, Good Documentation Practices.
+Computerized-system records, including the system inventory, risk assessments, user requirements specifications, supplier assessments and agreements, validation plans, protocols, results, traceability records and reports, model credibility plans and reports, model test and monitoring records, release authorizations, access requests and reviews, audit-trail reviews, backup and restoration records, periodic evaluations, and retirement records, retained in FL-EDMS under the retention requirements of SOP-QA-001, Good Documentation Practices.
 
 ## 6. References
 
 - 21 CFR Part 11, Electronic Records; Electronic Signatures.
 - FDA guidance: Data Integrity and Compliance With Drug CGMP: Questions and Answers (December 2018).
+- FDA draft guidance: Considerations for the Use of Artificial Intelligence to Support Regulatory Decision-Making for Drug and Biological Products (January 2025).
+- EudraLex Volume 4, Draft Annex 22: Artificial Intelligence (consultation draft, July 2025).
 - SOP-QA-001, Good Documentation Practices.
 - SOP-QA-004, Change Control.
 - SOP-QA-005, Training and Qualification.
@@ -182,3 +205,5 @@ Computerized-system records, including the system inventory, risk assessments, u
 - SOP-QA-010, Handling of Deviations.
 - SOP-QA-011, Corrective and Preventive Action (CAPA).
 - SOP-QA-015, Supplier Quality.
+- SOP-QA-019, Use of Artificial Intelligence Tools in Regulated Activities (United States).
+- SOP-QA-051, Use of Artificial Intelligence Tools in Regulated Activities (European Union).
