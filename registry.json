@@ -266,7 +266,7 @@
    "version": "1.0"
   },
   {
-   "change_note": "Revision 2.4, Dec 10, 2026 (AI governance audit follow-up): section 2 narrowed to tools whose output can be verified against primary source records; analytical and predictive models, and artificial intelligence embedded in manufacturing or laboratory equipment, are routed to SOP-QA-018.",
+   "change_note": "Revision 2.5, Dec 10, 2026 (author restructure): procedure reorganized into category sections, with Category B established before Category A (section 4.3 before 4.4), from lower to higher control; shared requirements consolidated in section 4.2. No control added or removed.",
    "effective_date": "2026-12-10",
    "file": "docs/sop-qa-019.md",
    "number": "SOP-QA-019",
@@ -274,7 +274,7 @@
    "status": "Effective",
    "title": "Use of Artificial Intelligence Tools in Regulated Activities (United States)",
    "type": "SOP",
-   "version": "2.4"
+   "version": "2.5"
   },
   {
    "change_note": "Revision 1.4, Dec 3, 2026 (per Manuel's disposition of the cold-read pass): the Validation Engineer role title is swept to Validation, the function, throughout.",
