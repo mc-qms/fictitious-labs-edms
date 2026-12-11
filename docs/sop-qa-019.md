@@ -1,6 +1,6 @@
 # SOP-QA-019 — Use of Artificial Intelligence Tools in Regulated Activities (United States)
 
-**Fictitious Labs Inc.** · Version 2.10 · Effective 2026-12-10 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 2.11 · Effective 2026-12-11 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -28,6 +28,11 @@ Each tool is assigned one of two categories by its context of use:
     - Use a Category A tool only within its approved intended use.
     - Report out-of-scope use of a Category A tool to Quality Assurance.
 
+- **Reviewer**
+    - Review AI-assisted output before it contributes to a record or decision.
+    - Be qualified on the underlying task under SOP-QA-005, Training and Qualification, including the competence to catch the tool's failure modes for that task.
+    - Remain accountable for every record or decision the reviewed output contributes to.
+
 - **System Owner**
     - Own the risk assessment, configuration, user support, and monitoring for each Category A tool.
     - Maintain its entry in the AI tool register.
@@ -51,16 +56,16 @@ Each tool is assigned one of two categories by its context of use:
 
 1. Do not send GMP or confidential data to a service that has not been approved for that data.
 2. An AI tool never makes a GMP decision autonomously.
-3. Before AI-assisted output contributes to a record or decision, a person whose qualification to review AI-assisted output has been established reviews the output.
-4. The reviewer must be qualified on the underlying task under SOP-QA-005, Training and Qualification — competent to catch the tool's failure modes for that task — and that qualification is documented in the training record.
-5. The reviewer remains accountable for every record or decision the output contributes to.
+3. Before AI-assisted output contributes to a record or decision, the Reviewer reviews the output.
+4. The Reviewer must be qualified on the underlying task under SOP-QA-005, Training and Qualification — competent to catch the tool's failure modes for that task — and that qualification is documented in the training record.
+5. The Reviewer remains accountable for every record or decision the output contributes to.
 
 ### 4.2 Category B — Workflow assistance
 
 A Category B tool is not registered, individually risk-assessed, or approved before use, and no use log or source retention beyond SOP-QA-001 is required for its use.
 
 1. A use that does not meet the Category B definition in section 2 is Category A.
-2. The person who verifies the output works from the sources directly and remains accountable for the verified content under section 4.1.
+2. The Reviewer works from the sources directly and remains accountable for the verified content under section 4.1.
 
 ### 4.3 Category A — Decision-affecting use
 

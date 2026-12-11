@@ -266,7 +266,7 @@
    "version": "1.0"
   },
   {
-   "change_note": "Revision 2.10, Dec 10, 2026 (editorial): the four assessment factors in section 4.3 step 11 set out as sub-bullets, matching the selection criteria in step 1.",
+   "change_note": "Revision 2.11, Dec 11, 2026 (author cold read): Reviewer added to section 3 — the role the general requirements rely on was used but never assigned — and used as the defined term in sections 4.1 and 4.2.",
    "effective_date": "2026-12-10",
    "file": "docs/sop-qa-019.md",
    "number": "SOP-QA-019",
@@ -274,7 +274,7 @@
    "status": "Effective",
    "title": "Use of Artificial Intelligence Tools in Regulated Activities (United States)",
    "type": "SOP",
-   "version": "2.10"
+   "version": "2.11"
   },
   {
    "change_note": "Revision 1.4, Dec 3, 2026 (per Manuel's disposition of the cold-read pass): the Validation Engineer role title is swept to Validation, the function, throughout.",
