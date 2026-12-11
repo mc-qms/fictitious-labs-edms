@@ -1,6 +1,6 @@
 # SOP-QA-019 — Use of Artificial Intelligence Tools in Regulated Activities (United States)
 
-**Fictitious Labs Inc.** · Version 2.6 · Effective 2026-12-10 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 2.7 · Effective 2026-12-10 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -65,9 +65,10 @@ Each tool is assigned one of two categories by its context of use:
 
 ### 4.3 Category B — Workflow assistance
 
-1. A Category B tool is not registered, individually risk-assessed, or approved before use. A use that does not meet the Category B definition in section 2 is Category A.
-2. No use log and no source retention beyond SOP-QA-001 is required for a Category B tool.
-3. The person who verifies the output works from the sources directly and remains accountable for the verified content under section 4.2.
+A Category B tool is not registered, individually risk-assessed, or approved before use, and no use log or source retention beyond SOP-QA-001 is required for its use.
+
+1. A use that does not meet the Category B definition in section 2 is Category A.
+2. The person who verifies the output works from the sources directly and remains accountable for the verified content under section 4.2.
 
 ### 4.4 Category A — Decision-affecting use
 
