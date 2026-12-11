@@ -13,7 +13,7 @@ Applies to the conduct of registration, commitment, ongoing, and supportive stab
 ## 3. Responsibilities
 
 - **Analyst**
-  - Record testing results and identify the methods, equipment, and samples used. Testing and calculations are verified by the QC reviewer as second-person verification, documented by the reviewer's initials and date in the record.
+    - Record testing results and identify the methods, equipment, and samples used. Testing and calculations are verified by the QC reviewer as second-person verification, documented by the reviewer's initials and date in the record.
 
 The Stability Coordinator and Quality Assurance responsibilities for stability studies are defined in SOP-QC-016, section 3, and are not restated here.
 

@@ -15,27 +15,27 @@ Does not cover corrective repair work orders, which follow the maintenance work-
 ## 3. Responsibilities
 
 - **Calibration Technician**
-  - Perform calibrations by the approved methods at the scheduled intervals.
-  - Record as-found and as-left results.
-  - Report an out-of-tolerance result immediately to the Equipment Owner and Quality Assurance.
+    - Perform calibrations by the approved methods at the scheduled intervals.
+    - Record as-found and as-left results.
+    - Report an out-of-tolerance result immediately to the Equipment Owner and Quality Assurance.
 
 - **Maintenance Technician**
-  - Perform preventive maintenance tasks under each equipment's maintenance plan.
-  - Record completion in FL-EDMS.
-  - Identify defects found during maintenance.
+    - Perform preventive maintenance tasks under each equipment's maintenance plan.
+    - Record completion in FL-EDMS.
+    - Identify defects found during maintenance.
 
 - **Equipment Owner**
-  - The head of the function that owns the equipment. Accountable for the equipment's status, scheduling of calibration and maintenance, impact assessments for out-of-tolerance results, and return-to-use authorization under section 4.1.
+    - The head of the function that owns the equipment. Accountable for the equipment's status, scheduling of calibration and maintenance, impact assessments for out-of-tolerance results, and return-to-use authorization under section 4.1.
 
 - **Validation**
-  - As defined in SOP-QA-016, Process Validation, section 3. Under this procedure, determine qualification needs, frequencies, and criteria with the Equipment Owner, approve qualification protocols with the Equipment Owner, and perform qualification assessments.
+    - As defined in SOP-QA-016, Process Validation, section 3. Under this procedure, determine qualification needs, frequencies, and criteria with the Equipment Owner, approve qualification protocols with the Equipment Owner, and perform qualification assessments.
 
 - **Quality Assurance**
-  - Provide quality oversight over this procedure.
-  - Approve the calibration program and the intervals for GMP-critical instruments.
-  - Review out-of-tolerance impact assessments and own the impact decision.
-  - Concur in return-to-use decisions for GMP-critical equipment.
-  - Authorize qualification stage transitions.
+    - Provide quality oversight over this procedure.
+    - Approve the calibration program and the intervals for GMP-critical instruments.
+    - Review out-of-tolerance impact assessments and own the impact decision.
+    - Concur in return-to-use decisions for GMP-critical equipment.
+    - Authorize qualification stage transitions.
 
 Personnel performing qualification activities must be suitably trained and follow approved procedures. Qualification activities must have appropriate quality oversight over their lifecycle.
 

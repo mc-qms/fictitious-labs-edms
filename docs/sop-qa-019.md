@@ -24,26 +24,26 @@ Each tool is assigned one of two categories by its context of use:
 ## 3. Responsibilities
 
 - **Requester**
-  - Request a Category A tool for a defined intended use.
-  - Use a Category A tool only within its approved intended use.
-  - Report out-of-scope use of a Category A tool to Quality Assurance.
+    - Request a Category A tool for a defined intended use.
+    - Use a Category A tool only within its approved intended use.
+    - Report out-of-scope use of a Category A tool to Quality Assurance.
 
 - **System Owner**
-  - Own the risk assessment, configuration, user support, and monitoring for each Category A tool.
-  - Maintain its entry in the AI tool register.
-  - Maintain the use log for each Category A tool (section 4.3).
-  - Own the categorization of each tool under section 2.
+    - Own the risk assessment, configuration, user support, and monitoring for each Category A tool.
+    - Maintain its entry in the AI tool register.
+    - Maintain the use log for each Category A tool (section 4.3).
+    - Own the categorization of each tool under section 2.
 
 - **Quality Assurance**
-  - Oversee AI tool use under this procedure.
-  - Approve each Category A tool for its intended use before use.
-  - Accept residual risk for Category A tools.
+    - Oversee AI tool use under this procedure.
+    - Approve each Category A tool for its intended use before use.
+    - Accept residual risk for Category A tools.
 
 - **Quality Assurance Manager**
-  - The role defined in SOP-QA-006, Batch Record Review and Product Release. Accept any residual risk rated high (section 4.3).
-  - Review monitoring outcomes.
-  - Decide escalations.
-  - May determine that a use is Category A.
+    - The role defined in SOP-QA-006, Batch Record Review and Product Release. Accept any residual risk rated high (section 4.3).
+    - Review monitoring outcomes.
+    - Decide escalations.
+    - May determine that a use is Category A.
 
 ## 4. Procedure
 

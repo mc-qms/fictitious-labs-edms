@@ -15,19 +15,19 @@ Does not cover release of starting materials and components for use in productio
 ## 3. Responsibilities
 
 - **Batch Record Reviewer**
-  - Review batch production and control records and associated laboratory data for completeness, compliance with applicable written procedures, and documented results.
-  - Identify missing or incomplete entries, unexplained discrepancies, and results that do not meet specifications.
+    - Review batch production and control records and associated laboratory data for completeness, compliance with applicable written procedures, and documented results.
+    - Identify missing or incomplete entries, unexplained discrepancies, and results that do not meet specifications.
 
 - **Manufacturing Supervisor**
-  - Resolve discrepancies in the batch record that originate in Manufacturing, by documented correction under SOP-QA-001, Good Documentation Practices, or by initiating a deviation under SOP-QA-010, Handling of Deviations.
-  - Escalate to Quality Assurance any discrepancy that cannot be resolved by documented correction.
-  - Provide the records and explanations the review requires.
+    - Resolve discrepancies in the batch record that originate in Manufacturing, by documented correction under SOP-QA-001, Good Documentation Practices, or by initiating a deviation under SOP-QA-010, Handling of Deviations.
+    - Escalate to Quality Assurance any discrepancy that cannot be resolved by documented correction.
+    - Provide the records and explanations the review requires.
 
 - **Quality Assurance**
-  - Quality Assurance is the Quality Unit function designated for this procedure: Quality Assurance performs the review and approval of production and control records before release, holds authority to approve or reject drug products, and makes the release, rejection, or hold decision.
+    - Quality Assurance is the Quality Unit function designated for this procedure: Quality Assurance performs the review and approval of production and control records before release, holds authority to approve or reject drug products, and makes the release, rejection, or hold decision.
 
 - **QA Manager**
-  - Final authority for the rejection of a batch and for the release of a batch carrying an explicitly dispositioned unresolved issue. There is no separate Authorized Person role at Fictitious Labs Inc.; release authority under this procedure sits with Quality Assurance, with the QA Manager as the escalation and final authority described above.
+    - Final authority for the rejection of a batch and for the release of a batch carrying an explicitly dispositioned unresolved issue. There is no separate Authorized Person role at Fictitious Labs Inc.; release authority under this procedure sits with Quality Assurance, with the QA Manager as the escalation and final authority described above.
 
 ## 4. Procedure
 

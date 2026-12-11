@@ -15,21 +15,21 @@ Does not cover laboratory results that fail specification, which follow SOP-QA-0
 ## 3. Responsibilities
 
 - **Initiator**
-  - The person who discovers the deviation. Record what happened and report it the same business day, as section 4.1 provides.
+    - The person who discovers the deviation. Record what happened and report it the same business day, as section 4.1 provides.
 
 - **Investigator**
-  - Investigate the deviation and assess its potential impact. Set the investigation depth in proportion to the potential impact on product quality and patient safety.
+    - Investigate the deviation and assess its potential impact. Set the investigation depth in proportion to the potential impact on product quality and patient safety.
 
 - **QA Manager**
-  - Grant investigation extensions under section 4.2.
-  - Receive same-day notification of Critical deviations under section 4.3.
+    - Grant investigation extensions under section 4.2.
+    - Receive same-day notification of Critical deviations under section 4.3.
 
 - **Quality Assurance**
-  - Make the disposition decision for affected product, as part of the Quality Unit.
-  - Assign the investigator.
-  - Review and approve the investigation record.
-  - Approve corrective or preventive actions.
-  - Close the deviation.
+    - Make the disposition decision for affected product, as part of the Quality Unit.
+    - Assign the investigator.
+    - Review and approve the investigation record.
+    - Approve corrective or preventive actions.
+    - Close the deviation.
 
 ## 4. Procedure
 

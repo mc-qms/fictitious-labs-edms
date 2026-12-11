@@ -16,40 +16,40 @@ Does not cover cleaning and disinfection of classified areas. Cleaning and disin
 ## 3. Responsibilities
 
 - **Quality Assurance**
-  - Own the pest control program.
-  - Review contractor service reports.
-  - Trend the contractor's findings.
-  - Assess pest evidence that may affect a GMP area.
-  - Determine whether pest evidence requires handling under SOP-QA-010, Handling of Deviations.
+    - Own the pest control program.
+    - Review contractor service reports.
+    - Trend the contractor's findings.
+    - Assess pest evidence that may affect a GMP area.
+    - Determine whether pest evidence requires handling under SOP-QA-010, Handling of Deviations.
 
 
 - **QA Manager**
-  - Approve the site map for monitoring devices and traps.
-  - Review trends of contractor findings.
-  - Review assessments of pest evidence affecting a GMP area.
-  - Approve changes to the pest control program.
+    - Approve the site map for monitoring devices and traps.
+    - Review trends of contractor findings.
+    - Review assessments of pest evidence affecting a GMP area.
+    - Approve changes to the pest control program.
 
 
 - **Warehouse Supervisor**
-  - Maintain sanitation schedules for warehouse areas.
-  - Confirm completion of scheduled sanitation in warehouse areas.
-  - Report pest evidence observed in warehouse areas to Quality Assurance.
-  - Restrict access to an affected warehouse area when directed by Quality Assurance.
+    - Maintain sanitation schedules for warehouse areas.
+    - Confirm completion of scheduled sanitation in warehouse areas.
+    - Report pest evidence observed in warehouse areas to Quality Assurance.
+    - Restrict access to an affected warehouse area when directed by Quality Assurance.
 
 
 - **Manufacturing Supervisor**
-  - Report pest evidence observed in manufacturing support areas to Quality Assurance.
-  - Confirm completion of scheduled sanitation in manufacturing support areas.
-  - Restrict access to an affected support area when directed by Quality Assurance.
-  - Provide area access for scheduled contractor service visits.
+    - Report pest evidence observed in manufacturing support areas to Quality Assurance.
+    - Confirm completion of scheduled sanitation in manufacturing support areas.
+    - Restrict access to an affected support area when directed by Quality Assurance.
+    - Provide area access for scheduled contractor service visits.
 
 
 - **Pest-Control Contractor**
-  - Perform service visits as the licensed pest-control contractor.
-  - Service monitoring devices and traps at the locations shown on the site map.
-  - Record findings from each service visit.
-  - Report evidence of infestation to Quality Assurance.
-  - Apply pesticide only outside classified production areas.
+    - Perform service visits as the licensed pest-control contractor.
+    - Service monitoring devices and traps at the locations shown on the site map.
+    - Record findings from each service visit.
+    - Report evidence of infestation to Quality Assurance.
+    - Apply pesticide only outside classified production areas.
 
 
 ## 4. Procedure

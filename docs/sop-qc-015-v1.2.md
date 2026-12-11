@@ -10,10 +10,10 @@ This procedure does not govern retention samples, which are governed by SOP-QC-0
 ## 2. Responsibilities
 
 - **Analyst**
-  - Accession samples, record freeze-thaw cycles, and purge expired reagents under this procedure.
+    - Accession samples, record freeze-thaw cycles, and purge expired reagents under this procedure.
 
 - **Laboratory Supervisor**
-  - Review the sample and purge records.
+    - Review the sample and purge records.
 
 
 ## 3. Accession a sample

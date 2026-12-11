@@ -15,14 +15,14 @@ Does not cover batch records, which follow SOP-QA-027, Batch Record Content and 
 ## 3. Responsibilities
 
 - **Document Control**
-  - Issue logbooks and record each issuance in the logbook register in FL-EDMS.
-  - Reconcile and archive closed logbooks.
+    - Issue logbooks and record each issuance in the logbook register in FL-EDMS.
+    - Reconcile and archive closed logbooks.
 - **Owning Function Supervisor**
-  - Review the function's active logbooks monthly.
-  - Confirm that entries follow section 4.2.
+    - Review the function's active logbooks monthly.
+    - Confirm that entries follow section 4.2.
 - **Quality Assurance**
-  - Review each closure reconciliation before the logbook is archived.
-  - Open a deviation for a lost or damaged logbook under SOP-QA-010, Handling of Deviations.
+    - Review each closure reconciliation before the logbook is archived.
+    - Open a deviation for a lost or damaged logbook under SOP-QA-010, Handling of Deviations.
 
 ## 4. Procedure
 

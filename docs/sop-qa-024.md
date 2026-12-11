@@ -15,26 +15,26 @@ Does not cover terminal sterilization processes, which are validated under SOP-Q
 ## 3. Responsibilities
 
 - **Aseptic Operator**
-  - Follow approved aseptic practices.
-  - Complete assigned training and gowning qualification.
-  - Perform assigned monitoring.
-  - Record activities and interventions as they occur.
+    - Follow approved aseptic practices.
+    - Complete assigned training and gowning qualification.
+    - Perform assigned monitoring.
+    - Record activities and interventions as they occur.
 
 - **Manufacturing Supervisor**
-  - Ensure that qualified personnel and approved processes are used for aseptic operations.
-  - Ensure that operator numbers do not exceed the established maximum.
-  - Ensure that deviations and monitoring results are escalated for assessment.
+    - Ensure that qualified personnel and approved processes are used for aseptic operations.
+    - Ensure that operator numbers do not exceed the established maximum.
+    - Ensure that deviations and monitoring results are escalated for assessment.
 
 - **Microbiologist (QC Microbiology)**
-  - Support contamination-control design, environmental monitoring, aseptic process simulation planning and evaluation, and microbiological investigations.
-  - Assess and record the potential sterility impact of unplanned maintenance on equipment critical to product sterility.
+    - Support contamination-control design, environmental monitoring, aseptic process simulation planning and evaluation, and microbiological investigations.
+    - Assess and record the potential sterility impact of unplanned maintenance on equipment critical to product sterility.
 
 - **Quality Assurance**
-  - Oversee the contamination control strategy and monitoring program.
-  - Review relevant excursions and investigations.
-  - Assess whether changes may affect contamination control.
-  - Approve equipment return to use after unplanned maintenance, on the Microbiologist's sterility-impact assessment.
-  - The QA Manager approves release of any batch affected by an aseptic process simulation failure and authorizes resumption of production after successful revalidation.
+    - Oversee the contamination control strategy and monitoring program.
+    - Review relevant excursions and investigations.
+    - Assess whether changes may affect contamination control.
+    - Approve equipment return to use after unplanned maintenance, on the Microbiologist's sterility-impact assessment.
+    - The QA Manager approves release of any batch affected by an aseptic process simulation failure and authorizes resumption of production after successful revalidation.
 
 ## 4. Procedure
 

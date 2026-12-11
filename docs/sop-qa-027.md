@@ -15,21 +15,21 @@ Does not cover the review of completed batch records or the release, rejection, 
 ## 3. Responsibilities
 
 - **Manufacturing Supervisor**
-  - Prepare the draft master batch record from the approved process description.
-  - Confirm that the completed batch record is complete and legible before submitting it for review.
-  - Resolve discrepancies that originate in Manufacturing under SOP-QA-001, Good Documentation Practices, or SOP-QA-010, Handling of Deviations.
+    - Prepare the draft master batch record from the approved process description.
+    - Confirm that the completed batch record is complete and legible before submitting it for review.
+    - Resolve discrepancies that originate in Manufacturing under SOP-QA-001, Good Documentation Practices, or SOP-QA-010, Handling of Deviations.
 
 - **Manufacturing Operator**
-  - Record each production entry in the executed batch record at the time the step is performed.
-  - Initial and date each significant step performed.
+    - Record each production entry in the executed batch record at the time the step is performed.
+    - Initial and date each significant step performed.
 
 - **Quality Assurance**
-  - Quality Assurance is the Quality Unit function designated for this procedure: Quality Assurance approves master batch records, assigns batch numbers, and issues executed batch records.
-  - Verify that each issued executed batch record is an accurate reproduction of the effective master batch record.
-  - Approve changes to the master batch record under SOP-QA-004, Change Control, before the changed record is used.
+    - Quality Assurance is the Quality Unit function designated for this procedure: Quality Assurance approves master batch records, assigns batch numbers, and issues executed batch records.
+    - Verify that each issued executed batch record is an accurate reproduction of the effective master batch record.
+    - Approve changes to the master batch record under SOP-QA-004, Change Control, before the changed record is used.
 
 - **QA Manager**
-  - Approve the initial issue of a master batch record for a new product or a new manufacturing process.
+    - Approve the initial issue of a master batch record for a new product or a new manufacturing process.
 
 ## 4. Procedure
 

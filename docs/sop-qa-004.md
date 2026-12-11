@@ -15,23 +15,23 @@ Does not cover emergency changes made to protect patients or product during an o
 ## 3. Responsibilities
 
 - **Requester**
-  - Describe the proposed change, its rationale, and the affected processes, systems, equipment, materials, or documents.
-  - Provide relevant background information and identify known potential impacts.
+    - Describe the proposed change, its rationale, and the affected processes, systems, equipment, materials, or documents.
+    - Provide relevant background information and identify known potential impacts.
 
 - **Change Owner**
-  - Coordinate the assessment and ensure the change's scope and implications are evaluated.
-  - Coordinate required studies, implementation, and post-implementation verification. The Change Owner is assigned by Quality Assurance from the function that owns the affected process, system, or document. The Change Owner coordinates the change and is the first approver in the approval sequence of section 4.3.
+    - Coordinate the assessment and ensure the change's scope and implications are evaluated.
+    - Coordinate required studies, implementation, and post-implementation verification. The Change Owner is assigned by Quality Assurance from the function that owns the affected process, system, or document. The Change Owner coordinates the change and is the first approver in the approval sequence of section 4.3.
 
 - **Quality Assurance**
-  - Review the change assessment and confirm that product-quality, patient-safety, and validated-state impacts have been evaluated before approval.
-  - Approve or reject changes within the Quality Unit's authority.
-  - Quality Assurance classifies every change as Major or Minor under Section 4.3, and that classification is final. Changes are approved under the approval sequence of section 4.3.
+    - Review the change assessment and confirm that product-quality, patient-safety, and validated-state impacts have been evaluated before approval.
+    - Approve or reject changes within the Quality Unit's authority.
+    - Quality Assurance classifies every change as Major or Minor under Section 4.3, and that classification is final. Changes are approved under the approval sequence of section 4.3.
 
 - **Document Control**
-  - Assign the change request number when a change request is submitted.
+    - Assign the change request number when a change request is submitted.
 
 - **Approvers**
-  - Review the change and its assessment, then approve or reject it within their assigned authority. Do not approve a change for implementation until applicable regulatory requirements for the change have been met. Approvers are the owners of the functions the change affects, together with Quality Assurance; Quality Assurance assigns the approvers when the change is classified.
+    - Review the change and its assessment, then approve or reject it within their assigned authority. Do not approve a change for implementation until applicable regulatory requirements for the change have been met. Approvers are the owners of the functions the change affects, together with Quality Assurance; Quality Assurance assigns the approvers when the change is classified.
 
 ## 4. Procedure
 

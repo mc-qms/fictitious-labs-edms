@@ -15,36 +15,36 @@ Does not cover market withdrawals of product for purely commercial reasons with 
 ## 3. Responsibilities
 
 - **QA Manager**
-  - Decide whether to initiate a recall, based on the documented risk assessment. The decision is made on risk to patients, not commercial cost, and may not be overruled for commercial reasons.
-  - Approve the recall strategy's effectiveness-check level and any public warning.
-  - Determine that recall activities are complete.
-  - Approve closure.
+    - Decide whether to initiate a recall, based on the documented risk assessment. The decision is made on risk to patients, not commercial cost, and may not be overruled for commercial reasons.
+    - Approve the recall strategy's effectiveness-check level and any public warning.
+    - Determine that recall activities are complete.
+    - Approve closure.
 
 - **Quality Assurance**
-  - Assess the quality defect and patient risk.
-  - Oversee recall activities.
-  - Decide whether retention samples are checked or tested in support of the assessment.
-  - Approve the content of recall communications and the disposition of returned product.
+    - Assess the quality defect and patient risk.
+    - Oversee recall activities.
+    - Decide whether retention samples are checked or tested in support of the assessment.
+    - Approve the content of recall communications and the disposition of returned product.
 
 - **Recall Coordinator**
-  - A member of Quality Assurance designated by the QA Manager for each recall event.
-  - Coordinate recall activities.
-  - Maintain the recall record.
-  - Coordinate distribution tracing and communications.
-  - Track responses and returned product.
-  - Prepare status updates and the final reconciliation report.
+    - A member of Quality Assurance designated by the QA Manager for each recall event.
+    - Coordinate recall activities.
+    - Maintain the recall record.
+    - Coordinate distribution tracing and communications.
+    - Track responses and returned product.
+    - Prepare status updates and the final reconciliation report.
 
 - **Regulatory Affairs**
-  - Coordinate communications with the FDA, including timely notification and submission of recall information and status updates.
-  - Assess biological product deviation reporting under 21 CFR 600.14.
+    - Coordinate communications with the FDA, including timely notification and submission of recall information and status updates.
+    - Assess biological product deviation reporting under 21 CFR 600.14.
 
 - **Executive Management**
-  - Provide the people and resources needed to assess and conduct a recall. Do not delay or prevent a recall decision for commercial reasons.
+    - Provide the people and resources needed to assess and conduct a recall. Do not delay or prevent a recall decision for commercial reasons.
 
 - **Warehouse and Distribution**
-  - Receive returned product against the recall record.
-  - Identify and segregate it.
-  - Maintain distribution records that permit prompt tracing by lot.
+    - Receive returned product against the recall record.
+    - Identify and segregate it.
+    - Maintain distribution records that permit prompt tracing by lot.
 
 ## 4. Procedure
 

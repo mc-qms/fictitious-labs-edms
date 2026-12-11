@@ -13,13 +13,13 @@ Applies to registration, commitment, and ongoing stability studies at Fictitious
 ## 3. Responsibilities
 
 - **Analyst**
-  - Record testing results and identify the methods, equipment, and samples used. Testing and calculations are verified by the QC reviewer as second-person verification, documented by the reviewer's initials and date in the record.
+    - Record testing results and identify the methods, equipment, and samples used. Testing and calculations are verified by the QC reviewer as second-person verification, documented by the reviewer's initials and date in the record.
 
 - **Stability Coordinator**
-  - A designated Quality Control role. Draft study protocols, schedule studies and sample pulls in FL-EDMS, monitor study progress and storage conditions, trend results, and draft study reports and evaluations.
+    - A designated Quality Control role. Draft study protocols, schedule studies and sample pulls in FL-EDMS, monitor study progress and storage conditions, trend results, and draft study reports and evaluations.
 
 - **Quality Assurance**
-  - Approve every study protocol and amendment before study work begins, with the approval recorded in FL-EDMS. Approve study reports and proposed retest periods, shelf lives, and storage statements before use; the initial retest period or shelf life for a product also requires QA Manager approval. Determine, with the Stability Coordinator, the impact of deviations and storage-condition excursions on study results.
+    - Approve every study protocol and amendment before study work begins, with the approval recorded in FL-EDMS. Approve study reports and proposed retest periods, shelf lives, and storage statements before use; the initial retest period or shelf life for a product also requires QA Manager approval. Determine, with the Stability Coordinator, the impact of deviations and storage-condition excursions on study results.
 
 ## 4. Procedure
 

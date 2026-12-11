@@ -15,20 +15,20 @@ Does not cover the validation of the analytical procedures that execute specific
 ## 3. Responsibilities
 
 - **Quality Control**
-  - Draft each specification and the rationale for its acceptance criteria.
-  - Maintain the specification register in FL-EDMS.
+    - Draft each specification and the rationale for its acceptance criteria.
+    - Maintain the specification register in FL-EDMS.
 
 - **Process Owner**
-  - Provide the process capability and stability data on which proposed criteria rest.
-  - Confirm that each proposed criterion is achievable by the process as validated.
+    - Provide the process capability and stability data on which proposed criteria rest.
+    - Confirm that each proposed criterion is achievable by the process as validated.
 
 - **Quality Assurance**
-  - Quality Assurance is the Quality Unit function designated for this procedure: Quality Assurance reviews and approves every specification before use.
-  - Confirm that each acceptance criterion has a documented justification before approval.
+    - Quality Assurance is the Quality Unit function designated for this procedure: Quality Assurance reviews and approves every specification before use.
+    - Confirm that each acceptance criterion has a documented justification before approval.
 
 - **QA Manager**
-  - Approve the initial issue of a product specification.
-  - Approve any revision that widens an acceptance criterion.
+    - Approve the initial issue of a product specification.
+    - Approve any revision that widens an acceptance criterion.
 
 ## 4. Procedure
 

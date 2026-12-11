@@ -9,10 +9,10 @@ State the routine checks for balances, pH meters, pipettes, and biological safet
 ## 2. Responsibilities
 
 - **Analyst**
-  - Perform the daily checks in this procedure and record the results.
+    - Perform the daily checks in this procedure and record the results.
 
 - **Laboratory Supervisor**
-  - Review the check records.
+    - Review the check records.
 
 
 ## 3. Balances

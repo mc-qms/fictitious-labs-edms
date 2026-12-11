@@ -19,23 +19,23 @@ Before approval, each tool is classified by the criticality of its application: 
 ## 3. Responsibilities
 
 - **Requester**
-  - Request an AI tool for a defined intended use.
-  - Use approved tools only within their approved intended use.
-  - Report out-of-scope use or tool errors to Quality Assurance.
+    - Request an AI tool for a defined intended use.
+    - Use approved tools only within their approved intended use.
+    - Report out-of-scope use or tool errors to Quality Assurance.
 
 - **System Owner**
-  - Own the tool's classification, risk assessment, configuration, user support, and monitoring for each approved tool.
-  - Maintain its entry in the AI tool register.
+    - Own the tool's classification, risk assessment, configuration, user support, and monitoring for each approved tool.
+    - Maintain its entry in the AI tool register.
 
 - **Quality Assurance**
-  - Oversee AI tool use under this procedure.
-  - Approve each tool for its intended use before use.
-  - Accept residual risk.
+    - Oversee AI tool use under this procedure.
+    - Approve each tool for its intended use before use.
+    - Accept residual risk.
 
 - **Quality Assurance Manager**
-  - The role defined in SOP-QA-006, Batch Record Review and Product Release. Accept any residual risk rated high (section 4.2).
-  - Review monitoring outcomes.
-  - Decide escalations.
+    - The role defined in SOP-QA-006, Batch Record Review and Product Release. Accept any residual risk rated high (section 4.2).
+    - Review monitoring outcomes.
+    - Decide escalations.
 
 ## 4. Procedure
 

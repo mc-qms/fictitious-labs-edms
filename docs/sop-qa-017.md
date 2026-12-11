@@ -15,25 +15,25 @@ Does not cover routine cleaning operations themselves, which follow equipment-sp
 ## 3. Responsibilities
 
 - **Validation**
-  - Plan and coordinate cleaning validation across the equipment and process lifecycle.
-  - Coordinate risk assessments, worst-case selection, protocol preparation, and reporting of results against protocol criteria.
-  - Document the rationale for study design and the conclusions supported by the results.
-  - Coordinate assessment when a cleaning process is ineffective or unsuitable for equipment.
+    - Plan and coordinate cleaning validation across the equipment and process lifecycle.
+    - Coordinate risk assessments, worst-case selection, protocol preparation, and reporting of results against protocol criteria.
+    - Document the rationale for study design and the conclusions supported by the results.
+    - Coordinate assessment when a cleaning process is ineffective or unsuitable for equipment.
 
 - **Manufacturing Operator**
-  - Perform the cleaning steps required by the applicable equipment-specific cleaning procedure during validation and verification activities.
-  - Provide information on cleaning-process variables, including manual operations and relevant timing, for the study risk assessment.
+    - Perform the cleaning steps required by the applicable equipment-specific cleaning procedure during validation and verification activities.
+    - Provide information on cleaning-process variables, including manual operations and relevant timing, for the study risk assessment.
 
 - **Laboratory Analyst**
-  - Perform the analytical testing specified in the protocol. Use methods shown to be suitable for the intended measurements.
-  - Document sampling and test results in the study records.
+    - Perform the analytical testing specified in the protocol. Use methods shown to be suitable for the intended measurements.
+    - Document sampling and test results in the study records.
 
 - **Quality Assurance**
-  - Provide quality oversight throughout the cleaning validation lifecycle.
-  - Authorize protocols before execution.
-  - Approve reports.
-  - Review deviations and proposed changes through the applicable quality processes.
-  - Authorize decisions to proceed, including release of equipment to production after validation.
+    - Provide quality oversight throughout the cleaning validation lifecycle.
+    - Authorize protocols before execution.
+    - Approve reports.
+    - Review deviations and proposed changes through the applicable quality processes.
+    - Authorize decisions to proceed, including release of equipment to production after validation.
 
 ## 4. Procedure
 

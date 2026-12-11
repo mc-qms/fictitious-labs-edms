@@ -15,20 +15,20 @@ Does not cover artificial intelligence embedded in validated manufacturing or la
 ## 3. Responsibilities
 
 - **Requester**
-  - Request an AI tool for a defined intended use.
-  - Use approved tools only within their approved intended use.
-  - Report out-of-scope use or tool errors to Quality Assurance.
+    - Request an AI tool for a defined intended use.
+    - Use approved tools only within their approved intended use.
+    - Report out-of-scope use or tool errors to Quality Assurance.
 
 - **System Owner**
-  - Own the tool's risk assessment, configuration, user support, and monitoring for each approved tool.
-  - Maintain its entry in the AI tool register.
+    - Own the tool's risk assessment, configuration, user support, and monitoring for each approved tool.
+    - Maintain its entry in the AI tool register.
 
 - **Quality Assurance**
-  - Oversee AI tool use under this procedure.
-  - Approve each tool for its intended use before use.
-  - Accept residual risk.
-  - Review monitoring outcomes.
-  - Decide escalations.
+    - Oversee AI tool use under this procedure.
+    - Approve each tool for its intended use before use.
+    - Accept residual risk.
+    - Review monitoring outcomes.
+    - Decide escalations.
 
 ## 4. Procedure
 

@@ -15,29 +15,29 @@ Does not cover professional licensing or continuing education outside the qualit
 ## 3. Responsibilities
 
 - **Trainee**
-  - Complete assigned training and qualification before performing the task (section 4.2).
-  - Document completed training and qualification in the training record in FL-EDMS, by attestation recorded with the completion.
+    - Complete assigned training and qualification before performing the task (section 4.2).
+    - Document completed training and qualification in the training record in FL-EDMS, by attestation recorded with the completion.
 
 - **Trainer**
-  - Provide assigned training.
-  - Assess whether the trainee can perform the task as required.
-  - Be qualified on the task being taught and designated as a trainer by the Supervisor.
-  - Assess qualification by documented observed performance, as section 4.2 provides.
-  - Record the assessment in the training record.
+    - Provide assigned training.
+    - Assess whether the trainee can perform the task as required.
+    - Be qualified on the task being taught and designated as a trainer by the Supervisor.
+    - Assess qualification by documented observed performance, as section 4.2 provides.
+    - Record the assessment in the training record.
 
 - **Document Control**
-  - Monitor training currency from FL-EDMS.
-  - Report overdue training monthly to Supervisors and Quality Assurance.
+    - Monitor training currency from FL-EDMS.
+    - Report overdue training monthly to Supervisors and Quality Assurance.
 
 - **Quality Assurance**
-  - Approve the training matrix with the function Supervisor.
-  - Review overdue GMP training monthly with the Supervisor.
+    - Approve the training matrix with the function Supervisor.
+    - Review overdue GMP training monthly with the Supervisor.
 
 - **Supervisor**
-  - Ensure personnel are trained and qualified before assigning them tasks that affect product quality.
-  - Identify training needed for assigned duties.
-  - Arrange initial and continuing training.
-  - Manage training assignments for their personnel from the training matrix in FL-EDMS.
+    - Ensure personnel are trained and qualified before assigning them tasks that affect product quality.
+    - Identify training needed for assigned duties.
+    - Arrange initial and continuing training.
+    - Manage training assignments for their personnel from the training matrix in FL-EDMS.
 
 ## 4. Procedure
 

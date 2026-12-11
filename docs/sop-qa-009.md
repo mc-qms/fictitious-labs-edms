@@ -15,31 +15,31 @@ Does not cover occupational safety risk assessments or business and financial ri
 ## 3. Responsibilities
 
 - **Risk Assessment Lead**
-  - Facilitate the assessment.
-  - Apply the selected method.
-  - Document the assessment and its conclusions.
-  - Assigned by Quality Assurance for each assessment.
+    - Facilitate the assessment.
+    - Apply the selected method.
+    - Document the assessment and its conclusions.
+    - Assigned by Quality Assurance for each assessment.
 
 - **Subject Matter Expert**
-  - Provide the process, product, and scientific knowledge the assessment needs.
-  - Evaluate the risks in their area.
-  - Assigned by their function head.
+    - Provide the process, product, and scientific knowledge the assessment needs.
+    - Evaluate the risks in their area.
+    - Assigned by their function head.
 
 - **Risk Owner**
-  - The head of the function accountable for the risk.
-  - Select controls for the risks they own.
-  - Implement controls for the risks they own.
-  - Accept the review cadence of section 4.5 for the assessment.
-  - Keep the assessment current.
+    - The head of the function accountable for the risk.
+    - Select controls for the risks they own.
+    - Implement controls for the risks they own.
+    - Accept the review cadence of section 4.5 for the assessment.
+    - Keep the assessment current.
 
 - **Quality Assurance**
-  - Assign assessment numbers and Risk Assessment Leads.
-  - Assess the adequacy of controls.
-  - Approve every formal assessment.
-  - Accept residual risk (with the QA Manager, where the residual risk is rated high).
+    - Assign assessment numbers and Risk Assessment Leads.
+    - Assess the adequacy of controls.
+    - Approve every formal assessment.
+    - Accept residual risk (with the QA Manager, where the residual risk is rated high).
 
 - **QA Manager**
-  - Approve the acceptance of residual risk rated high.
+    - Approve the acceptance of residual risk rated high.
 
 ## 4. Procedure
 

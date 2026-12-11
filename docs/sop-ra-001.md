@@ -17,18 +17,18 @@ Complaint investigation, product recalls, and clinical trial safety reporting ar
 ## 3. Responsibilities
 
 - **Regulatory Affairs**
-  - Coordinate adverse experience intake.
-  - Coordinate case documentation, assessment, and follow-up.
-  - Maintain the reporting calendar in FL-EDMS.
-  - Prepare and submit reports to FDA.
-  - Maintain submission confirmations.
-  - Report reporting status to the QA Manager monthly.
+    - Coordinate adverse experience intake.
+    - Coordinate case documentation, assessment, and follow-up.
+    - Maintain the reporting calendar in FL-EDMS.
+    - Prepare and submit reports to FDA.
+    - Maintain submission confirmations.
+    - Report reporting status to the QA Manager monthly.
 
 - **Complaint Handling (Quality Assurance)**
-  - Route possible adverse experiences to Regulatory Affairs on the same business day they are identified, under SOP-QA-013, Complaint Handling.
+    - Route possible adverse experiences to Regulatory Affairs on the same business day they are identified, under SOP-QA-013, Complaint Handling.
 
 - **Quality Assurance**
-  - Assess potential biological product deviations and coordinate any required biological product deviation report with Regulatory Affairs. The QA Manager makes the final reportability determination for adverse experiences, including causality conclusions for postmarketing-study cases.
+    - Assess potential biological product deviations and coordinate any required biological product deviation report with Regulatory Affairs. The QA Manager makes the final reportability determination for adverse experiences, including causality conclusions for postmarketing-study cases.
 
 ## 4. Procedure
 

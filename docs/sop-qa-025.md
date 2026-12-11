@@ -15,13 +15,13 @@ Does not cover adventitious-agent testing of banks and harvests itself, which fo
 ## 3. Responsibilities
 
 - **Study Director**
-  - A Quality Control scientist who owns each viral clearance study: design the study, own the protocol and the report, document the virus-selection and scale-down rationale, and assess study deviations and results.
+    - A Quality Control scientist who owns each viral clearance study: design the study, own the protocol and the report, document the virus-selection and scale-down rationale, and assess study deviations and results.
 
 - **Laboratory Scientist**
-  - Execute the studies and assays as the protocol directs, record the data contemporaneously, and report deviations or unexpected results to the Study Director.
+    - Execute the studies and assays as the protocol directs, record the data contemporaneously, and report deviations or unexpected results to the Study Director.
 
 - **Quality Assurance**
-  - Approve each protocol before execution and each report before its conclusions are used. Approve the use of prior knowledge, alternative viruses, and exceptions under this procedure, and determine the change-control route for re-evaluation.
+    - Approve each protocol before execution and each report before its conclusions are used. Approve the use of prior knowledge, alternative viruses, and exceptions under this procedure, and determine the change-control route for re-evaluation.
 
 ## 4. Procedure
 

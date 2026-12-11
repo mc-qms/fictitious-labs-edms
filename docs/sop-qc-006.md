@@ -15,13 +15,13 @@ Does not cover the validation of analytical procedures, which follows SOP-QC-003
 ## 3. Responsibilities
 
 - **Quality Control**
-  - Qualify, store, and use reference standards under this procedure.
-  - Receive and handle laboratory samples.
-  - Prepare and label reagents and solutions.
-  - Keep complete laboratory records for every test performed.
+    - Qualify, store, and use reference standards under this procedure.
+    - Receive and handle laboratory samples.
+    - Prepare and label reagents and solutions.
+    - Keep complete laboratory records for every test performed.
 
 - **Quality Assurance**
-  - Quality Assurance is the Quality Unit function designated for this procedure: Quality Assurance reviews and approves the qualification of each in-house reference standard before the standard is used.
+    - Quality Assurance is the Quality Unit function designated for this procedure: Quality Assurance reviews and approves the qualification of each in-house reference standard before the standard is used.
 
 ## 4. Procedure
 

@@ -15,13 +15,13 @@ Does not cover analytical procedure development, method transfer between laborat
 ## 3. Responsibilities
 
 - **Analyst**
-  - Execute the validation studies assigned in the protocol, record data and results completely and contemporaneously, and draft the data summaries for the validation report.
+    - Execute the validation studies assigned in the protocol, record data and results completely and contemporaneously, and draft the data summaries for the validation report.
 
 - **Study Director (Protocol Owner)**
-  - The QC scientist who owns the validation. Define the procedure's intended use, select the performance characteristics and acceptance criteria, prepare the validation protocol, and prepare the validation report.
+    - The QC scientist who owns the validation. Define the procedure's intended use, select the performance characteristics and acceptance criteria, prepare the validation protocol, and prepare the validation report.
 
 - **Quality Assurance**
-  - Review and approve the validation protocol before validation studies begin and the validation report before the method is approved for use. Both approvals are recorded in FL-EDMS.
+    - Review and approve the validation protocol before validation studies begin and the validation report before the method is approved for use. Both approvals are recorded in FL-EDMS.
 
 ## 4. Procedure
 

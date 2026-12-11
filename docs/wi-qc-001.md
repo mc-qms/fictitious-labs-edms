@@ -10,10 +10,10 @@ This instruction does not govern retention samples, which are governed by SOP-QC
 ## 2. Responsibilities
 
 - **QC Analyst**
-  - Accession samples, record freeze-thaw cycles, and purge expired reagents under this instruction.
+    - Accession samples, record freeze-thaw cycles, and purge expired reagents under this instruction.
 
 - **QC Management**
-  - Review the sample and purge records.
+    - Review the sample and purge records.
 
 
 ## 3. Accession a sample

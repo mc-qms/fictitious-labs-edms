@@ -15,26 +15,26 @@ Does not cover management review of the quality system as a whole, which follows
 ## 3. Responsibilities
 
 - **Report Author**
-  - A Quality Assurance reviewer designated by the QA Manager for each review.
-  - Compile the review from the records for the review period.
-  - Document the trend assessments and conclusions.
-  - Route the report for approval.
+    - A Quality Assurance reviewer designated by the QA Manager for each review.
+    - Compile the review from the records for the review period.
+    - Document the trend assessments and conclusions.
+    - Route the report for approval.
 
 - **Process Owners**
-  - Provide and verify the information for their areas.
-  - Assess it with the Report Author.
-  - Own the actions assigned to them.
+    - Provide and verify the information for their areas.
+    - Assess it with the Report Author.
+    - Own the actions assigned to them.
 
 - **Quality Assurance**
-  - Review the report and its supporting information.
-  - Decide the resulting actions with the process owners.
-  - Track actions to completion.
-  - The QA Manager approves each report.
+    - Review the report and its supporting information.
+    - Decide the resulting actions with the process owners.
+    - Track actions to completion.
+    - The QA Manager approves each report.
 
 - **Senior Management**
-  - Assess the conclusions of periodic reviews of process performance and product quality.
-  - Receive timely communication and escalation of appropriate quality issues.
-  - Identify appropriate actions through management review, including improvements to manufacturing processes and products; provision, training, or realignment of resources; and capture and dissemination of knowledge.
+    - Assess the conclusions of periodic reviews of process performance and product quality.
+    - Receive timely communication and escalation of appropriate quality issues.
+    - Identify appropriate actions through management review, including improvements to manufacturing processes and products; provision, training, or realignment of resources; and capture and dissemination of knowledge.
 
 ## 4. Procedure
 

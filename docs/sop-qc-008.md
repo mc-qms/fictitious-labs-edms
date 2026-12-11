@@ -15,40 +15,40 @@ Does not cover the creation or approval of specifications, which follows SOP-QA-
 ## 3. Responsibilities
 
 - **Analyst**
-  - Sample each assigned lot under Section 4.1.
-  - Perform the tests assigned from the material specification.
-  - Record each result in FL-EDMS.
-  - Report any failing result to the Laboratory Supervisor.
+    - Sample each assigned lot under Section 4.1.
+    - Perform the tests assigned from the material specification.
+    - Record each result in FL-EDMS.
+    - Report any failing result to the Laboratory Supervisor.
 
 - **Laboratory Supervisor**
-  - Assign sampling to an Analyst.
-  - Assign testing to an Analyst.
-  - Review completed test records for completeness.
-  - Route completed test records to Quality Control for the release decision.
+    - Assign sampling to an Analyst.
+    - Assign testing to an Analyst.
+    - Review completed test records for completeness.
+    - Route completed test records to Quality Control for the release decision.
 
 - **Quality Control**
-  - Determine the sampling for each material from its specification.
-  - Determine the testing for each material from its specification.
-  - Release material for use.
-  - Maintain the animal-derived materials register in FL-EDMS.
+    - Determine the sampling for each material from its specification.
+    - Determine the testing for each material from its specification.
+    - Release material for use.
+    - Maintain the animal-derived materials register in FL-EDMS.
 
 - **Quality Assurance**
-  - Approve each written justification for reduced testing.
-  - Approve each TSE/BSE risk assessment.
-  - Decide the disposition of a material that fails its specification under SOP-QA-010, Handling of Deviations.
+    - Approve each written justification for reduced testing.
+    - Approve each TSE/BSE risk assessment.
+    - Decide the disposition of a material that fails its specification under SOP-QA-010, Handling of Deviations.
 
 - **QA Manager**
-  - Approve a TSE/BSE risk assessment where Quality Assurance escalates the assessment for management approval.
+    - Approve a TSE/BSE risk assessment where Quality Assurance escalates the assessment for management approval.
 
 - **Warehouse Operator**
-  - Receive each delivery of raw material under SOP-QA-023, Warehouse and Distribution Control.
-  - Place each received lot in Quarantine status under SOP-QA-023, Warehouse and Distribution Control.
-  - Notify Quality Control of each received lot.
+    - Receive each delivery of raw material under SOP-QA-023, Warehouse and Distribution Control.
+    - Place each received lot in Quarantine status under SOP-QA-023, Warehouse and Distribution Control.
+    - Notify Quality Control of each received lot.
 
 - **Warehouse Supervisor**
-  - Verify Quarantine segregation of each received lot.
-  - Change the status of a lot in FL-EDMS after Quality Control releases the material for use.
-  - Change the status of a lot in FL-EDMS after Quality Assurance directs rejection of the material.
+    - Verify Quarantine segregation of each received lot.
+    - Change the status of a lot in FL-EDMS after Quality Control releases the material for use.
+    - Change the status of a lot in FL-EDMS after Quality Assurance directs rejection of the material.
 
 ## 4. Procedure
 

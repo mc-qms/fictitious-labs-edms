@@ -15,21 +15,21 @@ Does not cover product-specific quality reviews, which follow SOP-QA-021, Annual
 ## 3. Responsibilities
 
 - **Senior Management**
-  - Chair the review.
-  - Review the quality system periodically for continuing suitability and effectiveness.
-  - Assess review conclusions.
-  - Direct appropriate improvements, resource allocation or reallocation, personnel training, and revisions to quality policy or objectives.
+    - Chair the review.
+    - Review the quality system periodically for continuing suitability and effectiveness.
+    - Assess review conclusions.
+    - Direct appropriate improvements, resource allocation or reallocation, personnel training, and revisions to quality policy or objectives.
 
 - **QA Manager (Management Representative)**
-  - Act as management representative for the review: convene it, close actions when the completion evidence is recorded, and escalate issues requiring senior management decision.
+    - Act as management representative for the review: convene it, close actions when the completion evidence is recorded, and escalate issues requiring senior management decision.
 
 - **Quality Assurance**
-  - Prepare, coordinate, document, and follow up the management review: compile the inputs from FL-EDMS and prepare the input package, maintain the review's indicator set and template, record and issue the minutes, and track actions to closure.
+    - Prepare, coordinate, document, and follow up the management review: compile the inputs from FL-EDMS and prepare the input package, maintain the review's indicator set and template, record and issue the minutes, and track actions to closure.
 
 - **Process Owners**
-  - Provide the review inputs for their areas.
-  - Present them as required.
-  - Carry out the actions assigned to them by their due dates.
+    - Provide the review inputs for their areas.
+    - Present them as required.
+    - Carry out the actions assigned to them by their due dates.
 
 ## 4. Procedure
 

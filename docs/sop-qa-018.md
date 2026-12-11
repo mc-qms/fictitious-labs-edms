@@ -17,10 +17,10 @@ Artificial intelligence models used in regulated activities, including models em
 ## 3. Responsibilities
 
 - **System Owner**
-  - Maintain system availability and maintenance.
-  - Protect the security of data residing on the system.
-  - Ensure the system's regulated use and applicable responsibilities are defined.
-  - Own:
+    - Maintain system availability and maintenance.
+    - Protect the security of data residing on the system.
+    - Ensure the system's regulated use and applicable responsibilities are defined.
+    - Own:
     - The system's entry in the system inventory.
     - Its risk assessment.
     - Its validation deliverables.
@@ -28,21 +28,21 @@ Artificial intelligence models used in regulated activities, including models em
     - Any request for its retirement.
 
 - **System Administrator**
-  - Administer system access and settings. Keep system-administration rights separate from responsibility for record content.
-  - Document authorized access privileges and changes to access authorizations.
-  - Process access requests approved by the System Owner.
-  - Review access authorizations with the System Owner, as section 4.4 provides.
-  - Operate the system's backup, recovery, and configuration controls.
+    - Administer system access and settings. Keep system-administration rights separate from responsibility for record content.
+    - Document authorized access privileges and changes to access authorizations.
+    - Process access requests approved by the System Owner.
+    - Review access authorizations with the System Owner, as section 4.4 provides.
+    - Operate the system's backup, recovery, and configuration controls.
 
 - **Quality Assurance**
-  - Review audit trails associated with regulated records as part of the review of those records.
-  - Production and control records, including audit trails, are reviewed and approved by Quality Assurance.
-  - Approve each system's criticality category, risk assessment, user requirements, supplier assessment, validation plan and report, and periodic evaluation.
-  - Authorize release of a system for regulated use before use; release of a GMP-critical system also requires QA Manager approval.
+    - Review audit trails associated with regulated records as part of the review of those records.
+    - Production and control records, including audit trails, are reviewed and approved by Quality Assurance.
+    - Approve each system's criticality category, risk assessment, user requirements, supplier assessment, validation plan and report, and periodic evaluation.
+    - Authorize release of a system for regulated use before use; release of a GMP-critical system also requires QA Manager approval.
 
 - **Document Control**
-  - Maintain the system inventory in FL-EDMS under SOP-QA-003, Document Control.
-  - Share responsibility for archiving retired-system records with the System Owner.
+    - Maintain the system inventory in FL-EDMS under SOP-QA-003, Document Control.
+    - Share responsibility for archiving retired-system records with the System Owner.
 
 Note: Personnel assigned duties involving computerized systems must have appropriate qualifications, access, and defined responsibilities. Qualifications and training follow SOP-QA-005, Training and Qualification; responsibility assignments are recorded in the system inventory.
 

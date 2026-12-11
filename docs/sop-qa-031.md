@@ -16,41 +16,41 @@ Does not cover chemical safety, general occupational safety programs, or facilit
 ## 3. Responsibilities
 
 - **Quality Assurance**
-  - Own this procedure.
-  - Provide oversight of the biosafety, biohazard waste, and spill response program.
-  - Review escalated spills for product or personnel impact.
-  - Review personnel exposure reports.
+    - Own this procedure.
+    - Provide oversight of the biosafety, biohazard waste, and spill response program.
+    - Review escalated spills for product or personnel impact.
+    - Review personnel exposure reports.
 
 
 - **QA Manager**
-  - Approve escalated spill dispositions.
-  - Review deviations raised under this procedure.
-  - Confirm required follow-up actions are assigned.
+    - Approve escalated spill dispositions.
+    - Review deviations raised under this procedure.
+    - Confirm required follow-up actions are assigned.
 
 
 - **Laboratory Supervisor**
-  - Maintain spill kits in the Quality Control laboratory.
-  - Confirm analysts assigned to spill cleanup are trained.
-  - Review biohazard waste records generated in the laboratory.
+    - Maintain spill kits in the Quality Control laboratory.
+    - Confirm analysts assigned to spill cleanup are trained.
+    - Review biohazard waste records generated in the laboratory.
 
 
 - **Microbiology Supervisor**
-  - Schedule weekly biological-indicator testing of the autoclave kill cycle.
-  - Review biological-indicator test results.
-  - Escalate a failed biological-indicator result to Quality Assurance.
+    - Schedule weekly biological-indicator testing of the autoclave kill cycle.
+    - Review biological-indicator test results.
+    - Escalate a failed biological-indicator result to Quality Assurance.
 
 
 - **Manufacturing Supervisor**
-  - Maintain spill kits in the production suites.
-  - Confirm personnel assigned to spill cleanup are trained.
-  - Escalate spills outside containment to Quality Assurance.
+    - Maintain spill kits in the production suites.
+    - Confirm personnel assigned to spill cleanup are trained.
+    - Escalate spills outside containment to Quality Assurance.
 
 
 - **Analyst**
-  - Follow BSL-1 containment practices during assigned work.
-  - Place biohazard waste in the designated containers.
-  - Report a spill to the area supervisor.
-  - Report personnel exposure to the supervisor the same business day.
+    - Follow BSL-1 containment practices during assigned work.
+    - Place biohazard waste in the designated containers.
+    - Report a spill to the area supervisor.
+    - Report personnel exposure to the supervisor the same business day.
 
 
 ## 4. Procedure

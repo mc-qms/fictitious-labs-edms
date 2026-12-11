@@ -15,22 +15,22 @@ Does not cover the investigations that feed it, which follow SOP-QA-010, Handlin
 ## 3. Responsibilities
 
 - **Initiator**
-  - Provide information about the quality problem and its source, including the investigation conclusions and supporting information, to the CAPA Owner.
+    - Provide information about the quality problem and its source, including the investigation conclusions and supporting information, to the CAPA Owner.
 
 - **CAPA Owner**
-  - Assess the reported problem and investigation conclusions.
-  - Develop the action plan.
-  - Carry out the action plan.
-  - Define the effectiveness check when planning actions.
-  - Document implementation and results.
+    - Assess the reported problem and investigation conclusions.
+    - Develop the action plan.
+    - Carry out the action plan.
+    - Define the effectiveness check when planning actions.
+    - Document implementation and results.
 
 - **QA Manager**
-  - Approve CAPA closure.
-  - Approve extensions to plan or action due dates.
-  - Act as the escalation route for overdue actions.
+    - Approve CAPA closure.
+    - Approve extensions to plan or action due dates.
+    - Act as the escalation route for overdue actions.
 
 - **Quality Assurance**
-  - Oversees, reviews, and monitors the CAPA system: oversees the system, reviews CAPA records, and monitors CAPA status and effectiveness.
+    - Oversees, reviews, and monitors the CAPA system: oversees the system, reviews CAPA records, and monitors CAPA status and effectiveness.
 
 ## 4. Procedure
 

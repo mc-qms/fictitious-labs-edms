@@ -15,12 +15,12 @@ Applies to registration, commitment, ongoing, and supportive stability studies a
 ## 3. Responsibilities
 
 - **Stability Coordinator**
-  - A designated Quality Control role. Draft study protocols, schedule studies and sample pulls in FL-EDMS, monitor study progress and storage conditions, trend results, and draft study reports and evaluations.
+    - A designated Quality Control role. Draft study protocols, schedule studies and sample pulls in FL-EDMS, monitor study progress and storage conditions, trend results, and draft study reports and evaluations.
 
 - **Quality Assurance**
-  - Approve every study protocol and amendment before study work begins, with the approval recorded in FL-EDMS.
-  - Approve study reports and proposed retest periods, shelf lives, and storage statements before use; the initial retest period or shelf life for a product also requires QA Manager approval.
-  - Determine, with the Stability Coordinator, the impact of deviations and storage-condition excursions on study results.
+    - Approve every study protocol and amendment before study work begins, with the approval recorded in FL-EDMS.
+    - Approve study reports and proposed retest periods, shelf lives, and storage statements before use; the initial retest period or shelf life for a product also requires QA Manager approval.
+    - Determine, with the Stability Coordinator, the impact of deviations and storage-condition excursions on study results.
 
 The Analyst responsibilities for stability studies are defined in SOP-QC-002, section 3; the Analyst performs no duties under this procedure.
 

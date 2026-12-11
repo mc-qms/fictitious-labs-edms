@@ -15,13 +15,13 @@ Does not cover stability samples, which follow SOP-QC-002, Stability Testing, or
 ## 3. Responsibilities
 
 - **Quality Control**
-  - Collect the retention sample for each lot.
-  - Maintain the retention sample inventory in FL-EDMS.
-  - Store retention samples under this procedure and examine them on schedule.
+    - Collect the retention sample for each lot.
+    - Maintain the retention sample inventory in FL-EDMS.
+    - Store retention samples under this procedure and examine them on schedule.
 
 - **Quality Assurance**
-  - Quality Assurance is the Quality Unit function designated for this procedure: Quality Assurance decides whether retention samples are checked or tested in support of an investigation.
-  - Approve the destruction of retention samples at the end of the retention period.
+    - Quality Assurance is the Quality Unit function designated for this procedure: Quality Assurance decides whether retention samples are checked or tested in support of an investigation.
+    - Approve the destruction of retention samples at the end of the retention period.
 
 ## 4. Procedure
 

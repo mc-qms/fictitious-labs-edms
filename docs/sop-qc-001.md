@@ -17,18 +17,18 @@ Does not cover monitoring of utilities such as water and compressed gases, which
 ## 3. Responsibilities
 
 - **Operator**
-  - Manufacturing personnel performing the critical processing being monitored. Decide, with the Microbiology Supervisor, whether critical processing pauses or stops on a Grade A alarm.
+    - Manufacturing personnel performing the critical processing being monitored. Decide, with the Microbiology Supervisor, whether critical processing pauses or stops on a Grade A alarm.
 
 - **QC Microbiology (Microbiologist)**
-  - Perform the monitoring.
-  - Support design of the environmental monitoring program.
-  - Investigate microbiologically linked events, using appropriate microbiology and process knowledge.
+    - Perform the monitoring.
+    - Support design of the environmental monitoring program.
+    - Investigate microbiologically linked events, using appropriate microbiology and process knowledge.
 
 - **Microbiology Supervisor**
-  - Own monitoring execution, first review of results, and escalation. Decide, with the operator, whether critical processing pauses or stops on a Grade A alarm, and set the approach, with Quality Assurance, where process contaminants could damage particle counters.
+    - Own monitoring execution, first review of results, and escalation. Decide, with the operator, whether critical processing pauses or stops on a Grade A alarm, and set the approach, with Quality Assurance, where process contaminants could damage particle counters.
 
 - **Quality Assurance**
-  - Quality Assurance performs the Quality Unit responsibilities for this procedure:
+    - Quality Assurance performs the Quality Unit responsibilities for this procedure:
     - Approve alert and action levels and program changes.
     - Review excursions.
     - Make product-impact decisions together with Quality Control.

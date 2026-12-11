@@ -15,30 +15,30 @@ Does not cover purchasing of indirect goods and services that cannot affect prod
 ## 3. Responsibilities
 
 - **Purchasing**
-  - Initiate supplier selection for a new material or service.
-  - Purchase only from suppliers on the Approved Supplier List against the agreed specification.
-  - Notify Quality Assurance of any supplier or purchasing change before it is made.
+    - Initiate supplier selection for a new material or service.
+    - Purchase only from suppliers on the Approved Supplier List against the agreed specification.
+    - Notify Quality Assurance of any supplier or purchasing change before it is made.
 
 - **Supplier Quality Auditor**
-  - Evaluate suppliers and contract manufacturers, including laboratories, for GMP compliance at the sites and for the operations being contracted.
+    - Evaluate suppliers and contract manufacturers, including laboratories, for GMP compliance at the sites and for the operations being contracted.
 
 - **Warehouse**
-  - Receive materials under SOP-QA-023, Warehouse and Distribution Control: examine containers on receipt, keep materials quarantined pending release, and record and report receipt problems the same day.
+    - Receive materials under SOP-QA-023, Warehouse and Distribution Control: examine containers on receipt, keep materials quarantined pending release, and record and report receipt problems the same day.
 
 - **Quality Control**
-  - Determine the sampling and testing for each material from its approved specification.
+    - Determine the sampling and testing for each material from its approved specification.
 
 - **QA Manager**
-  - Review quality agreements.
+    - Review quality agreements.
 
 - **Quality Assurance**
-  - Quality Assurance is the designated Quality Unit function for supplier approval and oversight.
-  - Approve suppliers.
-  - Set the depth of qualification and audit in proportion to risk.
-  - Assign auditors, who are trained and independent of the supplier relationship.
-  - Approve audit plans and reports.
-  - Approve quality agreements.
-  - Oversee the control and review of outsourced activities. The organization remains accountable for the quality of purchased materials and outsourced activities; this accountability is not transferred to a supplier or contractor.
+    - Quality Assurance is the designated Quality Unit function for supplier approval and oversight.
+    - Approve suppliers.
+    - Set the depth of qualification and audit in proportion to risk.
+    - Assign auditors, who are trained and independent of the supplier relationship.
+    - Approve audit plans and reports.
+    - Approve quality agreements.
+    - Oversee the control and review of outsourced activities. The organization remains accountable for the quality of purchased materials and outsourced activities; this accountability is not transferred to a supplier or contractor.
 
 ## 4. Procedure
 

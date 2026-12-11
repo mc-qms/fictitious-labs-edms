@@ -15,23 +15,23 @@ Does not cover transport qualification of specific shipping lanes, which is asse
 ## 3. Responsibilities
 
 - **Warehouse Operator**
-  - Receive, store, pick, and dispatch materials and finished products in accordance with this procedure.
-  - Verify another operator's product dispatch picks as the second person.
-  - Record each activity in FL-EDMS when performed.
-  - Keep items separated by status.
-  - Report discrepancies or storage-condition concerns to the Warehouse Supervisor the same business day.
+    - Receive, store, pick, and dispatch materials and finished products in accordance with this procedure.
+    - Verify another operator's product dispatch picks as the second person.
+    - Record each activity in FL-EDMS when performed.
+    - Keep items separated by status.
+    - Report discrepancies or storage-condition concerns to the Warehouse Supervisor the same business day.
 
 - **Warehouse Supervisor**
-  - Oversee warehouse activities.
-  - Maintain the authorized-access list for storage areas.
-  - Review receipt and dispatch records.
-  - Escalate product or quality concerns to Quality Assurance.
+    - Oversee warehouse activities.
+    - Maintain the authorized-access list for storage areas.
+    - Review receipt and dispatch records.
+    - Escalate product or quality concerns to Quality Assurance.
 
 - **Quality Assurance**
-  - Provide quality oversight of warehouse and distribution controls.
-  - Review quality concerns.
-  - Make decisions on product status and disposition.
-  - Release materials for use.
+    - Provide quality oversight of warehouse and distribution controls.
+    - Review quality concerns.
+    - Make decisions on product status and disposition.
+    - Release materials for use.
 
 ## 4. Procedure
 

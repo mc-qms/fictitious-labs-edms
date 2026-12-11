@@ -15,22 +15,22 @@ Does not cover cleaning validation, analytical procedure validation, or computer
 ## 3. Responsibilities
 
 - **Validation**
-  - Draft validation plans, protocols, and reports.
-  - Coordinate execution.
-  - Evaluate results against acceptance criteria.
-  - Recommend release of each validation stage.
+    - Draft validation plans, protocols, and reports.
+    - Coordinate execution.
+    - Evaluate results against acceptance criteria.
+    - Recommend release of each validation stage.
 
 - **Process Owner**
-  - Own process knowledge for the process being validated.
-  - Propose critical quality attributes, critical process parameters, and acceptance criteria, with their basis.
-  - Provide manufacturing participation in validation activities.
+    - Own process knowledge for the process being validated.
+    - Propose critical quality attributes, critical process parameters, and acceptance criteria, with their basis.
+    - Provide manufacturing participation in validation activities.
 
 - **Quality Assurance**
-  - Provide quality oversight across the validation lifecycle.
-  - Approve validation plans, protocols, and reports.
-  - Authorize protocol execution.
-  - Release each validation stage.
-  - The QA Manager approves the Validation Master Plan and releases the process to commercial manufacture on approval of the final qualification report.
+    - Provide quality oversight across the validation lifecycle.
+    - Approve validation plans, protocols, and reports.
+    - Authorize protocol execution.
+    - Release each validation stage.
+    - The QA Manager approves the Validation Master Plan and releases the process to commercial manufacture on approval of the final qualification report.
 
 ## 4. Procedure
 

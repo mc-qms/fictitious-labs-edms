@@ -15,13 +15,13 @@ Does not cover cell line development and clone selection research before banking
 ## 3. Responsibilities
 
 - **Cell Bank Operator**
-  - Prepare and handle cell banks, maintain bank and cell-age traceability, and record banking activities and results.
+    - Prepare and handle cell banks, maintain bank and cell-age traceability, and record banking activities and results.
 
 - **Laboratory Supervisor**
-  - Coordinate cell-bank characterization and testing, review the associated technical records, and ensure that unresolved results are escalated.
+    - Coordinate cell-bank characterization and testing, review the associated technical records, and ensure that unresolved results are escalated.
 
 - **Quality Assurance**
-  - Review the proposed banking and qualification approach, assess unresolved quality issues, and determine whether the bank may be used for production.
+    - Review the proposed banking and qualification approach, assess unresolved quality issues, and determine whether the bank may be used for production.
 
 ## 4. Procedure
 

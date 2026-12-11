@@ -15,16 +15,16 @@ Does not cover records retention schedules for specific record types, which are 
 ## 3. Responsibilities
 
 - **Document Author**
-  - Prepare document drafts and proposed revisions, and submit them for review through the document lifecycle.
+    - Prepare document drafts and proposed revisions, and submit them for review through the document lifecycle.
 
 - **Document Owner**
-  - Maintain the document's content and coordinate its review and revision.
+    - Maintain the document's content and coordinate its review and revision.
 
 - **Approvers**
-  - Review and approve or reject documents within their assigned authority. For laboratory control documents covered by 21 CFR § 211.160(a), Quality Assurance reviews and approves the documents and changes.
+    - Review and approve or reject documents within their assigned authority. For laboratory control documents covered by 21 CFR § 211.160(a), Quality Assurance reviews and approves the documents and changes.
 
 - **Quality Assurance**
-  - Administer the document system and coordinate document routing, issuance, and withdrawal. Document Control (within Quality Assurance) administers FL-EDMS and assigns every document number. Quality Assurance's system-administration role does not replace Quality Assurance's responsibilities and authority under 21 CFR §§ 211.22(c) and 211.160(a).
+    - Administer the document system and coordinate document routing, issuance, and withdrawal. Document Control (within Quality Assurance) administers FL-EDMS and assigns every document number. Quality Assurance's system-administration role does not replace Quality Assurance's responsibilities and authority under 21 CFR §§ 211.22(c) and 211.160(a).
 
 ## 4. Procedure
 

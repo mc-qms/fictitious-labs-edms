@@ -15,33 +15,33 @@ Does not cover artwork design and regulatory approval of label content, which fo
 ## 3. Responsibilities
 
 - **Packaging Operator**
-  - Perform assigned material handling, issuance, line-clearance, labeling, in-process checking, and reconciliation steps.
-  - Record each action when performed.
-  - Stop the line if a labeling-count discrepancy is found.
-  - Notify the Packaging Supervisor if a labeling-count discrepancy is found.
+    - Perform assigned material handling, issuance, line-clearance, labeling, in-process checking, and reconciliation steps.
+    - Record each action when performed.
+    - Stop the line if a labeling-count discrepancy is found.
+    - Notify the Packaging Supervisor if a labeling-count discrepancy is found.
 
 - **Packaging Supervisor**
-  - Coordinate packaging operations and ensure required checks and records are completed.
-  - Route discrepancies for investigation.
-  - Authorize line restart after a corrected non-count discrepancy; restart after a labeling-count discrepancy requires Quality Assurance authorization.
+    - Coordinate packaging operations and ensure required checks and records are completed.
+    - Route discrepancies for investigation.
+    - Authorize line restart after a corrected non-count discrepancy; restart after a labeling-count discrepancy requires Quality Assurance authorization.
 
 - **Label Reviewer**
-  - Check the labeling and associated batch records assigned for review: the identity and content of labeling issued for the batch against the Packaging Instructions and batch production record at issuance, the correctness of overprinting during packaging, and the labeling entries in the batch packaging record at completion.
-  - Record the results of each check in the batch packaging record.
+    - Check the labeling and associated batch records assigned for review: the identity and content of labeling issued for the batch against the Packaging Instructions and batch production record at issuance, the correctness of overprinting during packaging, and the labeling entries in the batch packaging record at completion.
+    - Record the results of each check in the batch packaging record.
 
 - **Quality Control**
-  - Sample and examine or test labeling and packaging materials against their specifications, under SOP-QA-015, Supplier Quality.
+    - Sample and examine or test labeling and packaging materials against their specifications, under SOP-QA-015, Supplier Quality.
 
 - **Warehouse**
-  - Store labeling and packaging materials; review stock with Quality Assurance for obsolete or outdated materials; issue materials through authorized warehouse or packaging personnel.
+    - Store labeling and packaging materials; review stock with Quality Assurance for obsolete or outdated materials; issue materials through authorized warehouse or packaging personnel.
 
 - **Quality Assurance**
-  - Review production records for errors.
-  - Ensure errors are investigated.
-  - Approve or reject packaging materials and labeling.
-  - Decide whether a reconciliation discrepancy is satisfactorily accounted for before release.
-  - Authorize restart after a labeling-count discrepancy.
-  - Make the batch release decision under SOP-QA-006, Batch Record Review and Product Release.
+    - Review production records for errors.
+    - Ensure errors are investigated.
+    - Approve or reject packaging materials and labeling.
+    - Decide whether a reconciliation discrepancy is satisfactorily accounted for before release.
+    - Authorize restart after a labeling-count discrepancy.
+    - Make the batch release decision under SOP-QA-006, Batch Record Review and Product Release.
 
 ## 4. Procedure
 

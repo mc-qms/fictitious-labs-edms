@@ -15,26 +15,26 @@ Does not cover results against stability studies' alert limits that have not fai
 ## 3. Responsibilities
 
 - **Analyst**
-  - Notify the Laboratory Supervisor and Quality Assurance the same business day an out-of-specification or out-of-trend result is identified.
-  - Preserve the original data and records.
-  - Provide information needed for review.
+    - Notify the Laboratory Supervisor and Quality Assurance the same business day an out-of-specification or out-of-trend result is identified.
+    - Preserve the original data and records.
+    - Provide information needed for review.
 
 - **Laboratory Supervisor**
-  - Coordinate the initial laboratory review, ensure the Analyst's work is examined before a full-scale batch investigation is opened.
-  - Document the review and its findings.
+    - Coordinate the initial laboratory review, ensure the Analyst's work is examined before a full-scale batch investigation is opened.
+    - Document the review and its findings.
 
 - **QA Manager**
-  - Grant extensions to the laboratory phase and the full-scale investigation.
-  - Approve rejection of a lot and any disposition of distributed product.
+    - Grant extensions to the laboratory phase and the full-scale investigation.
+    - Approve rejection of a lot and any disposition of distributed product.
 
 - **Manufacturing**
-  - Co-lead the full-scale investigation with Quality Assurance and the Quality Control laboratory.
-  - Make manufacturing personnel available for interview during the investigation.
+    - Co-lead the full-scale investigation with Quality Assurance and the Quality Control laboratory.
+    - Make manufacturing personnel available for interview during the investigation.
 
 - **Quality Assurance**
-  - Independently review the investigation and ensure its conclusions and follow-up are documented.
-  - Decide the disposition of affected batches.
-  - Escalate to the QA Manager when a result is confirmed out of specification or an affected lot has been distributed.
+    - Independently review the investigation and ensure its conclusions and follow-up are documented.
+    - Decide the disposition of affected batches.
+    - Escalate to the QA Manager when a result is confirmed out of specification or an affected lot has been distributed.
 
 ## 4. Procedure
 

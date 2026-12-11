@@ -13,9 +13,9 @@ Applies to the Waters Alliance separations modules and their detectors in the Qu
 ## 3. Responsibilities
 
 - **QC Analyst**
-  - Prepare the system, solvents, and column; perform priming, System Prep, and equilibration; build and run sample sets in Empower; and record the run.
+    - Prepare the system, solvents, and column; perform priming, System Prep, and equilibration; build and run sample sets in Empower; and record the run.
 - **QC Management**
-  - Review the run record and the processed results before results are reported.
+    - Review the run record and the processed results before results are reported.
 
 ## 4. Definitions
 

@@ -15,30 +15,30 @@ Does not apply to external audits.
 ## 3. Responsibilities
 
 - **Lead Auditor**
-  - Plan the audit.
-  - Conduct the audit.
-  - Lead the audit team.
-  - Communicate findings to the Auditee.
-  - Issue the audit report.
-  - Verify completion and effectiveness of actions for the audit's findings.
+    - Plan the audit.
+    - Conduct the audit.
+    - Lead the audit team.
+    - Communicate findings to the Auditee.
+    - Issue the audit report.
+    - Verify completion and effectiveness of actions for the audit's findings.
 
 - **Auditor**
-  - Prepare for the assigned audit areas.
-  - Collect and document objective evidence.
-  - Support the Lead Auditor in evaluating findings.
+    - Prepare for the assigned audit areas.
+    - Collect and document objective evidence.
+    - Support the Lead Auditor in evaluating findings.
 
 - **Auditee**
-  - Provide access to personnel, documents, records, and areas during the audit.
-  - Confirm the factual accuracy of findings.
-  - Respond to findings within the required time with investigation, actions, and dates.
+    - Provide access to personnel, documents, records, and areas during the audit.
+    - Confirm the factual accuracy of findings.
+    - Respond to findings within the required time with investigation, actions, and dates.
 
 - **Quality Assurance**
-  - Own the audit program: maintain the audit schedule, designate auditors, review findings and responses, accept responses, and close findings.
+    - Own the audit program: maintain the audit schedule, designate auditors, review findings and responses, accept responses, and close findings.
 
 - **QA Manager**
-  - Approve the annual audit schedule.
-  - Authorize for-cause audits.
-  - Receive escalations of overdue responses and of ineffective or repeat findings.
+    - Approve the annual audit schedule.
+    - Authorize for-cause audits.
+    - Receive escalations of overdue responses and of ineffective or repeat findings.
 
 ## 4. Procedure
 

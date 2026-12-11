@@ -17,13 +17,13 @@ Does not cover process validation, cleaning validation, analytical procedure val
 ## 3. Responsibilities
 
 - **Validation**
-  - Lead qualification planning and execution; prepare qualification protocols and reports; evaluate results against the approved criteria; and recommend stage outcomes. Approve each protocol together with the Equipment Owner.
+    - Lead qualification planning and execution; prepare qualification protocols and reports; evaluate results against the approved criteria; and recommend stage outcomes. Approve each protocol together with the Equipment Owner.
 
 - **Equipment Owner**
-  - Provide the user requirements and technical information for the item, support qualification activities, and approve each protocol together with Validation.
+    - Provide the user requirements and technical information for the item, support qualification activities, and approve each protocol together with Validation.
 
 - **Quality Assurance**
-  - Provide quality oversight across the qualification lifecycle: authorize protocol execution, authorize every stage transition, and approve combined or differently sequenced stage approaches and requalification criteria.
+    - Provide quality oversight across the qualification lifecycle: authorize protocol execution, authorize every stage transition, and approve combined or differently sequenced stage approaches and requalification criteria.
 
 Personnel performing qualification work follow approved procedures and are suitably trained under SOP-QA-005, Training and Qualification.
 

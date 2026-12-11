@@ -15,28 +15,28 @@ Does not cover adverse-event intake and reporting for pharmacovigilance, which f
 ## 3. Responsibilities
 
 - **Complaint Intake** (Quality Assurance)
-  - Receive complaints.
-  - Record in FL-EDMS the oral complaints documented by the person who received them.
-  - Create or update the complaint record.
+    - Receive complaints.
+    - Record in FL-EDMS the oral complaints documented by the person who received them.
+    - Create or update the complaint record.
 
 - **Investigator**
-  - Conduct assigned investigations.
-  - Own the investigation record, including findings, conclusions, and follow-up.
+    - Conduct assigned investigations.
+    - Own the investigation record, including findings, conclusions, and follow-up.
 
 - **Quality Assurance**
-  - Review complaints that may involve a product specification failure.
-  - Determine whether investigation is needed.
-  - Oversee complaint assessment and records.
+    - Review complaints that may involve a product specification failure.
+    - Determine whether investigation is needed.
+    - Oversee complaint assessment and records.
 
 - **QA Manager**
-  - Make the regulatory reporting determination under 21 CFR 600.80, with Regulatory Affairs.
-  - Decide whether a recall assessment proceeds.
-  - Review and approve replies to complaints involving a confirmed quality defect or a possible adverse experience.
-  - Approve closure when a quality defect is confirmed.
+    - Make the regulatory reporting determination under 21 CFR 600.80, with Regulatory Affairs.
+    - Decide whether a recall assessment proceeds.
+    - Review and approve replies to complaints involving a confirmed quality defect or a possible adverse experience.
+    - Approve closure when a quality defect is confirmed.
 
 - **Regulatory Affairs**
-  - Assess potential regulatory reporting and recall escalation with Quality Assurance.
-  - Coordinate regulatory communications.
+    - Assess potential regulatory reporting and recall escalation with Quality Assurance.
+    - Coordinate regulatory communications.
 
 ## 4. Procedure
 
