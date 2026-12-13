@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fictitious Labs Inc. — Biologics, made carefully.</title>
+<meta name="description" content="Fictitious Labs Inc. is a small biologics company developing FL-101, a monoclonal antibody drug substance, under a fully documented quality system.">
+<style>
+  :root{
+    --ink:#14202b; --muted:#5a6a76; --line:#dde4ea;
+    --accent:#0f5e7a; --accent-dark:#0a4256; --bg:#ffffff; --panel:#f4f7f9;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+  header{border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+  .brand{font-weight:700;font-size:20px;letter-spacing:.2px;color:var(--ink)}
+  .brand span{color:var(--accent)}
+  .nav nav a{margin-left:22px;color:var(--muted);font-size:15px}
+  .hero{padding:72px 0 56px;background:linear-gradient(180deg,#eef4f7, #ffffff)}
+  .hero h1{font-size:42px;line-height:1.15;margin:0 0 16px;font-weight:700}
+  .hero p{font-size:19px;color:var(--muted);max-width:640px;margin:0 0 28px}
+  .btn{display:inline-block;background:var(--accent);color:#fff;padding:12px 22px;border-radius:6px;font-weight:600}
+  .btn:hover{background:var(--accent-dark);text-decoration:none}
+  .btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent);margin-left:12px}
+  .stats{display:flex;flex-wrap:wrap;gap:16px;padding:28px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .stat{flex:1;min-width:160px}
+  .stat b{display:block;font-size:30px;color:var(--accent-dark)}
+  .stat span{color:var(--muted);font-size:14px}
+  section{padding:52px 0 8px}
+  h2{font-size:26px;margin:0 0 14px}
+  p{max-width:720px}
+  .cards{display:flex;flex-wrap:wrap;gap:16px;margin-top:20px}
+  .card{flex:1;min-width:260px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:22px}
+  .card h3{margin:0 0 8px;font-size:18px}
+  .card p{color:var(--muted);font-size:15px;margin:0 0 12px}
+  table{border-collapse:collapse;width:100%;max-width:720px;margin-top:12px}
+  td{padding:8px 12px;border-bottom:1px solid var(--line);font-size:15px}
+  td:first-child{color:var(--muted);width:220px}
+  footer{margin-top:64px;border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand">Fictitious Labs <span>Inc.</span></div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#product">FL-101</a>
+      <a href="#quality">Quality</a>
+      <a href="#documents">Documents</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>Biologics, made carefully.</h1>
+    <p>Fictitious Labs Inc. is a small biologics company with one product in development, a small QC laboratory, and a quality system documented well enough to run the company on.</p>
+    <a class="btn" href="https://fictitious-labs-edms.streamlit.app">Browse our document library</a>
+    <a class="btn ghost" href="#quality">Our quality system</a>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>1</b><span>product in development</span></div>
+    <div class="stat"><b>99</b><span>controlled documents in FL-EDMS</span></div>
+    <div class="stat"><b>92</b><span>documents currently effective</span></div>
+    <div class="stat"><b>2</b><span>procedures governing AI use</span></div>
+  </div>
+
+  <section id="about">
+    <h2>About the company</h2>
+    <p>Fictitious Labs Inc. is a US-based biologics company supplying the US and European markets. Our Quality Control laboratory and Quality Assurance function together form the Quality Unit, which reviews and approves production and control records before any batch is released. Manufacturing, QC, QA, and Document Control operate under one electronic document management system, FL-EDMS.</p>
+    <p>We are deliberately small. Every procedure in our library exists because the work it governs actually happens here, and every document is reviewed by its owner at least every two years.</p>
+  </section>
+
+  <section id="product">
+    <h2>FL-101</h2>
+    <p>FL-101 is a monoclonal antibody drug substance expressed in a CHO-derived production cell line and manufactured under cGMP (21 CFR Parts 210/211 and 600/610, with EU GMP applying to EU-market supply).</p>
+    <table>
+      <tr><td>Product</td><td>FL-101, monoclonal antibody drug substance</td></tr>
+      <tr><td>Concentration target</td><td>10.0 mg/mL (release range 9.0–11.0 mg/mL per SPEC-101)</td></tr>
+      <tr><td>Expression system</td><td>CHO-derived cell line, two-tier cell bank (MCB → WCB)</td></tr>
+      <tr><td>Storage</td><td>Frozen at −20 °C ± 5 °C</td></tr>
+      <tr><td>Testing</td><td>Identity, purity, potency, and concentration by the QC laboratory</td></tr>
+    </table>
+  </section>
+
+  <section id="quality">
+    <h2>The quality system</h2>
+    <p>Our quality system is a complete, working set of procedures: document control, change control, deviations, CAPA, out-of-specification investigations, supplier quality, process and cleaning validation, computer system validation and data integrity, and an annual product quality review. It is maintained in FL-EDMS and published in full, because a quality system that cannot be read cannot be audited.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>Artificial intelligence, governed</h3>
+        <p>AI use in regulated activities is governed by SOP-QA-019 (United States) and SOP-QA-051 (European Union). Uses are proportionate to risk: drafting assistance verified in full by a qualified reviewer carries no registration burden, while relied-upon uses are registered and risk-assessed before use. An AI tool never makes a GMP decision.</p>
+        <a href="https://github.com/mc-qms/fictitious-labs-edms/blob/main/pdfs/sop-qa-019.pdf">Read SOP-QA-019 (PDF)</a>
+      </div>
+      <div class="card">
+        <h3>Document control</h3>
+        <p>Every controlled document is numbered, approved by Quality Assurance, trained on before it takes effect, and periodically reviewed under SOP-QA-003. Superseded versions are removed from points of use and archived in FL-EDMS.</p>
+        <a href="https://fictitious-labs-edms.streamlit.app">Open FL-EDMS</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="documents">
+    <h2>Documents</h2>
+    <p>The complete Fictitious Labs document library — 99 controlled documents, 92 effective — is publicly readable in FL-EDMS, including the full text of every procedure, specification, test method, and form.</p>
+    <p><a class="btn" href="https://fictitious-labs-edms.streamlit.app">Open the library</a></p>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Fictitious Labs Inc. · Quality Unit: Quality Assurance and the Quality Control Laboratory · Records retained per 21 CFR 211.180.</p>
+    <p>Fictitious Labs Inc. is a fictional company. Its quality system and documents are published as working examples of proportionate governance for regulated environments.</p>
+  </div>
+</footer>
+</body>
+</html>
