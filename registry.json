@@ -46,15 +46,15 @@
    "version": "1.0"
   },
   {
-   "change_note": "Issued Dec 14, 2026: design record for agents designed under SOP-QA-052, completed where documentation is required under section 4.1 of that procedure.",
-   "effective_date": "2026-12-14",
+   "change_note": "Revision 1.1, Dec 15, 2026: Part 1 adds the agent ID and version and the SOP-QA-051 (European Union) categorization; Part 4 notes that identified failure modes feed the SOP-QA-051 assessment; Part 6 adds the checker-agent reference; Part 7 cites SOP-QA-051 and adds QA Manager approval for GMP-critical systems or high residual risk.",
+   "effective_date": "2026-12-15",
    "file": "docs/frm-qa-104.md",
    "number": "FRM-QA-104",
    "owner": "Quality Assurance",
    "status": "Effective",
    "title": "Agent Design Record",
    "type": "Form",
-   "version": "1.0"
+   "version": "1.1"
   },
   {
    "change_note": "Revision 1.2, Dec 3, 2026 (library cold-read pass, observation round): register updates attributed to Quality Assurance (Document Control); the annual-review sentence now lives only in section 12; section 13 reduced to a pointer to section 4.",
@@ -629,7 +629,7 @@
    "version": "1.2"
   },
   {
-   "change_note": "Revision 1.7, Dec 15, 2026: scope excludes the design, build, and testing of AI agents, which are governed by SOP-QA-052, Design and Build of Artificial Intelligence Agents; SOP-QA-052 added to References.",
+   "change_note": "Revision 1.8, Dec 15, 2026: procedure restructured into two parts, submission and approval of AI tools (section 4) and use of approved AI tools (section 5); the AI tool register and its entries are defined; approval of an agent designed under SOP-QA-052 requires a complete, tested Agent Design Record (FRM-QA-104); error recording in the register and monitoring review intervals clarified.",
    "effective_date": "2026-12-15",
    "file": "docs/sop-qa-051.md",
    "number": "SOP-QA-051",
@@ -637,7 +637,7 @@
    "status": "Effective",
    "title": "Use of Artificial Intelligence Tools in Regulated Activities (European Union)",
    "type": "SOP",
-   "version": "1.7"
+   "version": "1.8"
   },
   {
    "change_note": "Revision 1.1, Dec 15, 2026: SOP-QA-051, Use of Artificial Intelligence Tools in Regulated Activities (European Union), restored to scope, documentation requirements, and references; documentation of the design, build, and testing is required for agents designed for use in activities or batches subject to European Union requirements.",
