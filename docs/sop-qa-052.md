@@ -1,6 +1,6 @@
 # SOP-QA-052 — Design and Build of Artificial Intelligence Agents
 
-**Fictitious Labs Inc.** · Version 1.0 · Effective 2026-12-14 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.1 · Effective 2026-12-15 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -10,7 +10,7 @@ To describe the design, build, and testing process for AI agents whose behavior 
 
 Applies to all personnel who design, build, and test AI agents for use in regulated activities.
 
-This procedure does not apply to the approval of agents for use, which is controlled under SOP-QA-019, Use of Artificial Intelligence Tools in Regulated Activities (United States).
+This procedure does not apply to the approval of agents for use, which is controlled under SOP-QA-019, Use of Artificial Intelligence Tools in Regulated Activities (United States), and SOP-QA-051, Use of Artificial Intelligence Tools in Regulated Activities (European Union).
 
 This procedure does not apply to AI embedded in validated equipment or systems, which is controlled under SOP-QA-018, Computer System Validation and Data Integrity.
 
@@ -28,6 +28,7 @@ This procedure does not apply to AI embedded in validated equipment or systems, 
 1. Determine the documentation required for a design from its categorization under SOP-QA-019:
 2. Where a design aligns with Category B of SOP-QA-019, documentation of the design, build, and testing is not required, and sections 4.2 through 4.5 impose no record or approval requirement.
 3. Where a design aligns with Category A of SOP-QA-019, documentation of the design, build, and testing is required, using FRM-QA-104, Agent Design Record.
+4. Where an agent is designed for use in an activity or batch subject to European Union requirements under SOP-QA-051, documentation of the design, build, and testing is required, using FRM-QA-104, Agent Design Record.
 
 ### 4.2 Define the work
 
@@ -70,6 +71,7 @@ The design record, FRM-QA-104, Agent Design Record, where required under section
 - SOP-QA-001, Good Documentation Practices.
 - SOP-QA-018, Computer System Validation and Data Integrity.
 - SOP-QA-019, Use of Artificial Intelligence Tools in Regulated Activities (United States).
+- SOP-QA-051, Use of Artificial Intelligence Tools in Regulated Activities (European Union).
 - FRM-QA-104, Agent Design Record.
 - Semantic Primitives (https://github.com/mc-qms/qms-agent-governance).
 

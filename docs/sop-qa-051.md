@@ -1,6 +1,6 @@
 # SOP-QA-051 — Use of Artificial Intelligence Tools in Regulated Activities (European Union)
 
-**Fictitious Labs Inc.** · Version 1.6 · Effective 2026-12-15 · Owner: Quality Assurance
+**Fictitious Labs Inc.** · Version 1.7 · Effective 2026-12-15 · Owner: Quality Assurance
 
 ## 1. Purpose
 
@@ -10,7 +10,7 @@ Establish the requirements for the selection, classification, assessment, approv
 
 Applies to all personnel at Fictitious Labs Inc., a US-based biologics organization manufacturing monoclonal antibody drug substance in the United States, who use, evaluate, approve, or oversee artificial intelligence tools that draft, check, summarize, or analyze content used in regulated records, submissions, or quality decisions, where the activity or the batch is subject to European Union requirements, including activities and batches for product supplied to the European Union market, in the following functions: Quality Assurance, Quality Control laboratory.
 
-Does not cover artificial intelligence embedded in validated manufacturing or laboratory equipment, or analytical or predictive models whose output cannot be verified in full against primary source records. Such models are controlled under SOP-QA-018, Computer System Validation and Data Integrity. Does not cover software features that do not touch regulated records or decisions.
+Does not cover artificial intelligence embedded in validated manufacturing or laboratory equipment, or analytical or predictive models whose output cannot be verified in full against primary source records. Such models are controlled under SOP-QA-018, Computer System Validation and Data Integrity. Does not cover software features that do not touch regulated records or decisions. Does not cover the design, build, and testing of AI agents. Agent design, build, and testing are governed by SOP-QA-052, Design and Build of Artificial Intelligence Agents.
 
 Where both this procedure and SOP-QA-019, Use of Artificial Intelligence Tools in Regulated Activities (United States), apply to the same activity or batch, this procedure takes precedence.
 
@@ -109,3 +109,4 @@ AI use records, including the AI tool register, intended-use requests, classific
 - SOP-QA-010, Handling of Deviations.
 - SOP-QA-018, Computer System Validation and Data Integrity.
 - SOP-QA-019, Use of Artificial Intelligence Tools in Regulated Activities (United States).
+- SOP-QA-052, Design and Build of Artificial Intelligence Agents.
